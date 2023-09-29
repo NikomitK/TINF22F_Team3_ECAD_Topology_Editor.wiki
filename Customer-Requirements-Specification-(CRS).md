@@ -2,7 +2,7 @@
 | ------- | ---------- | -------- | ------------------------------------- |
 | 1.0.0   | 2023-29-09 | Nico Anders| Initial release                        |
 | 1.1.0   | 2023-30-09| Nico Anders| Added Requirements and Use Cases|
-|
+
 
 # Introduction
 
