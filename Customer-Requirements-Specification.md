@@ -8,8 +8,7 @@ The primary goal of this project is to develop a user-friendly web-based ECAD (E
 
 
 # Use Cases
-
-    SVG Graphics Creation:
+SVG Graphics Creation:
         The system must allow users to create SVG graphics with connection modeling.
 
     AntV Editor Integration:
