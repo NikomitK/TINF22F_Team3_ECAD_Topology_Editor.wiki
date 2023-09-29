@@ -7,32 +7,34 @@ This Customer Requirement Specification (CRS) outlines the key requirements for 
 The primary goal of this project is to develop a user-friendly web-based ECAD (Electrical Computer-Aided Design) Topology Editor, integrated with the existing AAS viewer, to enable engineers and designers to efficiently assemble and manipulate electrical wiring topologies derived from AAS models. This tool aims to streamline the process of creating comprehensive electrical topologies, enhancing productivity and accuracy in the field of electrical design and engineering.
 
 
-# Use Cases
-* SVG Graphics Creation:
-The system must allow users to create SVG graphics with connection modeling.
+## Use Cases
 
-* AntV Editor Integration:
-Users should be able to utilize the generated SVGs in the AntV Editor seamlessly.
-* AAS Server Setup:
-        The system should facilitate the setup of an Asset Administration Shell (AAS) server with basic models, including devices and connections with ECAD     submodel information.
+1. **SVG Graphics Creation:**
+   - The system must allow users to create SVG graphics with connection modeling.
 
-    Topology Editor Enhancement:
-        Enhance the AAS viewer with a Topology Editor to visualize and edit the relationships between AAS entities.
+2. **AntV Editor Integration:**
+   - Users should be able to utilize the generated SVGs in the AntV Editor seamlessly.
 
-    Drag & Drop Mechanism:
-        Implement a Drag & Drop mechanism between the AAS viewer and the Topology Editor to simplify AAS modeling.
+3. **AAS Server Setup:**
+   - The system should facilitate the setup of an Asset Administration Shell (AAS) server with basic models, including devices and connections with ECAD submodel information.
 
-    Topology Loading and Saving:
-        Enable users to load and save topologies in the JSON file format, with AAS referencing to maintain data integrity.
+4. **Topology Editor Enhancement:**
+   - Enhance the AAS viewer with a Topology Editor to visualize and edit the relationships between AAS entities.
 
-    Implementation and Testing:
-        Develop and thoroughly test all system components to ensure functionality and reliability.
+5. **Drag & Drop Mechanism:**
+   - Implement a Drag & Drop mechanism between the AAS viewer and the Topology Editor to simplify AAS modeling.
 
-    User Documentation:
-        Create structured online user documentation using mkDocs to guide users on system usage and configuration.
+6. **Topology Loading and Saving:**
+   - Enable users to load and save topologies in the JSON file format, with AAS referencing to maintain data integrity.
 
-    Github Hosting:
-        Host the entire system and its components on Github for easy access and collaboration.
+7. **Implementation and Testing:**
+   - Develop and thoroughly test all system components to ensure functionality and reliability.
+
+8. **User Documentation:**
+   - Create structured online user documentation using mkDocs to guide users on system usage and configuration.
+
+9. **Github Hosting:**
+   - Host the entire system and its components on Github for easy access and collaboration.
 
 # Requirements
 
@@ -53,6 +55,9 @@ Users should be able to utilize the generated SVGs in the AntV Editor seamlessly
 
 The system will be considered acceptable when:
 * All functional and non-functional requirements are met.
+
 * The system passes rigorous testing and quality assurance.
+
 * The user documentation is complete and accessible.
+
 * The system is hosted and available on Github.
