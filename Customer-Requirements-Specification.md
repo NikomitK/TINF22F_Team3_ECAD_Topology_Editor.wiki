@@ -47,3 +47,13 @@ Users should be able to utilize the generated SVGs in the AntV Editor seamlessly
 * Scalability: The system should be scalable to accommodate future expansions and larger AAS models.
 
 * Documentation: Comprehensive user documentation should be provided to guide users effectively.
+
+
+# Acceptance Criteria
+
+The system will be considered acceptable when:
+
+    * All functional and non-functional requirements are met.
+    * The system passes rigorous testing and quality assurance.
+    * The user documentation is complete and accessible.
+    * The system is hosted and available on Github.
