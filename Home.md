@@ -1,6 +1,7 @@
 # Welcome to the TINF22F_Team3_ECAD_Topology_Editor wiki!
 
 ## About
+In the course of a graded project in the lecture "Software engineering," we got the task to think about how to enhance the usability of an application that enables the assembly of electrical wiring topologies from AAS models. This involved developing a web-based Topology Editor using AntV-React, which would be integrated with an existing AAS-Viewer. The application allows users to combine nodes (devices with electrical connections) and edges (electrical cables with connectors) to create topologies. Users can conveniently extract object information for nodes and edges from the AAS-Viewer via drag-and-drop. Furthermore, the nodes and their associated connection points are realistically represented using SVG graphics, and the application implicitly performs compatibility checks between node connections and edge connectors to ensure accurate topologies.
 
 ## Requirements
 * Identification of the main use cases and their associated usability concepts.
