@@ -8,12 +8,12 @@ The primary goal of this project is to develop a user-friendly web-based ECAD (E
 
 
 # Use Cases
-SVG Graphics Creation:
+* SVG Graphics Creation:
 The system must allow users to create SVG graphics with connection modeling.
 
-AntV Editor Integration:
+* AntV Editor Integration:
 Users should be able to utilize the generated SVGs in the AntV Editor seamlessly.
-AAS Server Setup:
+* AAS Server Setup:
         The system should facilitate the setup of an Asset Administration Shell (AAS) server with basic models, including devices and connections with ECAD     submodel information.
 
     Topology Editor Enhancement:
