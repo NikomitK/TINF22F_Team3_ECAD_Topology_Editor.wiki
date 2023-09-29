@@ -52,8 +52,7 @@ Users should be able to utilize the generated SVGs in the AntV Editor seamlessly
 # Acceptance Criteria
 
 The system will be considered acceptable when:
-
-    * All functional and non-functional requirements are met.
-    * The system passes rigorous testing and quality assurance.
-    * The user documentation is complete and accessible.
-    * The system is hosted and available on Github.
+* All functional and non-functional requirements are met.
+* The system passes rigorous testing and quality assurance.
+* The user documentation is complete and accessible.
+* The system is hosted and available on Github.
