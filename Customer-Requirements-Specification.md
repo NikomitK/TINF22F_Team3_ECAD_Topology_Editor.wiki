@@ -39,7 +39,11 @@ AAS Server Setup:
 # Usability Concepts
 
 User-Friendly Interface: The system should have an intuitive user interface for ease of use.
+
 Efficiency: Users should be able to perform tasks efficiently and with minimal effort.
+
 Data Integrity: Ensure that data integrity is maintained when working with AAS and topologies.
+
 Scalability: The system should be scalable to accommodate future expansions and larger AAS models.
+
 Documentation: Comprehensive user documentation should be provided to guide users effectively.
