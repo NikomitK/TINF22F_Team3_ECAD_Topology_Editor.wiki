@@ -35,11 +35,11 @@ The primary goal of this project is to develop a user-friendly web-based ECAD (E
 
 **User-Friendly Interface:**
 
-    The web-based editor should have an intuitive and user-friendly interface that allows users to easily manipulate and arrange nodes and edges.
+The web-based editor should have an intuitive and user-friendly interface that allows users to easily manipulate and arrange nodes and edges.
 
 **Security Measures:**
 
-    Ensure the security of user data, especially when extracting information from AAS models, to protect sensitive industrial information.
+Ensure the security of user data, especially when extracting information from AAS models, to protect sensitive industrial information.
 
 **AAS Server Setup:**
    - The system should facilitate the setup of an Asset Administration Shell (AAS) server with basic models, including devices and connections with ECAD submodel information.
@@ -56,7 +56,7 @@ The primary goal of this project is to develop a user-friendly web-based ECAD (E
 
 **Testing and Quality Assurance:**
 
-    Thoroughly test the system to identify and address any bugs or issues, ensuring the editor's reliability and stability.
+Thoroughly test the system to identify and address any bugs or issues, ensuring the editor's reliability and stability.
 
 # Usability Concepts
 
