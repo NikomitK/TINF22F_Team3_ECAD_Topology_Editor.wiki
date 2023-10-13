@@ -29,8 +29,16 @@ The primary goal of this project is to develop a user-friendly web-based ECAD (E
 
 # Requirements
 
-**Github Hosting:**
-   - Host the entire system and its components on Github for easy access and collaboration.
+**Implicit Compatibility Check:**
+
+   - The system should perform an implicit compatibility check to ensure that the connection points on nodes are compatible with the connectors on edges to avoid configuration errors.
+
+**User-Friendly Interface:**
+
+    The web-based editor should have an intuitive and user-friendly interface that allows users to easily manipulate and arrange nodes and edges.
+**Security Measures:**
+
+    Ensure the security of user data, especially when extracting information from AAS models, to protect sensitive industrial information.
 
 **AAS Server Setup:**
    - The system should facilitate the setup of an Asset Administration Shell (AAS) server with basic models, including devices and connections with ECAD submodel information.
@@ -44,6 +52,10 @@ The primary goal of this project is to develop a user-friendly web-based ECAD (E
 
 **User Documentation:**
    - Create structured online user documentation using mkDocs to guide users on system usage and configuration.
+
+**Testing and Quality Assurance:**
+
+    Thoroughly test the system to identify and address any bugs or issues, ensuring the editor's reliability and stability.
 
 # Usability Concepts
 
