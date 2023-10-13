@@ -31,13 +31,13 @@ The primary goal of this project is to develop a user-friendly web-based ECAD (E
 
 1. **Implicit Compatibility Check:**
 
-   - The system should perform an implicit compatibility check to ensure that the connection points on nodes are compatible with the connectors on edges to avoid configuration errors.
+   - The system should perform an implicit compatibility check to ensure that the connection points on nodes are compatible with the connectors on edges to  avoid configuration errors.
 
 2. **User-Friendly Interface:**
-- The web-based editor should have an intuitive and user-friendly interface that allows users to easily manipulate and arrange nodes and edges.
+   - The web-based editor should have an intuitive and user-friendly interface that allows users to easily manipulate and arrange nodes and edges.
 
 3. **Security Measures:**
-- Ensure the security of user data, especially when extracting information from AAS models, to protect sensitive industrial information.
+   - Ensure the security of user data, especially when extracting information from AAS models, to protect sensitive industrial information.
 
 4. **AAS Server Setup:**
    - The system should facilitate the setup of an Asset Administration Shell (AAS) server with basic models, including devices and connections with ECAD submodel information.
@@ -46,7 +46,7 @@ The primary goal of this project is to develop a user-friendly web-based ECAD (E
    - The system must allow users to create SVG graphics with connection modeling.
 
 6. **Compatibility and Browser Support:**
-- The web-based editor should be compatible with a range of web browsers to ensure accessibility for a broad user base.
+   - The web-based editor should be compatible with a range of web browsers to ensure accessibility for a broad user base.
 
 7. **User Documentation:**
    - Create structured online user documentation using mkDocs to guide users on system usage and configuration.
