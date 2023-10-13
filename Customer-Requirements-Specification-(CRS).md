@@ -34,29 +34,23 @@ The primary goal of this project is to develop a user-friendly web-based ECAD (E
    - The system should perform an implicit compatibility check to ensure that the connection points on nodes are compatible with the connectors on edges to avoid configuration errors.
 
 **User-Friendly Interface:**
-
 The web-based editor should have an intuitive and user-friendly interface that allows users to easily manipulate and arrange nodes and edges.
 
 **Security Measures:**
-
 Ensure the security of user data, especially when extracting information from AAS models, to protect sensitive industrial information.
 
 **AAS Server Setup:**
    - The system should facilitate the setup of an Asset Administration Shell (AAS) server with basic models, including devices and connections with ECAD submodel information.
 
-**Topology Editor Enhancement:**
-   - Enhance the AAS viewer with a Topology Editor to visualize and edit the relationships between AAS entities.
 
  **SVG Graphics Creation:**
    - The system must allow users to create SVG graphics with connection modeling.
 
+Compatibility and Browser Support:
+The web-based editor should be compatible with a range of web browsers to ensure accessibility for a broad user base.
 
 **User Documentation:**
    - Create structured online user documentation using mkDocs to guide users on system usage and configuration.
-
-**Testing and Quality Assurance:**
-
-Thoroughly test the system to identify and address any bugs or issues, ensuring the editor's reliability and stability.
 
 # Usability Concepts
 
