@@ -1,8 +1,8 @@
 | Version | Date       | Author   | Comments                              |
 | ------- | ---------- | -------- | ------------------------------------- |
-| 1.0.0   | 2023-29-09 | Nico Anders| Initial release                        |
-| 1.1.0   | 2023-30-09| Nico Anders| Added Requirements and Use Cases|
-
+| 1.0.0   | 2023-29-09 | Nico Anders| Initial release                     |
+| 1.0.1  | 2023-30-09| Nico Anders| Added Requirements and Use Cases     |
+| 1.1.0   | 2023-13-10| Nico Anders, Simon Braun, Alexander Regemann| Updating the Use Cases and Requirements    |
 
 # Introduction
 
@@ -29,27 +29,26 @@ The primary goal of this project is to develop a user-friendly web-based ECAD (E
 
 # Requirements
 
-**Implicit Compatibility Check:**
+1. **Implicit Compatibility Check:**
 
    - The system should perform an implicit compatibility check to ensure that the connection points on nodes are compatible with the connectors on edges to avoid configuration errors.
 
-**User-Friendly Interface:**
-The web-based editor should have an intuitive and user-friendly interface that allows users to easily manipulate and arrange nodes and edges.
+2. **User-Friendly Interface:**
+- The web-based editor should have an intuitive and user-friendly interface that allows users to easily manipulate and arrange nodes and edges.
 
-**Security Measures:**
-Ensure the security of user data, especially when extracting information from AAS models, to protect sensitive industrial information.
+3. **Security Measures:**
+- Ensure the security of user data, especially when extracting information from AAS models, to protect sensitive industrial information.
 
-**AAS Server Setup:**
+4. **AAS Server Setup:**
    - The system should facilitate the setup of an Asset Administration Shell (AAS) server with basic models, including devices and connections with ECAD submodel information.
 
-
- **SVG Graphics Creation:**
+5. **SVG Graphics Creation:**
    - The system must allow users to create SVG graphics with connection modeling.
 
-Compatibility and Browser Support:
-The web-based editor should be compatible with a range of web browsers to ensure accessibility for a broad user base.
+6. **Compatibility and Browser Support:**
+- The web-based editor should be compatible with a range of web browsers to ensure accessibility for a broad user base.
 
-**User Documentation:**
+7. **User Documentation:**
    - Create structured online user documentation using mkDocs to guide users on system usage and configuration.
 
 # Usability Concepts
