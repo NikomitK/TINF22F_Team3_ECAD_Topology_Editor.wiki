@@ -36,6 +36,7 @@ The primary goal of this project is to develop a user-friendly web-based ECAD (E
 **User-Friendly Interface:**
 
     The web-based editor should have an intuitive and user-friendly interface that allows users to easily manipulate and arrange nodes and edges.
+
 **Security Measures:**
 
     Ensure the security of user data, especially when extracting information from AAS models, to protect sensitive industrial information.
