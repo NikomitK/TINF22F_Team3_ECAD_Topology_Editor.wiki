@@ -15,34 +15,35 @@ The primary goal of this project is to develop a user-friendly web-based ECAD (E
 
 # Use Cases
 
-1. **SVG Graphics Creation:**
-   - The system must allow users to create SVG graphics with connection modeling.
+1. **Assembling Electrical Wiring Topologies from AAS Models**
+   - The user can efficiently design and generate complex electrical wiring configurations.
 
-2. **AntV Editor Integration:**
-   - Users should be able to utilize the generated SVGs in the AntV Editor seamlessly.
-
-3. **AAS Server Setup:**
-   - The system should facilitate the setup of an Asset Administration Shell (AAS) server with basic models, including devices and connections with ECAD submodel information.
-
-4. **Topology Editor Enhancement:**
-   - Enhance the AAS viewer with a Topology Editor to visualize and edit the relationships between AAS entities.
-
-5. **Drag & Drop Mechanism:**
+2. **Drag & Drop Mechanism:**
    - Implement a Drag & Drop mechanism between the AAS viewer and the Topology Editor to simplify AAS modeling.
 
-6. **Topology Loading and Saving:**
+3. **Creating Electrical Topologies by Combining Nodes and Edges**
+   - The user should be able to combine nodes and edges into topologies.
+
+4. **Topology Loading and Saving:**
    - Enable users to load and save topologies in the JSON file format, with AAS referencing to maintain data integrity.
 
-7. **Implementation and Testing:**
-   - Develop and thoroughly test all system components to ensure functionality and reliability.
+# Requirements
 
-8. **User Documentation:**
-   - Create structured online user documentation using mkDocs to guide users on system usage and configuration.
-
-9. **Github Hosting:**
+**Github Hosting:**
    - Host the entire system and its components on Github for easy access and collaboration.
 
-# Requirements
+**AAS Server Setup:**
+   - The system should facilitate the setup of an Asset Administration Shell (AAS) server with basic models, including devices and connections with ECAD submodel information.
+
+**Topology Editor Enhancement:**
+   - Enhance the AAS viewer with a Topology Editor to visualize and edit the relationships between AAS entities.
+
+ **SVG Graphics Creation:**
+   - The system must allow users to create SVG graphics with connection modeling.
+
+
+**User Documentation:**
+   - Create structured online user documentation using mkDocs to guide users on system usage and configuration.
 
 # Usability Concepts
 
