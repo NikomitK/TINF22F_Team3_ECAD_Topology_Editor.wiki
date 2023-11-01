@@ -30,7 +30,7 @@ UC-004 | Topology Loading and Saving | Enable users to load and save topologies 
 
 //Space for image or model demonstrations if needed//
 
-# Requirments
+# Software Requirments
 
 Req 1: Compatibility Check between Nodes and Edges
 
@@ -40,37 +40,34 @@ Req 1: Compatibility Check between Nodes and Edges
 |----------------------------|-------------------------------------------|------------------------------|
 | Node to Edge connection information| //Check with the developer team          | Compatibility validation     |
 
-
 **Acceptance Criteria:** The requirement is met when the compatibility check process validates the connection points correctly.
 ---
 
-Req 3: Security Measures
+Req 2: Security Measures
 
 **Description:** Ensure the security of user data, especially when extracting information from AAS models, to protect sensitive industrial information.
 
 | Input                | Processing                       | Output                   |
 |----------------------|---------------------------------|--------------------------|
-| User data            | //Check with developer Team    | Safe data extraction   |
-| AAS model data       |                                 |                          |
+| User and AAS model data | //Check with developer Team    | Safe data extraction   |
 
 **Acceptance Criteria:** The requirement is met when user data is safely extracted from AAS models without compromising sensitive information.
 
 ---
 
-Req 4: AAS Server Setup
+Req 3: AAS Server Setup
 
 **Description:** The system should facilitate the setup of an Asset Administration Shell (AAS) server with basic models, including devices and connections with ECAD submodel information.
 
 | Input                        | Processing                                  | Output                     |
 |------------------------------|--------------------------------------------|----------------------------|
 | AAS server configuration     | Server setup automation process             | Functional AAS server setup |
-| Basic AAS models and data    |                                            |                            |
 
 **Acceptance Criteria:** The requirement is met when the AAS server is set up successfully with the required basic models and ECAD submodel information.
 
 ---
 
-Req 5: SVG Graphics Creation
+Req 4: SVG Graphics Creation
 
 **Description:** The system must allow users to create SVG graphics with connection modeling.
 
@@ -83,7 +80,7 @@ Req 5: SVG Graphics Creation
 
 ---
 
-Req 6: Compatibility and Browser Support
+Req 5: Compatibility and Browser Support
 
 **Description:** The web-based editor should be compatible with a range of web browsers to ensure accessibility for a broad user base.
 
