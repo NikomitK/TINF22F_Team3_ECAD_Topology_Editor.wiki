@@ -13,37 +13,31 @@ This SRS outlines the key features and functionality of the proposed system, inc
 
 # Use Cases
 
-<html>
-<body>
-<!--StartFragment-->
+| Use Case ID | Use Case Name                                | Use Case Objective                                   | Conditions to Trigger | System Involved      | Success Bound        | Post-conditions                          | Users           |
+|-------------|---------------------------------------------|-----------------------------------------------------|------------------------|----------------------|----------------------|----------------------------------------|-----------------|
+| UC-001      | Assembling Electrical Wiring Topologies    | Enable users to design complex electrical topologies | User interacts with AAS viewer and Topology Editor | Topology Editor, AAS Viewer | Electrical topology is successfully designed | Created electrical topology is saved and can be edited further | Engineers, Designers |
+| UC-002      | Drag & Drop Mechanism                       | Simplify AAS modeling by enabling Drag & Drop         | User interacts with AAS viewer and Topology Editor | Topology Editor, AAS Viewer | Successful Drag & Drop operation | AAS model is modified with added elements | Engineers, Designers |
+| UC-003      | Creating Electrical Topologies              | Allow users to combine nodes and edges into topologies | User interacts with Topology Editor | Topology Editor | Electrical topology is successfully created | Created electrical topology is saved and can be edited further | Engineers, Designers |
+| UC-004      | Topology Loading and Saving                 | Enable users to load and save topologies             | User interacts with Topology Editor | Topology Editor | Successful loading and saving of topologies | Loaded and saved topologies maintain data integrity | Engineers, Designers |
 
-Use Case ID | Use Case Name | Use Case Objective | Conditions to Trigger | System Involved | Success Bound | Post-conditions | Users
--- | -- | -- | -- | -- | -- | -- | --
-UC-001 | Assembling Electrical Wiring Topologies | Enable users to design complex electrical topologies | User interacts with AAS viewer and Topology Editor | Topology Editor, AAS Viewer | Electrical topology is successfully designed | Created electrical topology is saved and can be edited further | Engineers, Designers
-UC-002 | Drag & Drop Mechanism | Simplify AAS modeling by enabling Drag & Drop | User interacts with AAS viewer and Topology Editor | Topology Editor, AAS Viewer | Successful Drag & Drop operation | AAS model is modified with added elements | Engineers, Designers
-UC-003 | Creating Electrical Topologies | Allow users to combine nodes and edges into topologies | User interacts with Topology Editor | Topology Editor | Electrical topology is successfully created | Created electrical topology is saved and can be edited further | Engineers, Designers
-UC-004 | Topology Loading and Saving | Enable users to load and save topologies | User interacts with Topology Editor | Topology Editor | Successful loading and saving of topologies | Loaded and saved topologies maintain data integrity | Engineers, Designers
-
-<!--EndFragment-->
-</body>
-</html>
 
 //Space for image or model demonstrations if needed//
 
 # Software Requirments
 
-Req 1: Compatibility Check between Nodes and Edges
+## /REQ1/: Compatibility Check between Nodes and Edges
 
 **Description:** The system should perform an implicit compatibility check to ensure that the connection points on nodes are compatible with the connectors on edges to avoid configuration errors.
 
 | Input                      | Processing                                | Output                       |
 |----------------------------|-------------------------------------------|------------------------------|
-| Node to Edge connection information| //Check with the developer team          | Compatibility validation     |
+| Node to Edge connection information| //Check with the developer team   | Compatibility validation     |
 
 **Acceptance Criteria:** The requirement is met when the compatibility check process validates the connection points correctly.
+
 ---
 
-Req 2: Security Measures
+## /REQ2/: Security Measures
 
 **Description:** Ensure the security of user data, especially when extracting information from AAS models, to protect sensitive industrial information.
 
@@ -55,7 +49,7 @@ Req 2: Security Measures
 
 ---
 
-Req 3: AAS Server Setup
+## /REQ3/: AAS Server Setup
 
 **Description:** The system should facilitate the setup of an Asset Administration Shell (AAS) server with basic models, including devices and connections with ECAD submodel information.
 
@@ -67,7 +61,7 @@ Req 3: AAS Server Setup
 
 ---
 
-Req 4: SVG Graphics Creation
+## /REQ4/: SVG Graphics Creation
 
 **Description:** The system must allow users to create SVG graphics with connection modeling.
 
@@ -80,7 +74,7 @@ Req 4: SVG Graphics Creation
 
 ---
 
-Req 5: Compatibility and Browser Support
+## /REQ5/: Compatibility and Browser Support
 
 **Description:** The web-based editor should be compatible with a range of web browsers to ensure accessibility for a broad user base.
 
