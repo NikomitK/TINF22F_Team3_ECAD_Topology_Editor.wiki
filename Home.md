@@ -31,4 +31,4 @@ In the course of a graded project in the lecture "Software engineering," we got 
 * Bodenmüller, Nikolas (System Architect)
 * Kunath, Ralf (Documentation)
 * Braun, Simon (Developer)
-* Regemann, Alex (Developer)
+* Regemann, Alexander (Developer)
