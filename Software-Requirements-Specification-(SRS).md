@@ -38,8 +38,8 @@ Req 1: Compatibility Check between Nodes and Edges
 
 | Input                      | Processing                                | Output                       |
 |----------------------------|-------------------------------------------|------------------------------|
-| Node connection information | //Check with the developer team          | Compatibility validation     |
-| Edge connector information  |                                           |                              |
+| Node to Edge connection information| //Check with the developer team          | Compatibility validation     |
+
 
 **Acceptance Criteria:** The requirement is met when the compatibility check process validates the connection points correctly.
 ---
