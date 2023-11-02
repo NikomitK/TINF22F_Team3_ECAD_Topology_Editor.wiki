@@ -3,6 +3,8 @@
 | 1.0.0   | 2023-28-10 | Aziz Carducci| Started Document, added layout    |
 | 1.1.0   | 2023-29-10 | Aziz Carducci| Introduced Use Cases              |
 | 1.2.0   | 2023-01-11 | Aziz Carducci| Added Requirments                 |
+| 1.3.0   | 2023-02-11 | Aziz Carducci| fixed Requirments before the meeting                |
+
 
 
 # Purpose
@@ -35,7 +37,7 @@ This SRS outlines the key features and functionality of the proposed system, inc
 
 ---
 
-## /REQ3/: AAS Server Setup
+## /REQ2/: AAS Server Setup
 
 **Description:** The system should facilitate the setup of an Asset Administration Shell (AAS) server with basic models, including devices and connections with ECAD submodel information.
 
@@ -47,7 +49,7 @@ This SRS outlines the key features and functionality of the proposed system, inc
 
 ---
 
-## /REQ4/: SVG Graphics Creation
+## /REQ3/: SVG Graphics Creation
 
 **Description:** The system must allow users to create SVG graphics with connection modeling.
 
@@ -60,7 +62,7 @@ This SRS outlines the key features and functionality of the proposed system, inc
 
 ---
 
-## /REQ5/: Compatibility and Browser Support
+## /REQ4/: Compatibility and Browser Support
 
 **Description:** The web-based editor should be compatible with a range of web browsers to ensure accessibility for a broad user base.
 
