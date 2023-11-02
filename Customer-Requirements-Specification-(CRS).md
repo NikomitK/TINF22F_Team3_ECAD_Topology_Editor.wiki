@@ -3,6 +3,7 @@
 | 1.0.0   | 2023-29-09 | Nico Anders| Initial release                     |
 | 1.0.1  | 2023-30-09| Nico Anders| Added Requirements and Use Cases     |
 | 1.1.0   | 2023-13-10| Nico Anders, Simon Braun, Alexander Regemann| Updating the Use Cases and Requirements    |
+| 1.1.1  | 2023-02-11| Sven Sendke| Corrected the Requirements     |
 
 # Introduction
 
@@ -36,19 +37,16 @@ The primary goal of this project is to develop a user-friendly web-based ECAD (E
 2. **User-Friendly Interface:**
    - The web-based editor should have an intuitive and user-friendly interface that allows users to easily manipulate and arrange nodes and edges.
 
-3. **Security Measures:**
-   - Ensure the security of user data, especially when extracting information from AAS models, to protect sensitive industrial information.
-
-4. **AAS Server Setup:**
+3. **AAS Server Setup:**
    - The system should facilitate the setup of an Asset Administration Shell (AAS) server with basic models, including devices and connections with ECAD submodel information.
 
-5. **SVG Graphics Creation:**
+4. **SVG Graphics Creation:**
    - The system must allow users to create SVG graphics with connection modeling.
 
-6. **Compatibility and Browser Support:**
+5. **Compatibility and Browser Support:**
    - The web-based editor should be compatible with a range of web browsers to ensure accessibility for a broad user base.
 
-7. **User Documentation:**
+6. **User Documentation:**
    - Create structured online user documentation using mkDocs to guide users on system usage and configuration.
 
 # Usability Concepts
