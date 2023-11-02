@@ -21,8 +21,6 @@ This SRS outlines the key features and functionality of the proposed system, inc
 | UC-004      | Topology Loading and Saving                 | Enable users to load and save topologies             | User interacts with Topology Editor | Topology Editor | Successful loading and saving of topologies | Loaded and saved topologies maintain data integrity | Engineers, Designers |
 
 
-//Space for image or model demonstrations if needed//
-
 # Software Requirments
 
 ## /REQ1/: Compatibility Check between Nodes and Edges
@@ -34,18 +32,6 @@ This SRS outlines the key features and functionality of the proposed system, inc
 | Node to Edge connection information| //Check with the developer team   | Compatibility validation     |
 
 **Acceptance Criteria:** The requirement is met when the compatibility check process validates the connection points correctly.
-
----
-
-## /REQ2/: Security Measures
-
-**Description:** Ensure the security of user data, especially when extracting information from AAS models, to protect sensitive industrial information.
-
-| Input                | Processing                       | Output                   |
-|----------------------|---------------------------------|--------------------------|
-| User and AAS model data | //Check with developer Team    | Safe data extraction   |
-
-**Acceptance Criteria:** The requirement is met when user data is safely extracted from AAS models without compromising sensitive information.
 
 ---
 
