@@ -24,6 +24,7 @@ The primary goal of this project is to develop a user-friendly web-based ECAD (E
 - AntV Editor Integration: Seamless integration with the AntV Editor, allowing users to work with generated SVGs within the editor.
 - AAS Server Setup: The system provides the ability to set up an AAS server with basic models, including devices and connections, incorporating ECAD submodel information.
 - Topology Editor Enhancement: Enhancing the AAS viewer with a Topology Editor to enable users to visualize and edit relationships between AAS entities.
+- Connections and compability: Checking between node and edges
 - Drag & Drop Mechanism: Implementation of a Drag & Drop mechanism between the AAS viewer and the Topology Editor to simplify AAS modeling.
 - Topology Loading and Saving: Enabling users to load and save topologies in the JSON file format while maintaining AAS referencing for data integrity.
 - Implementation and Testing: The development and thorough testing of all system components to ensure functionality and reliability.
