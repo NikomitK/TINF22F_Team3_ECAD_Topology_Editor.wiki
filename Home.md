@@ -4,25 +4,28 @@
 | ------- | ---------- | -------- | ------------------------------------- |
 | 1.0.0   | 2023-29-09 | Sven Sendke| Initial release                     |
 | 1.0.1   | 2023-29-09 | Sven Sendke| Corrected the library used          |
+| 1.1.0   | 2023-07-11 | Aziz Carducci | Sorted and added Requirements    |
 
 ## About
 In the course of a graded project in the lecture "Software engineering," we got the task to think about how to enhance the usability of an application that enables the assembly of electrical wiring topologies from AAS models. This involved developing a web-based Topology Editor using Angular, which would be integrated with an existing AAS-Viewer. The application allows users to combine nodes (devices with electrical connections) and edges (electrical cables with connectors) to create topologies. Users can conveniently extract object information for nodes and edges from the AAS-Viewer via drag-and-drop. Furthermore, the nodes and their associated connection points are realistically represented using SVG graphics, and the application implicitly performs compatibility checks between node connections and edge connectors to ensure accurate topologies.
 
 ## Requirements
-* Identification of the main use cases and their associated usability concepts.
+
+### Functional
+
 * Creation of SVG graphics with connection modeling.
-* Utilization of the SVGs in the AntV Editor.
 * Setting up an AAS (Asset Administration Shell) server with basic models (i.e., some devices and connections with ECAD submodel information).
 * Enhancement of the AAS viewer with the Topology Editor.
 * Development of a Drag & Drop mechanism between the AAS viewer and the Topology Editor.
 * Loading and saving topologies in the JSON file format with AAS referencing.
 * Implementation and testing.
-* Creation and linking of a structured online user documentation with mkDocs.
-* Hosting the functionality within the Github project.
-
-### Functional
 
 ### Non-functional
+
+* Hosting the functionality within the Github project.
+* Identification of the main use cases and their associated usability concepts.
+* Creation and linking of a structured online user documentation with mkDocs.
+
 
 ## Design and Software development by
 * Anders, Nico (Project Lead)
