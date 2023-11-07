@@ -19,7 +19,7 @@ The primary goal of this project is to develop a user-friendly web-based ECAD (E
 
 # In-Scope Components
 
-The following components and functionalities are within the project's scope:
+**The following components and functionalities are within the project's scope:**
 - SVG Graphics Creation: Users can create and edit SVG graphics with connection modeling through the system.
 - AntV Editor Integration: Seamless integration with the AntV Editor, allowing users to work with generated SVGs within the editor.
 - AAS Server Setup: The system provides the ability to set up an AAS server with basic models, including devices and connections, incorporating ECAD submodel information.
@@ -31,7 +31,7 @@ The following components and functionalities are within the project's scope:
 - Github Hosting: Hosting the entire system and its components on Github for easy access and collaboration.
 
 # Out-of-Scope Items
-The project scope does not encompass the following:
+**The project scope does not encompass the following:**
 - Development of features or functionalities not explicitly mentioned in the CRS.
 - Integration with third-party systems or services that are not specified in the CRS.
 - Detailed graphical design elements, which will be addressed as part of the development process but are not explicitly defined in the scope.
