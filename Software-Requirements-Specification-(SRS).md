@@ -3,7 +3,7 @@
 | 1.0.0   | 2023-28-10 | Aziz Carducci| Started Document, added layout    |
 | 1.1.0   | 2023-29-10 | Aziz Carducci| Introduced Use Cases              |
 | 1.2.0   | 2023-01-11 | Aziz Carducci| Added Requirments                 |
-| 1.3.0   | 2023-02-11 | Aziz Carducci| fixed Requirments before the meeting                |
+| 1.3.0   | 2023-04-11 | Aziz Carducci| Fixed Layout, added Requirements |
 
 
 
@@ -23,21 +23,9 @@ This SRS outlines the key features and functionality of the proposed system, inc
 | UC-004      | Topology Loading and Saving                 | Enable users to load and save topologies             | User interacts with Topology Editor | Topology Editor | Successful loading and saving of topologies | Loaded and saved topologies maintain data integrity | Engineers, Designers |
 
 
-# Software Requirments
+# Functional Requirments
 
-## /REQ1/: Compatibility Check between Nodes and Edges
-
-**Description:** The system should perform an implicit compatibility check to ensure that the connection points on nodes are compatible with the connectors on edges to avoid configuration errors.
-
-| Input                      | Processing                                | Output                       |
-|----------------------------|-------------------------------------------|------------------------------|
-| Node to Edge connection information| //Check with the developer team   | Compatibility validation     |
-
-**Acceptance Criteria:** The requirement is met when the compatibility check process validates the connection points correctly.
-
----
-
-## /REQ2/: AAS Server Setup
+## /REQ1/: AAS Server Setup
 
 **Description:** The system should facilitate the setup of an Asset Administration Shell (AAS) server with basic models, including devices and connections with ECAD submodel information.
 
@@ -49,20 +37,82 @@ This SRS outlines the key features and functionality of the proposed system, inc
 
 ---
 
-## /REQ3/: SVG Graphics Creation
+## /REQ2/: Drag and Drop Mechanism
+
+**Description:** Implement a Drag & Drop mechanism between the AAS viewer and the Topology Editor to simplify AAS modeling.
+
+| Input                       | Processing                                       | Output                       |
+|-----------------------------|-------------------------------------------------|------------------------------|
+|AAS viewer and Topology Editor| Development of Drag & Drop functionality        | Successful Drag & Drop operation |
+                                             
+
+**Acceptance Criteria:** The requirement is met when users can efficiently use the Drag & Drop mechanism to add elements from the AAS viewer to the Topology Editor.
+
+---
+
+## /REQ3/: Node to Edge Connection
+
+**Description:** The system should enable users to connect nodes and edges between the different AAS models
+
+| Input                 | Processing                           | Output                  |
+|-----------------------|--------------------------------------|-------------------------|
+| Node to Edge Connection| Development of connection functionality | Successful node to edge connection |
+                                      
+**Acceptance Criteria:** The requirement is met when users can successfully connect nodes and edges, and the connection is established without errors.
+
+---
+
+## /REQ4/: Compatibility Check between Nodes and Edges
+
+**Description:** The system should perform an implicit compatibility check to ensure that the connection points on nodes are compatible with the connectors on edges to avoid configuration errors.
+
+| Input                      | Processing                                | Output                       |
+|----------------------------|-------------------------------------------|------------------------------|
+| Node to Edge connection    | //Check with the developer team   | Compatibility validation     |
+
+**Acceptance Criteria:** The requirement is met when the compatibility check process validates the connection points correctly.
+
+---
+
+## /REQ5/: SVG Graphics Creation
 
 **Description:** The system must allow users to create SVG graphics with connection modeling.
 
-| Input                 | Processing                            | Output                  |
+| Input                 | Processing                           | Output                  |
 |-----------------------|--------------------------------------|-------------------------|
-| User actions          | //check with developer Team    | Created SVG graphics    |
-| Connection modeling   |                                      |                         |
+|  AAS Modeling with connections| //check with developer Team          | Created SVG graphics|
 
 **Acceptance Criteria:** The requirement is met when users can successfully create SVG graphics with connection modeling within the system.
 
 ---
 
-## /REQ4/: Compatibility and Browser Support
+# Non-Functional Requirements
+
+## /REQ6/: User Documentation
+
+**Description:** Create structured online user documentation using mkDocs to guide users on system usage and configuration.
+
+| Input             | Processing                           | Output              |
+|-------------------|-------------------------------------|---------------------|
+| User guide data   | Documentation creation and setup     | Online user manual |
+
+**Acceptance Criteria:** The requirement is met when the online user documentation is complete and accessible, providing effective guidance to users.
+
+---
+
+## /REQ7/: User-Friendly Interface
+
+**Description:** The web-based editor should have an intuitive and user-friendly interface that allows users to easily manipulate and arrange nodes and edges.
+
+| Input               | Processing                                   | Output                       |
+|---------------------|---------------------------------------------|------------------------------|
+| User interactions   | User interface design and development       | User-friendly interface      |
+
+**Acceptance Criteria:** The requirement is met when users can efficiently manipulate and arrange nodes and edges through the interface.
+
+---
+
+## /REQ8/: Compatibility and Browser Support
 
 **Description:** The web-based editor should be compatible with a range of web browsers to ensure accessibility for a broad user base.
 
@@ -73,6 +123,5 @@ This SRS outlines the key features and functionality of the proposed system, inc
 **Acceptance Criteria:** The requirement is met when the web-based editor functions correctly and is accessible across a range of supported web browsers.
 
 ---
-
 
 
