@@ -34,17 +34,17 @@ This SRS outlines the key features and functionality of the proposed system, inc
 **Acceptance Criteria:** The requirement is met when the AAS server is set up successfully with the required basic models and ECAD submodel information.
 
 ---
+Implementation of a topology editor inside the aas viewer
+### /REQ2/: Implementation of a Topology Editor inside the AAS Viewer
 
-### /REQ2/: Integration of AAS Viewer with the Topology Editor
-
-**Description:** Enhance the AAS viewer by integrating it with the Topology Editor to provide a seamless user experience and improved functionality.
+**Description:** Enhance the AAS viewer by implementing it with a Topology Editor to provide a seamless user experience and improved functionality.
 
 | Input                          | Processing                                       | Output                        |
 |--------------------------------|-------------------------------------------------|-------------------------------|
 | Integration of AAS Viewer and Topology Editor | Development of integration features | AAS Viewer and Topology Editor work seamlessly together |
 | User interactions with the integrated system |                                             | Improved functionality and usability |
 
-**Acceptance Criteria:** The enhancement is met when the AAS viewer is successfully integrated with the Topology Editor, and users can utilize the combined functionality to improve their workflow.
+**Acceptance Criteria:** The enhancement is met when the AAS viewer is successfully implemented with the Topology Editor, and users can utilize the combine functionality to improve their workflow.
 
 ---
 
@@ -60,8 +60,8 @@ This SRS outlines the key features and functionality of the proposed system, inc
 **Acceptance Criteria:** The requirement is met when users can efficiently use the Drag & Drop mechanism to add elements from the AAS viewer to the Topology Editor.
 
 ---
-
-### /REQ4/: Node to Edge Connection
+Assembling Electrical Wiring Topologies from AAS Models
+### /REQ4/: Node to Edge Connection with Electrical wiring
 
 **Description:** The system should enable users to connect nodes and edges between the different AAS models
 
