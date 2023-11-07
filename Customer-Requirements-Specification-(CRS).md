@@ -31,7 +31,7 @@ The primary goal of this project is to develop a user-friendly web-based ECAD (E
 - Github Hosting: Hosting the entire system and its components on Github for easy access and collaboration.
 
 # Out-of-Scope Items
-####The project scope does not encompass the following:####
+#### The project scope does not encompass the following: ####
 - Development of features or functionalities not explicitly mentioned in the CRS.
 - Integration with third-party systems or services that are not specified in the CRS.
 - Detailed graphical design elements, which will be addressed as part of the development process but are not explicitly defined in the scope.
