@@ -3,8 +3,8 @@
 | 1.0.0   | 2023-29-09 | Nico Anders| Initial release                     |
 | 1.0.1  | 2023-30-09| Nico Anders| Added Requirements and Use Cases     |
 | 1.1.0   | 2023-13-10| Nico Anders, Simon Braun, Alexander Regemann| Updating the Use Cases and Requirements    |
-| 1.1.1  | 2023-02-11| Sven Sendke| Corrected the Requirements     |
-
+| 1.1.1  | 2023-02-11| Sven Sendke| Removed one Requirement     |
+| 1.2.0  | 2023-02-11| Nico Anders | Added graphics     |
 # Introduction
 
 This Customer Requirement Specification (CRS) outlines the key requirements for the development of a system that encompasses various components including SVG graphics creation, AAS server setup, and integration with AntV Editor and Topology Editor. The system aims to provide a comprehensive solution for managing Asset Administration Shells (AAS) and associated usability concepts. The system will also include documentation and hosting on Github.
@@ -51,6 +51,8 @@ The primary goal of this project is to develop a user-friendly web-based ECAD (E
 
 # Usability Concepts
 
+This section displays the already known non-functional requirements needed for the product.
+
 * User-Friendly Interface: The system should have an intuitive user interface for ease of use.
 
 * Efficiency: Users should be able to perform tasks efficiently and with minimal effort.
@@ -61,6 +63,7 @@ The primary goal of this project is to develop a user-friendly web-based ECAD (E
 
 * Documentation: Comprehensive user documentation should be provided to guide users effectively.
 
+* Browser: The webpage shall work in every Browser supporting the HTML 5 standard.
 
 # Acceptance Criteria
 
