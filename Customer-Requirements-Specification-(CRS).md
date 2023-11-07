@@ -17,7 +17,7 @@ This Customer Requirement Specification (CRS) outlines the key requirements for 
 
 The primary goal of this project is to develop a user-friendly web-based ECAD (Electrical Computer-Aided Design) Topology Editor, integrated with the existing AAS viewer, to enable engineers and designers to efficiently assemble and manipulate electrical wiring topologies derived from AAS models. This tool aims to streamline the process of creating comprehensive electrical topologies, enhancing productivity and accuracy in the field of electrical design and engineering.
 
-# In-Scope Components:
+# In-Scope Components
 
 The following components and functionalities are within the project's scope:
 - SVG Graphics Creation: Users can create and edit SVG graphics with connection modeling through the system.
@@ -30,7 +30,7 @@ The following components and functionalities are within the project's scope:
 - User Documentation: The creation of structured online user documentation using mkDocs to guide users on system usage and configuration.
 - Github Hosting: Hosting the entire system and its components on Github for easy access and collaboration.
 
-# Out-of-Scope Items:
+# Out-of-Scope Items
 The project scope does not encompass the following:
 - Development of features or functionalities not explicitly mentioned in the CRS.
 - Integration with third-party systems or services that are not specified in the CRS.
