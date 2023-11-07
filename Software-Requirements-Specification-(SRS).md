@@ -1,9 +1,10 @@
-| Version | Date       | Author   | Comments                              |
-| ------- | ---------- | -------- | ------------------------------------- |
-| 1.0.0   | 2023-28-10 | Aziz Carducci| Started Document, added layout    |
-| 1.1.0   | 2023-29-10 | Aziz Carducci| Introduced Use Cases              |
-| 1.2.0   | 2023-01-11 | Aziz Carducci| Added Requirments                 |
-| 1.3.0   | 2023-04-11 | Aziz Carducci| Fixed Layout, added Requirements |
+| Version | Date       | Author        | Comments                          |
+| ------- | ---------- | --------      | --------------------------------- |
+| 1.0.0   | 2023-28-10 | Aziz Carducci | Started Document, added layout    |
+| 1.1.0   | 2023-29-10 | Aziz Carducci | Introduced Use Cases              |
+| 1.2.0   | 2023-01-11 | Aziz Carducci | Added requirments                 |
+| 1.2.1   | 2023-01-11 | Aziz Carducci | fixed requirements after meeting  |
+| 1.3.0   | 2023-04-11 | Aziz Carducci | Fixed Layout, added requirements  |
 
 ## Purpose
 The purpose of this Software Requirements Specification (SRS) is to provide a detailed description of the requirements for the development of a web-based ECAD Topology Editor, written in java-script with the Framework Angular, integrated with the existing AAS Viewer. The system aims to facilitate the assembly and manipulation of electrical wiring topologies derived from AAS models.
