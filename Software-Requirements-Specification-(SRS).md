@@ -5,15 +5,13 @@
 | 1.2.0   | 2023-01-11 | Aziz Carducci| Added Requirments                 |
 | 1.3.0   | 2023-04-11 | Aziz Carducci| Fixed Layout, added Requirements |
 
-
-
-# Purpose
+## Purpose
 The purpose of this Software Requirements Specification (SRS) is to provide a detailed description of the requirements for the development of a web-based ECAD Topology Editor, written in java-script with the Framework Angular, integrated with the existing AAS Viewer. The system aims to facilitate the assembly and manipulation of electrical wiring topologies derived from AAS models.
 
-# Scope
+## Scope
 This SRS outlines the key features and functionality of the proposed system, including the integration of Angular and SVG graphics creation, AAS server setup, and usability concepts. The system also includes documentation and will be hosted on Github.
 
-# Use Cases
+## Use Cases
 
 | Use Case ID | Use Case Name                                | Use Case Objective                                   | Conditions to Trigger | System Involved      | Success Bound        | Post-conditions                          | Users           |
 |-------------|---------------------------------------------|-----------------------------------------------------|------------------------|----------------------|----------------------|----------------------------------------|-----------------|
@@ -23,9 +21,9 @@ This SRS outlines the key features and functionality of the proposed system, inc
 | UC-004      | Topology Loading and Saving                 | Enable users to load and save topologies             | User interacts with Topology Editor | Topology Editor | Successful loading and saving of topologies | Loaded and saved topologies maintain data integrity | Engineers, Designers |
 
 
-# Functional Requirments
+## Functional Requirments
 
-## /REQ1/: AAS Server Setup
+### /REQ1/: AAS Server Setup
 
 **Description:** The system should facilitate the setup of an Asset Administration Shell (AAS) server with basic models, including devices and connections with ECAD submodel information.
 
@@ -37,7 +35,20 @@ This SRS outlines the key features and functionality of the proposed system, inc
 
 ---
 
-## /REQ2/: Drag and Drop Mechanism
+### /REQ2/: Integration of AAS Viewer with the Topology Editor
+
+**Description:** Enhance the AAS viewer by integrating it with the Topology Editor to provide a seamless user experience and improved functionality.
+
+| Input                          | Processing                                       | Output                        |
+|--------------------------------|-------------------------------------------------|-------------------------------|
+| Integration of AAS Viewer and Topology Editor | Development of integration features | AAS Viewer and Topology Editor work seamlessly together |
+| User interactions with the integrated system |                                             | Improved functionality and usability |
+
+**Acceptance Criteria:** The enhancement is met when the AAS viewer is successfully integrated with the Topology Editor, and users can utilize the combined functionality to improve their workflow.
+
+---
+
+### /REQ3/: Drag and Drop Mechanism
 
 **Description:** Implement a Drag & Drop mechanism between the AAS viewer and the Topology Editor to simplify AAS modeling.
 
@@ -50,7 +61,7 @@ This SRS outlines the key features and functionality of the proposed system, inc
 
 ---
 
-## /REQ3/: Node to Edge Connection
+### /REQ4/: Node to Edge Connection
 
 **Description:** The system should enable users to connect nodes and edges between the different AAS models
 
@@ -62,7 +73,7 @@ This SRS outlines the key features and functionality of the proposed system, inc
 
 ---
 
-## /REQ4/: Compatibility Check between Nodes and Edges
+### /REQ5/: Compatibility Check between Nodes and Edges
 
 **Description:** The system should perform an implicit compatibility check to ensure that the connection points on nodes are compatible with the connectors on edges to avoid configuration errors.
 
@@ -74,7 +85,7 @@ This SRS outlines the key features and functionality of the proposed system, inc
 
 ---
 
-## /REQ5/: SVG Graphics Creation
+### /REQ6/: SVG Graphics Creation
 
 **Description:** The system must allow users to create SVG graphics with connection modeling.
 
@@ -86,9 +97,9 @@ This SRS outlines the key features and functionality of the proposed system, inc
 
 ---
 
-# Non-Functional Requirements
+## Non-Functional Requirements
 
-## /REQ6/: User Documentation
+### /REQ7/: User Documentation
 
 **Description:** Create structured online user documentation using mkDocs to guide users on system usage and configuration.
 
@@ -100,7 +111,7 @@ This SRS outlines the key features and functionality of the proposed system, inc
 
 ---
 
-## /REQ7/: User-Friendly Interface
+### /REQ8/: User-Friendly Interface
 
 **Description:** The web-based editor should have an intuitive and user-friendly interface that allows users to easily manipulate and arrange nodes and edges.
 
@@ -112,7 +123,7 @@ This SRS outlines the key features and functionality of the proposed system, inc
 
 ---
 
-## /REQ8/: Compatibility and Browser Support
+### /REQ9/: Compatibility and Browser Support
 
 **Description:** The web-based editor should be compatible with a range of web browsers to ensure accessibility for a broad user base.
 
