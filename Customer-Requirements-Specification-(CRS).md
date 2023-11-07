@@ -3,7 +3,7 @@
 | 1.0.0   | 2023-29-09 | Nico Anders| Initial release                     |
 | 1.0.1  | 2023-30-09| Nico Anders| Added Requirements and Use Cases     |
 | 1.1.0   | 2023-13-10| Nico Anders, Simon Braun, Alexander Regemann| Updating the Use Cases and Requirements    |
-| 1.1.1  | 2023-02-11| Sven Sendke| Removed one Requirement     |
+| 1.1.1  | 2023-02-11| Nico Anders | Removed one Requirement     |
 | 1.2.0  | 2023-03-11| Nico Anders | Added graphics     |
 | 1.2.1  | 2023-04-11| Nico Anders | Final Additions |
 | 1.3.0  | 2023-05-11| Nico Anders | Added Scope |
