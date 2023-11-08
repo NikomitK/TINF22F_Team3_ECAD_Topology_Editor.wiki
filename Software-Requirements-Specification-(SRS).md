@@ -35,7 +35,7 @@ This SRS outlines the key features and functionality of the proposed system, inc
 **Acceptance Criteria:** The requirement is met when the AAS server is set up successfully with the required basic models and ECAD submodel information.
 
 ---
-Implementation of a topology editor inside the aas viewer
+
 ### /REQ2/: Implementation of a Topology Editor inside the AAS Viewer
 
 **Description:** Enhance the AAS viewer by implementing it with a Topology Editor to provide a seamless user experience and improved functionality.
@@ -61,7 +61,7 @@ Implementation of a topology editor inside the aas viewer
 **Acceptance Criteria:** The requirement is met when users can efficiently use the Drag & Drop mechanism to add elements from the AAS viewer to the Topology Editor.
 
 ---
-Assembling Electrical Wiring Topologies from AAS Models
+
 ### /REQ4/: Node to Edge Connection with Electrical wiring
 
 **Description:** The system should enable users to connect nodes and edges between the different AAS models
