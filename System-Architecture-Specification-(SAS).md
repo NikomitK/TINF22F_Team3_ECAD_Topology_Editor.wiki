@@ -1,3 +1,11 @@
+
+| Version | Date       | Author   | Comments                              |
+| ------- | ---------- | -------- | ------------------------------------- |
+| 0.1   | 2023-27-10 | Nikolas Bodenmüller| Created Document, added structure, added initial content                      |
+| 0.2   | 2023-29-10 | Nikolas Bodenmüller| Review of details          |
+| 1.0   | 2023-07-11 | Aziz Carducci | Final polish    |
+
+
 # Introduction
 The goal of this project is to enhance a web-based application, which allows users to view AAS-Components, by adding the feature to create topologies with AAS-Components.
 
