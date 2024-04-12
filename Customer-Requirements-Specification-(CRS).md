@@ -1,14 +1,14 @@
 | Version | Date       | Author   | Comments                              |
 | ------- | ---------- | -------- | ------------------------------------- |
-| 1.0.0   | 2023-29-09 | Nico Anders| Initial release                     |
-| 1.0.1  | 2023-30-09| Nico Anders| Added Requirements and Use Cases     |
-| 1.1.0   | 2023-13-10| Nico Anders, Simon Braun, Alexander Regemann| Updating the Use Cases and Requirements    |
-| 1.1.1  | 2023-02-11| Nico Anders | Removed one Requirement     |
-| 1.2.0  | 2023-03-11| Nico Anders | Added graphics     |
-| 1.2.1  | 2023-04-11| Nico Anders | Final Additions |
-| 1.3.0  | 2023-05-11| Nico Anders | Added Scope |
-| 1.3.1  | 2023-05-11| Nico Anders | Small changes, fixed spelling mistake and formulations |
-| 1.4.1  | 2024-04-12| Nico Anders | Added newly updated Requirement |
+| 1.0.0   | 29.09.2023| Nico Anders| Initial release                     |
+| 1.0.1  | 30.09.2023| Nico Anders| Added Requirements and Use Cases     |
+| 1.1.0   | 13.10.2023| Nico Anders, Simon Braun, Alexander Regemann| Updating the Use Cases and Requirements    |
+| 1.1.1  | 02.11.2023| Nico Anders | Removed one Requirement     |
+| 1.2.0  | 03.11.2023| Nico Anders | Added graphics     |
+| 1.2.1  | 04.11.2023| Nico Anders | Final Additions |
+| 1.3.0  | 05.11.2023| Nico Anders | Added Scope |
+| 1.3.1  | 05.11.2023| Nico Anders | Small changes, fixed spelling mistake and formulations |
+| 1.4.1  | 12.04.2024| Nico Anders | Added newly updated requirement |
 # Introduction
 
 This Customer Requirement Specification (CRS) outlines the key requirements for the development of a system that encompasses various components including SVG graphics creation, AAS server setup, and integration with AntV Editor and Topology Editor. The system aims to provide a comprehensive solution for managing Asset Administration Shells (AAS) and associated usability concepts. The system will also include documentation and hosting on Github.
