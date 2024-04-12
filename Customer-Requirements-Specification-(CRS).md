@@ -53,24 +53,35 @@ The primary goal of this project is to develop a user-friendly web-based ECAD (E
 
 # Requirements
 
-1. **Implicit Compatibility Check:**
+1. **Identification of the primary use cases and their associated usability concepts:**
+   - Conduct analysis to identify the key scenarios in which the system will be used and the corresponding aspects of usability to be addressed. This may involve user interviews, surveys, and analysis of similar systems.
 
-   - The system should perform an implicit compatibility check to ensure that the connection points on nodes are compatible with the connectors on edges to  avoid configuration errors.
+2. **Generation of SVG graphics with connectivity modeling:**
+   - Develop SVG (Scalable Vector Graphics) graphics that visually represent the system components and their connections. Ensure that the graphics accurately depict the relationships between elements within the system.
 
-2. **User-Friendly Interface:**
-   - The web-based editor should have an intuitive and user-friendly interface that allows users to easily manipulate and arrange nodes and edges.
+3. **Integration of SVGs into the AntV Editor:**
+   - Implement functionality to seamlessly import SVG graphics into the AntV Editor, a web-based graph visualization tool. Ensure compatibility and smooth interaction between the SVGs and the editor's features.
 
-3. **AAS Server Setup:**
-   - The system should facilitate the setup of an Asset Administration Shell (AAS) server with basic models, including devices and connections with ECAD submodel information.
+4. **Establishment of an Asset Administration Shell (AAS) server with foundational models:**
+   - Set up a server infrastructure to host the Asset Administration Shell (AAS), a digital representation of physical assets. Create basic models within the AAS server to represent system components and their attributes.
 
-4. **SVG Graphics Creation:**
-   - The system must allow users to create SVG graphics with connection modeling.
+5. **Enhancement of the AAS Viewer with the Topology Editor:**
+   - Extend the functionality of the AAS Viewer to include a Topology Editor, allowing users to visualize and manipulate the system's topology within the context of the AAS representation.
 
-5. **Compatibility and Browser Support:**
-   - The web-based editor should be compatible with a range of web browsers to ensure accessibility for a broad user base.
+6. **Development of a Drag & Drop mechanism between the AAS Viewer and the Topology Editor:**
+   - Implement a user-friendly Drag & Drop mechanism that enables seamless transfer of elements between the AAS Viewer and the Topology Editor. This feature should enhance user interaction and streamline topology editing.
 
-6. **User Documentation:**
-   - Create structured online user documentation using mkDocs to guide users on system usage and configuration.
+7. **Loading and saving of topologies in JSON file format with AAS referencing:**
+   - Develop functionality to load and save system topologies in JSON (JavaScript Object Notation) file format while ensuring proper referencing to AAS entities. This facilitates data exchange and interoperability with other systems.
+
+8. **Implementation and testing:**
+   - Code the required features based on the defined requirements and conduct thorough testing to verify functionality, performance, and reliability. Iteratively refine the implementation based on test results and user feedback.
+
+9. **Creation of a structured online user documentation using GitHub:**
+   - Compile comprehensive user documentation that provides clear instructions on how to use the system's features. Organize the documentation in a structured format and host it on GitHub for easy access and collaborative editing.
+
+10. **Hosting of the functionality within the GitHub project:**
+    - Ensure that all developed functionality, including code, documentation, and resources, is hosted within the GitHub project repository. This centralizes access to the project assets and facilitates collaboration among contributors.
 
 # Usability Concepts
 
