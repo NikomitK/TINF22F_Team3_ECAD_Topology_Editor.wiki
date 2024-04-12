@@ -8,7 +8,7 @@
 | 1.2.1  | 2023-04-11| Nico Anders | Final Additions |
 | 1.3.0  | 2023-05-11| Nico Anders | Added Scope |
 | 1.3.1  | 2023-05-11| Nico Anders | Small changes, fixed spelling mistake and formulations |
-
+| 1.4.1  | 2024-04-12| Nico Anders | Added newly updated Requirement |
 # Introduction
 
 This Customer Requirement Specification (CRS) outlines the key requirements for the development of a system that encompasses various components including SVG graphics creation, AAS server setup, and integration with AntV Editor and Topology Editor. The system aims to provide a comprehensive solution for managing Asset Administration Shells (AAS) and associated usability concepts. The system will also include documentation and hosting on Github.
