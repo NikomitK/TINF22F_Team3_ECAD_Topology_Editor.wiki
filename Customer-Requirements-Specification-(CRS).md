@@ -83,6 +83,10 @@ The primary goal of this project is to develop a user-friendly web-based ECAD (E
 10. **Hosting of the functionality within the GitHub project:**
     - Ensure that all developed functionality, including code, documentation, and resources, is hosted within the GitHub project repository. This centralizes access to the project assets and facilitates collaboration among contributors.
 
+When finished the Project should look like this
+
+![grafik](https://github.com/NikomitK/TINF22F_Team3_ECAD_Topology_Editor/assets/123823524/5808a911-c387-40a1-82a6-050a6c245775)
+
 # Usability Concepts
 
 This section displays the already known non-functional requirements needed for the product.
