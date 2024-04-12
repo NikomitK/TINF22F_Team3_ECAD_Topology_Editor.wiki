@@ -2,6 +2,7 @@
 | ------- | ---------- | --------      | --------------------------------- |
 | 1.0.0   | 12.04.2024 | Sven Sendke   | Started Document, added layout    |
 | 1.1.0   | 12.04.2024 | Sven Sendke   | Added Introduction                |
+| 1.2.0   | 12.04.2024 | Sven Sendke   | Added 1.1 to 1.3                  |
 
 ## Table of contents
 
@@ -21,6 +22,11 @@ This STP will verify whether the mentioned software performs well on all the req
 **TC** Test Case
 
 ### 1.3 Product names and attributes
+The following test object will be examined:
+| Ref.-Id | Product Number              | Product Name          | Product Description                                |
+| ------- | --------------------------- | --------------------- | -------------------------------------------------- |
+| 1       | Build v0.9 (commit cc2da04) | ECAD Topology Editor  | Web-based Topology Editor for AAS Model Assembly   |
+
 
 ## 2. Features
 
