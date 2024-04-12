@@ -1,9 +1,9 @@
 
 | Version | Date       | Author   | Comments                              |
 | ------- | ---------- | -------- | ------------------------------------- |
-| 0.1   | 2023-27-10 | Nikolas Bodenmüller| Created Document, added structure, added initial content                      |
-| 0.2   | 2023-29-10 | Nikolas Bodenmüller| Review of details          |
-| 1.0   | 2023-07-11 | Aziz Carducci | Final polish    |
+| 0.1   |  27.10.2023 | Nikolas Bodenmüller| Created Document, added structure, added initial content                      |
+| 0.2   | 29.10.2023 | Nikolas Bodenmüller| Review of details          |
+| 1.0   | 07.11.2023 | Aziz Carducci | Final polish    |
 
 
 # Introduction
