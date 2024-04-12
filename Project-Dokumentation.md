@@ -1,7 +1,7 @@
 | Version | Date       | Author   | Comments                              |
 | ------- | ---------- | -------- | ------------------------------------- |
 | 1.0.0   | 15.03.2024 | Nico Anders| Initial release and description |
-Project Documentation
+
 
 Project documentation is a critical aspect of software development, serving as a comprehensive record of a project's design, implementation, and operation. It encompasses various artifacts, including but not limited to:
 
