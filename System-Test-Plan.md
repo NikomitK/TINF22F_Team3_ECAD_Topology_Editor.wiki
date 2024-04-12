@@ -3,6 +3,7 @@
 | 1.0.0   | 12.04.2024 | Sven Sendke   | Started Document, added layout    |
 | 1.1.0   | 12.04.2024 | Sven Sendke   | Added Introduction                |
 | 1.2.0   | 12.04.2024 | Sven Sendke   | Added 1.1 to 1.3                  |
+| 1.3.0   | 12.04.2024 | Sven Sendke   | Added 2 and 3                     |
 
 ## Table of contents
 
@@ -32,7 +33,35 @@ The following test object will be examined:
 
 ## 3. Overall strategy and approach
 
+### 3.1 Testing strategy
+The test cases are based on the requirements specified in the SRS. More information about these can be found in Chapter 2: Features. Each requirement shall be covered by at least one test case. Where appropriate, equivalence classes will be used to improve the efficiency and coverage of the tests performed. The limits of possible inputs are also tested.
+
+### 3.2 System testing entrance criteria
+To begin system testing, the software must be signed off as complete by the development team.
+
+## 3.3 Test Preparation
+
+## 3.4 Testing Types
+
+### 3.4.1 Usability Testing
+User interface, cosmetic presentation and content are tested for accuracy and overall usability. The aim of usability testing is to ensure consistent and appropriate access and navigation to the different functionalities of the application.
+
+### 3.4.2 Functional Testing
+The aim of functional testing is to ensure that all the requirements and functionality specified in the SRS work as expected. This refers to functional requirements, business objectives or conditions, and other requirements that have come into scope during the course of the project (such as issue resolutions, change requests or feedback).
+
+## 3.5 Suspension Criteria and Resumption Requirements
+This section specifies the criteria for suspending all or part of the test activities for the items associated with this test plan.
+
+### 3.5.1 Suspension Criteria
+Testing will be suspended if an incident is found that does not allow the application to be tested further. If testing is suspended and changes are made to the front-end or back-end, they will be suspended until the test manager decides that the conditions for resuming testing have been met.
+
+### 3.5.2 Resumption Requirements
+Testing can be resumed when the functionality that caused the suspension has been fixed and successfully retested. In this case, the entire system test plan will be re-executed to ensure that the fix has not caused any other problems.
+
 ## 4. Test Equipment
+The requirements for testing are
+* A computer with a browser that supports HTML5 standards
+* A working internet connection
 
 ## 5. Test data
 
