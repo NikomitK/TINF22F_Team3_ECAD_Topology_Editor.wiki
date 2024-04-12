@@ -12,6 +12,16 @@ The tests described in this document are performed using manual testing methods.
 
 This test plan provides an overview of the system test, including the features to be tested, the test strategy and approach, the test equipment, and the various test suites and test cases.
 
+### 1.1 Scope 
+This STP will verify whether the mentioned software performs well on all the requirements and functionalities that have been described by the SRS (System Requirement Specification).
+
+### 1.2 Definitions
+**STP** System Test Plan\
+**TS** Test Suite\
+**TC** Test Case
+
+### 1.3 Product names and attributes
+
 ## 2. Features
 
 ## 3. Overall strategy and approach
