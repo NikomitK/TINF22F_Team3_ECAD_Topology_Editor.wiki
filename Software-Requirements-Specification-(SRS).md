@@ -1,10 +1,11 @@
-| Version | Date       | Author        | Comments                          |
-| ------- | ---------- | --------      | --------------------------------- |
-| 1.0.0   | 28.10.2023 | Aziz Carducci | Started Document, added layout    |
-| 1.1.0   | 29.10.2023 | Aziz Carducci | Introduced Use Cases              |
-| 1.2.0   | 01.11.2023 | Aziz Carducci | Added requirments                 |
-| 1.2.1   | 01.11.2023 | Aziz Carducci | fixed requirements after meeting  |
-| 1.3.0   | 04.11.2023 | Aziz Carducci | Fixed Layout, added requirements  |
+| Version | Date       | Author        | Comments                           |
+| ------- | ---------- | --------      | ---------------------------------- |
+| 1.0.0   | 28.10.2023 | Aziz Carducci | Started Document, added layout     |
+| 1.1.0   | 29.10.2023 | Aziz Carducci | Introduced Use Cases               |
+| 1.2.0   | 01.11.2023 | Aziz Carducci | Added requirments                  |
+| 1.2.1   | 01.11.2023 | Aziz Carducci | fixed requirements after meeting   |
+| 1.3.0   | 04.11.2023 | Aziz Carducci | Fixed Layout, added requirements   |
+| 1.4.0   | 19.04.2023 | Aziz Carducci | updated requirements after change  |
 
 ## Purpose
 The purpose of this Software Requirements Specification (SRS) is to provide a detailed description of the requirements for the development of a web-based ECAD Topology Editor, written in java-script with the Framework Angular, integrated with the existing AAS Viewer. The system aims to facilitate the assembly and manipulation of electrical wiring topologies derived from AAS models.
@@ -32,7 +33,7 @@ This SRS outlines the key features and functionality of the proposed system, inc
 |------------------------------|--------------------------------------------|----------------------------|
 | AAS server configuration     | Server setup automation process             | Functional AAS server setup |
 
-**Acceptance Criteria:** The requirement is met when the AAS server is set up successfully with the required basic models and ECAD submodel information.
+**Acceptance Criteria:** The requirement is met when the AAS server is set up successfully with the required basic models and ECAD submodel information. When no ECAD submodel is avaible, at least one connection for a power supply and one connection for a data connection. Corresponding atrributes should be defined and filled manually.
 
 ---
 
@@ -62,7 +63,7 @@ This SRS outlines the key features and functionality of the proposed system, inc
 
 ---
 
-### /REQ4/: Node to Edge Connection with Electrical wiring
+### /REQ4/: Node to Edge Connection with wires
 
 **Description:** The system should enable users to connect nodes and edges between the different AAS models
 
@@ -100,19 +101,7 @@ This SRS outlines the key features and functionality of the proposed system, inc
 
 ## Non-Functional Requirements
 
-### /REQ7/: User Documentation
-
-**Description:** Create structured online user documentation using mkDocs to guide users on system usage and configuration.
-
-| Input             | Processing                           | Output              |
-|-------------------|-------------------------------------|---------------------|
-| User guide data   | Documentation creation and setup     | Online user manual |
-
-**Acceptance Criteria:** The requirement is met when the online user documentation is complete and accessible, providing effective guidance to users.
-
----
-
-### /REQ8/: User-Friendly Interface
+### /REQ7/: User-Friendly Interface
 
 **Description:** The web-based editor should have an intuitive and user-friendly interface that allows users to easily manipulate and arrange nodes and edges.
 
@@ -124,7 +113,7 @@ This SRS outlines the key features and functionality of the proposed system, inc
 
 ---
 
-### /REQ9/: Compatibility and Browser Support
+### /REQ8/: Compatibility and Browser Support
 
 **Description:** The web-based editor should be compatible with a range of web browsers to ensure accessibility for a broad user base.
 
