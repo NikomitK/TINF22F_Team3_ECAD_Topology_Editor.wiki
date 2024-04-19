@@ -77,13 +77,13 @@ This SRS outlines the key features and functionality of the proposed system, inc
 
 ### /REQ5/: Compatibility Check between Nodes and Edges
 
-**Description:** The system should perform an implicit compatibility check to ensure that the connection points on nodes are compatible with the connectors on edges to avoid configuration errors.
+**Description:** The system shall perform an *abstract compatibility check* to ensure that the connection points on nodes are compatible with the connectors on edges to avoid configuration errors.
 
 | Input                      | Processing                                | Output                       |
 |----------------------------|-------------------------------------------|------------------------------|
 | Node to Edge connection    | //Check with the developer team   | Compatibility validation     |
 
-**Acceptance Criteria:** The requirement is met when the compatibility check process validates the connection points correctly.
+**Acceptance Criteria:** The requirement is met when the compatibility check process validates the connections on an *abstract level* correctly.
 
 ---
 
@@ -101,7 +101,7 @@ This SRS outlines the key features and functionality of the proposed system, inc
 
 ## Non-Functional Requirements
 
-### /REQ7/: User-Friendly Interface
+### /NF7/: User-Friendly Interface
 
 **Description:** The web-based editor should have an intuitive and user-friendly interface that allows users to easily manipulate and arrange nodes and edges.
 
@@ -113,7 +113,7 @@ This SRS outlines the key features and functionality of the proposed system, inc
 
 ---
 
-### /REQ8/: Compatibility and Browser Support
+### /NF8/: Compatibility and Browser Support
 
 **Description:** The web-based editor should be compatible with a range of web browsers to ensure accessibility for a broad user base.
 
