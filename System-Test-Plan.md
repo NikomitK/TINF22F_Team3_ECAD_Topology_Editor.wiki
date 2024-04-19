@@ -4,6 +4,7 @@
 | 1.1.0   | 12.04.2024 | Sven Sendke   | Added Introduction                |
 | 1.2.0   | 12.04.2024 | Sven Sendke   | Added 1.1 to 1.3                  |
 | 1.3.0   | 12.04.2024 | Sven Sendke   | Added 2 and 3                     |
+| 1.4.0   | 19.04.2024 | Sven Sendke   | Added table 2                     |
 
 ## Table of contents
 
@@ -30,6 +31,15 @@ The following test object will be examined:
 
 
 ## 2. Features
+The following requirements must be verified through the testing process. The table below shows the mapping between the requirements from the SRS and the corresponding test suites or test cases.
+| Requirement ID         | Functionality                                                | Priority | Test suite ID |
+|------------------------|--------------------------------------------------------------|----------|---------------|
+| REQ1: AAS Server Setup | Facilitate setup of AAS server with basic models, including devices and connections with ECAD submodel information. | High     |            |
+| REQ2: Implementation of a Topology Editor inside the AAS Viewer | Enhance AAS viewer with Topology Editor for seamless user experience and improved functionality. | High     |            |
+| REQ3: Drag and Drop Mechanism | Implement Drag & Drop between AAS viewer and Topology Editor to simplify modeling. | Medium   |            |
+| REQ4: Node to Edge Connection with wires | Enable users to connect nodes and edges between different AAS models. | High     |            |
+| REQ5: Compatibility Check between Nodes and Edges | Perform implicit compatibility check to ensure correct connections. | High     |            |
+| REQ6: SVG Graphics Creation | Allow users to create SVG graphics with connection modeling.  | Medium   |            |
 
 ## 3. Overall strategy and approach
 
