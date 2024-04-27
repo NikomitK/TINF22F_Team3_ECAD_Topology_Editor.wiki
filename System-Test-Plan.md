@@ -86,10 +86,10 @@ The requirements for testing are
 ### 6.1 Naming conventions
 Testcases and test suites will be named after the following structure:
 
-Test suite = TS- TSFUNC
-Test case = TC- TSFUNC - TCFUNC - SEQNR
-TSFUNC = Abbreviation for the related test suite
-TCFUNC = Abbreviation for the related requirement
+Test suite = TS- TSFUNC\
+Test case = TC- TSFUNC - TCFUNC - SEQNR\
+TSFUNC = Abbreviation for the related test suite\
+TCFUNC = Abbreviation for the related requirement\
 SEQNR = sequential numbering of testcase within test suite (001)
 
 ### 6.2 Test suite
