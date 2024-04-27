@@ -5,6 +5,7 @@
 | 1.2.0   | 12.04.2024 | Sven Sendke   | Added 1.1 to 1.3                  |
 | 1.3.0   | 12.04.2024 | Sven Sendke   | Added 2 and 3                     |
 | 1.4.0   | 19.04.2024 | Sven Sendke   | Added table 2                     |
+| 1.5.0   | 19.04.2024 | Sven Sendke   | Added table 3                     |
 
 ## Table of contents
 
@@ -34,15 +35,14 @@ The following test object will be examined:
 The following requirements must be verified through the testing process. The table below shows the mapping between the requirements from the SRS and the corresponding test suites or test cases.
 | Requirement ID         | Functionality                                                | Priority | Test suite ID |
 |------------------------|--------------------------------------------------------------|----------|---------------|
-| REQ1: AAS Server Setup | Facilitate setup of AAS server with basic models, including devices and connections with ECAD submodel information. | High     |            |
-| REQ2: Implementation of a Topology Editor inside the AAS Viewer | Enhance AAS viewer with Topology Editor for seamless user experience and improved functionality. | High     |            |
-| REQ3: Drag and Drop Mechanism | Implement Drag & Drop between AAS viewer and Topology Editor to simplify modeling. | Medium   |            |
-| REQ4: Node to Edge Connection with wires | Enable users to connect nodes and edges between different AAS models. | High     |            |
-| REQ5: Compatibility Check between Nodes and Edges | Perform implicit compatibility check to ensure correct connections. | High     |            |
-| REQ6: SVG Graphics Creation | Allow users to create SVG graphics with connection modeling.  | Medium   |            |
+| REQ1: AAS Server Setup | Facilitate setup of AAS server with basic models, including devices and connections with ECAD submodel information. | A |            |
+| REQ2: Implementation of a Topology Editor inside the AAS Viewer | Enhance AAS viewer with Topology Editor for seamless user experience and improved functionality. | A     |            |
+| REQ3: Drag and Drop Mechanism | Implement Drag & Drop between AAS viewer and Topology Editor to simplify modeling. | B |            |
+| REQ4: Node to Edge Connection with wires | Enable users to connect nodes and edges between different AAS models. | A |            |
+| REQ5: Compatibility Check between Nodes and Edges | Perform implicit compatibility check to ensure correct connections. | A |            |
+| REQ6: SVG Graphics Creation | Allow users to create SVG graphics with connection modeling.  | B |            |
 
 ## 3. Overall strategy and approach
-
 ### 3.1 Testing strategy
 The test cases are based on the requirements specified in the SRS. More information about these can be found in Chapter 2: Features. Each requirement shall be covered by at least one test case. Where appropriate, equivalence classes will be used to improve the efficiency and coverage of the tests performed. The limits of possible inputs are also tested.
 
@@ -50,9 +50,16 @@ The test cases are based on the requirements specified in the SRS. More informat
 To begin system testing, the software must be signed off as complete by the development team.
 
 ## 3.3 Test Preparation
+Before initiating the testing process, the following steps must be completed:
+
+1) Environment Setup:
+Ensure that the software application [TINF22F_Team3_ECAD_Topology_Editor](https://github.com/NikomitK/TINF22F_Team3_ECAD_Topology_Editor) is deployed in a suitable test environment that mimics the production environment as closely as possible.
+
+2) Test Data Preparation:
+Populate the servers with the relevant JSON test data, including different asset types, manufacturers and sub-models to simulate realistic usage scenarios.
+Prepare specific test data sets to cover all identified test cases, including assets with different characteristics (names, manufacturers, year of creation).
 
 ## 3.4 Testing Types
-
 ### 3.4.1 Usability Testing
 User interface, cosmetic presentation and content are tested for accuracy and overall usability. The aim of usability testing is to ensure consistent and appropriate access and navigation to the different functionalities of the application.
 
@@ -76,3 +83,13 @@ The requirements for testing are
 ## 5. Test data
 
 ## 6 Test specifications
+### 6.1 Naming conventions
+Testcases and test suites will be named after the following structure:
+
+Test suite = TS- TSFUNC
+Test case = TC- TSFUNC - TCFUNC - SEQNR
+TSFUNC = Abbreviation for the related test suite
+TCFUNC = Abbreviation for the related requirement
+SEQNR = sequential numbering of testcase within test suite (001)
+
+### 6.2 Test suite
