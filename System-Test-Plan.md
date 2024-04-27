@@ -6,6 +6,7 @@
 | 1.3.0   | 12.04.2024 | Sven Sendke   | Added 2 and 3                     |
 | 1.4.0   | 19.04.2024 | Sven Sendke   | Added table 2                     |
 | 1.5.0   | 19.04.2024 | Sven Sendke   | Added table 3                     |
+| 2.0.0   | 19.04.2024 | Sven Sendke   | Added table 5                     |
 
 ## Table of contents
 
@@ -81,6 +82,7 @@ The requirements for testing are
 * A working internet connection
 
 ## 5. Test data
+We will use ten selected JSON files, where each file contains a model.
 
 ## 6 Test specifications
 ### 6.1 Naming conventions
