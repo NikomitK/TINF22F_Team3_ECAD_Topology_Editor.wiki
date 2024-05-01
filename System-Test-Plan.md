@@ -100,9 +100,9 @@ SEQNR = sequential numbering of testcase within test suite (001)
 ### 6.2.1 Test case \<TC-SERVER-SETUP-001>
 
 | Testcase    |                                                                                                                    |
-| ----------- | ----------------------------------------------------------------------------------------------------------------- |
+| ----------- | ------------------------------------------------------------------------------------------------------------------ |
 | ID:         | TC-SERVER-SETUP-001                                                                                                |
-| Name:       |                                                                                                                    |
+| Name:       | Verify AAS Server Setup                                                                                            |                     
 | Req.-ID:    | REQ1                                                                                                               |
 | Description | Verify the setup of AAS server with basic models, including devices and connections with ECAD submodel information |
 
@@ -130,12 +130,12 @@ SEQNR = sequential numbering of testcase within test suite (001)
 
 ### 6.3.2 Test case \<TC-TOPOLOGYEDITOR-JSON-002>
 
-| Testcase    |               |
-| ----------- | --------------------------- |
-| ID:         | TC-TOPOLOGYEDITOR-JSON-002  |
-| Name:       |                             |
-| Req.-ID:    | REQ6                        |
-| Description |                             |
+| Testcase    |                                                                    |
+| ----------- | ------------------------------------------------------------------ |
+| ID:         | TC-TOPOLOGYEDITOR-JSON-002                                         |
+| Name:       | Load and save JSON-file                                            |
+| Req.-ID:    | REQ6                                                               |
+| Description | Test the ability to save and load a connection model in JSON format|
 
 | Teststeps    |                             |                             |
 | ------------ | --------------------------- | --------------------------- |
@@ -144,7 +144,7 @@ SEQNR = sequential numbering of testcase within test suite (001)
 | 2            |                             |                             |
 
 ## 6.4 Test suite \<TS-INTERFACE>
-### 6.4.1 Test case \<TC-INTERFACE-UIFUNCTIONALITY-002>
+### 6.4.1 Test case \<TC-INTERFACE-UIFUNCTIONALITY-001>
 
 | Testcase    |                                  |
 | ----------- | -------------------------------- |
@@ -159,11 +159,11 @@ SEQNR = sequential numbering of testcase within test suite (001)
 | 1            |                             |                             |
 | 2            |                             |                             |
 
-### 6.4.1 Test case \<TC-INTERFACE-ASSETMANAGEMENT-002>
+### 6.4.12 Test case \<TC-INTERFACE-ASSETMANAGEMENT-002>
 
 | Testcase    |                                  |
 | ----------- | -------------------------------- |
-| ID:         | TC-INTERFACE-ASSETMANAGEMENT-001 |
+| ID:         | TC-INTERFACE-ASSETMANAGEMENT-002 |
 | Name:       |                                  |
 | Req.-ID:    | REQ4, REQ5                       |
 | Description |                                  |
@@ -173,52 +173,3 @@ SEQNR = sequential numbering of testcase within test suite (001)
 | Step         | Action                      | Expected Result             |
 | 1            |                             |                             |
 | 2            |                             |                             |
-
-
-# TS-REQ1-AAS-Server-Setup
-## Test Case: TC-REQ1-AAS-Server-Setup-001
-- Description: Verify the setup of AAS server with basic models, including devices and connections with ECAD submodel information.
-- Test Steps:
-  1. Access the AAS server setup interface.
-  2. Add a basic model with devices and connections.
-- Expected Result: Models, devices, and connections are set up successfully.
-
-# TS-REQ2-Topology-Editor-in-AAS-Viewer
-## Test Case: TC-REQ2-Topology-Editor-in-AAS-Viewer-001
-- Description: Validate the integration of Topology Editor into AAS viewer for enhanced user experience.
-- Test Steps:
-  1. Open AAS viewer and navigate to Topology Editor.
-  2. Perform basic operations within the integrated Topology Editor.
-- Expected Result: Topology Editor functions seamlessly within AAS viewer.
-
-# TS-REQ3-Drag-and-Drop-Mechanism
-## Test Case: TC-REQ3-Drag-and-Drop-Mechanism-001
-- Description: Ensure Drag & Drop functionality between AAS viewer and Topology Editor.
-- Test Steps:
-  1. Drag an item from AAS viewer to Topology Editor.
-  2. Verify the dropped item appears correctly.
-- Expected Result: Successful Drag & Drop functionality.
-
-# TS-REQ4-Node-to-Edge-Connection
-## Test Case: TC-REQ4-Node-to-Edge-Connection-001
-- Description: Test the ability to connect nodes and edges between different AAS models.
-- Test Steps:
-  1. Select nodes and establish connections with edges.
-  2. Confirm connections are valid.
-- Expected Result: Nodes and edges are connected as expected.
-
-# TS-REQ5-Compatibility-Check
-## Test Case: TC-REQ5-Compatibility-Check-001
-- Description: Validate implicit compatibility check between nodes and edges.
-- Test Steps:
-  1. Attempt incompatible connections.
-  2. Check for error messages or warnings.
-- Expected Result: Incompatible connections are identified and prevented.
-
-# TS-REQ6-SVG-Graphics-Creation
-## Test Case: TC-REQ6-SVG-Graphics-Creation-001
-- Description: Test the ability to create SVG graphics with connection modeling.
-- Test Steps:
-  1. Use the Topology Editor to generate SVG graphics.
-  2. Verify SVG output.
-- Expected Result: SVG graphics are created successfully.
