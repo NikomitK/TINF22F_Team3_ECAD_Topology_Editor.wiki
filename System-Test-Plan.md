@@ -115,12 +115,12 @@ SEQNR = sequential numbering of testcase within test suite (001)
 ## 6.3 Test suite \<TS-TOPOLOGYEDITOR>
 ### 6.3.1 Test case \<TC-TOPOLOGYEDITOR-INTEGRATION-001>
 
-| Testcase    |               |
-| ----------- | --------------------------- |
-| ID:         | TC-TOPOLOGYEDITOR-INTEGRATION-001 |
-| Name:       |  |
-| Req.-ID:    | REQ2, REQ3 |
-| Description |  |
+| Testcase    |                                                                                                            |
+| ----------- | ---------------------------------------------------------------------------------------------------------- |
+| ID:         | TC-TOPOLOGYEDITOR-INTEGRATION-001                                                                          |
+| Name:       | Topology editor window                                                                                     |
+| Req.-ID:    | REQ2, REQ3                                                                                                 |
+| Description | The test case verifies the placement of the topology editor and if the items are displayed as they should. |
 
 | Teststeps    |                             |                             |
 | ------------ | --------------------------- | --------------------------- |
@@ -130,12 +130,12 @@ SEQNR = sequential numbering of testcase within test suite (001)
 
 ### 6.3.2 Test case \<TC-TOPOLOGYEDITOR-JSON-002>
 
-| Testcase    |                                                                    |
-| ----------- | ------------------------------------------------------------------ |
-| ID:         | TC-TOPOLOGYEDITOR-JSON-002                                         |
-| Name:       | Load and save JSON-file                                            |
-| Req.-ID:    | REQ6                                                               |
-| Description | Test the ability to save and load a connection model in JSON format|
+| Testcase    |                                                                                      |
+| ----------- | ------------------------------------------------------------------------------------ |
+| ID:         | TC-TOPOLOGYEDITOR-JSON-002                                                           |
+| Name:       | Load and save JSON-file                                                              |
+| Req.-ID:    | REQ6                                                                                 |
+| Description | The test case verifies the ability to save and load a connection model in JSON format|
 
 | Teststeps    |                             |                             |
 | ------------ | --------------------------- | --------------------------- |
@@ -144,14 +144,14 @@ SEQNR = sequential numbering of testcase within test suite (001)
 | 2            |                             |                             |
 
 ## 6.4 Test suite \<TS-INTERFACE>
-### 6.4.1 Test case \<TC-INTERFACE-UIFUNCTIONALITY-001>
+### 6.4.1 Test case \<TC-INTERFACE-UIFUNCTIONALITIES-001>
 
 | Testcase    |                                  |
 | ----------- | -------------------------------- |
-| ID:         | TC-INTERFACE-UIFUNCTIONALITY-002 |
+| ID:         | TC-INTERFACE-FUNCTIONALITIES-002 |
 | Name:       |                                  |
 | Req.-ID:    | REQ3, REQ4                       |
-| Description |                                  |
+| Description | The test case verifies that the elements interact correctly, i.e. that the drag & drop and connections work correctly. |                            
 
 | Teststeps    |                             |                             |
 | ------------ | --------------------------- | --------------------------- |
@@ -159,14 +159,14 @@ SEQNR = sequential numbering of testcase within test suite (001)
 | 1            |                             |                             |
 | 2            |                             |                             |
 
-### 6.4.2 Test case \<TC-INTERFACE-ASSETMANAGEMENT-002>
+### 6.4.2 Test case \<TC-INTERFACE-CONNECTIONS-002>
 
 | Testcase    |                                  |
 | ----------- | -------------------------------- |
-| ID:         | TC-INTERFACE-ASSETMANAGEMENT-002 |
-| Name:       |                                  |
+| ID:         | TC-INTERFACE-CONNECTIONS-002     |
+| Name:       | Nodes and edges connections |
 | Req.-ID:    | REQ4, REQ5                       |
-| Description |                                  |
+| Description | The test case checks that the connections are compatible and made correctly. |
 
 | Teststeps    |                             |                             |
 | ------------ | --------------------------- | --------------------------- |
