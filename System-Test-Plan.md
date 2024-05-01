@@ -144,12 +144,12 @@ SEQNR = sequential numbering of testcase within test suite (001)
 | 2            |                             |                             |
 
 ## 6.4 Test suite \<TS-INTERFACE>
-### 6.4.1 Test case \<TC-INTERFACE-UIFUNCTIONALITIES-001>
+### 6.4.1 Test case \<TC-INTERFACE-FUNCTIONALITIES-001>
 
 | Testcase    |                                  |
 | ----------- | -------------------------------- |
 | ID:         | TC-INTERFACE-FUNCTIONALITIES-002 |
-| Name:       |                                  |
+| Name:       | Drag & drop and connections functionalities                                 |
 | Req.-ID:    | REQ3, REQ4                       |
 | Description | The test case verifies that the elements interact correctly, i.e. that the drag & drop and connections work correctly. |                            
 
