@@ -159,7 +159,7 @@ SEQNR = sequential numbering of testcase within test suite (001)
 | 1            |                             |                             |
 | 2            |                             |                             |
 
-### 6.4.12 Test case \<TC-INTERFACE-ASSETMANAGEMENT-002>
+### 6.4.2 Test case \<TC-INTERFACE-ASSETMANAGEMENT-002>
 
 | Testcase    |                                  |
 | ----------- | -------------------------------- |
