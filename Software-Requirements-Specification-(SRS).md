@@ -5,7 +5,8 @@
 | 1.2.0   | 01.11.2023 | Aziz Carducci | Added requirments                  |
 | 1.2.1   | 01.11.2023 | Aziz Carducci | fixed requirements after meeting   |
 | 1.3.0   | 04.11.2023 | Aziz Carducci | Fixed Layout, added requirements   |
-| 1.4.0   | 19.04.2023 | Aziz Carducci | updated requirements after change  |
+| 1.4.0   | 19.04.2024 | Aziz Carducci | updated requirements after change  |
+| 1.5.0   | 01.05.2024 | Aziz Carducci | Changed Requirement 6              |
 
 ## Purpose
 The purpose of this Software Requirements Specification (SRS) is to provide a detailed description of the requirements for the development of a web-based ECAD Topology Editor, written in java-script with the Framework Angular, integrated with the existing AAS Viewer. The system aims to facilitate the assembly and manipulation of electrical wiring topologies derived from AAS models.
@@ -87,15 +88,15 @@ This SRS outlines the key features and functionality of the proposed system, inc
 
 ---
 
-### /REQ6/: SVG Graphics Creation
+### /REQ6/: JSON Creation
 
 **Description:** The system must allow users to create SVG graphics with connection modeling.
 
 | Input                 | Processing                           | Output                  |
 |-----------------------|--------------------------------------|-------------------------|
-|  AAS Modeling with connections| //check with developer Team          | Created SVG graphics|
+|  AAS Modeling with connections| //check with developer Team          | Created JSON file|
 
-**Acceptance Criteria:** The requirement is met when users can successfully create SVG graphics with connection modeling within the system.
+**Acceptance Criteria:** The requirement is met when users can successfully create JSON files with connection modeling within the system.
 
 ---
 
