@@ -96,107 +96,83 @@ TSFUNC = Abbreviation for the related test suite\
 TCFUNC = Abbreviation for the related requirement\
 SEQNR = sequential numbering of testcase within test suite (001)
 
-## 6.2 Test suite <TS-SERVER>
-### 6.2.1 Test case <TC-SERVER-SETUP-001>
-| Testcase    |               |
-| ----------- | --------------------------- |
-| ID:         | TC-SERVER-SETUP-001 |
-| ----------- | --------------------------- |
-| Name:       |  |
-| ----------- | --------------------------- |
-| Req.-ID:    | REQ1 |
-| ----------- | --------------------------- |
+## 6.2 Test suite \<TS-SERVER>
+### 6.2.1 Test case \<TC-SERVER-SETUP-001>
+
+| Testcase    |                                                                                                                    |
+| ----------- | ----------------------------------------------------------------------------------------------------------------- |
+| ID:         | TC-SERVER-SETUP-001                                                                                                |
+| Name:       |                                                                                                                    |
+| Req.-ID:    | REQ1                                                                                                               |
 | Description | Verify the setup of AAS server with basic models, including devices and connections with ECAD submodel information |
 
-| Teststeps    |               |
-| ------------ | --------------------------- |
-| Step         | Action | Expected Result   |
+| Teststeps    |                             |                             |
 | ------------ | --------------------------- | --------------------------- |
-| 1            |
-| ------------ | --------------------------- |
-| 2            |                             |
+| Step         | Action                      | Expected Result             |
+| 1            |                             |                             |
+| 2            |                             |                             |
 
-## 6.3 Test suite <TS-TOPOLOGYEDITOR>
-### 6.3.1 Test case <TC-TOPOLOGYEDITOR-INTEGRATION-001>
+## 6.3 Test suite \<TS-TOPOLOGYEDITOR>
+### 6.3.1 Test case \<TC-TOPOLOGYEDITOR-INTEGRATION-001>
 
 | Testcase    |               |
 | ----------- | --------------------------- |
 | ID:         | TC-TOPOLOGYEDITOR-INTEGRATION-001 |
-| ----------- | --------------------------- |
 | Name:       |  |
-| ----------- | --------------------------- |
 | Req.-ID:    | REQ2, REQ3 |
-| ----------- | --------------------------- |
 | Description |  |
 
-| Teststeps    |               |
-| ------------ | --------------------------- |
-| Step         | Action | Expected Result   |
+| Teststeps    |                             |                             |
 | ------------ | --------------------------- | --------------------------- |
-| 1            |
-| ------------ | --------------------------- |
-| 2            |                             |
+| Step         | Action                      | Expected Result             |
+| 1            |                             |                             |
+| 2            |                             |                             |
 
-### 6.3.2 Test case <TC-TOPOLOGYEDITOR-JSON-002>
+### 6.3.2 Test case \<TC-TOPOLOGYEDITOR-JSON-002>
 
 | Testcase    |               |
 | ----------- | --------------------------- |
-| ID:         | TC-TOPOLOGYEDITOR-JSON-002 |
-| ----------- | --------------------------- |
-| Name:       |  |
-| ----------- | --------------------------- |
-| Req.-ID:    | REQ6 |
-| ----------- | --------------------------- |
-| Description |  |
+| ID:         | TC-TOPOLOGYEDITOR-JSON-002  |
+| Name:       |                             |
+| Req.-ID:    | REQ6                        |
+| Description |                             |
 
-| Teststeps    |               |
-| ------------ | --------------------------- |
-| Step         | Action | Expected Result   |
+| Teststeps    |                             |                             |
 | ------------ | --------------------------- | --------------------------- |
-| 1            | |
-| ------------ | --------------------------- |
-| 2            |                             |
+| Step         | Action                      | Expected Result             |
+| 1            |                             |                             |
+| 2            |                             |                             |
 
-## 6.4 Test suite <TS-INTERFACE>
-### 6.4.1 Test case <TC-INTERFACE-UIFUNCTIONALITY-002>
+## 6.4 Test suite \<TS-INTERFACE>
+### 6.4.1 Test case \<TC-INTERFACE-UIFUNCTIONALITY-002>
 
-| Testcase    |               |
-| ----------- | --------------------------- |
+| Testcase    |                                  |
+| ----------- | -------------------------------- |
 | ID:         | TC-INTERFACE-UIFUNCTIONALITY-002 |
-| ----------- | --------------------------- |
-| Name:       |  |
-| ----------- | --------------------------- |
-| Req.-ID:    | REQ3, REQ4 |
-| ----------- | --------------------------- |
-| Description |  |
+| Name:       |                                  |
+| Req.-ID:    | REQ3, REQ4                       |
+| Description |                                  |
 
-| Teststeps    |               |
-| ------------ | --------------------------- |
-| Step         | Action | Expected Result   |
+| Teststeps    |                             |                             |
 | ------------ | --------------------------- | --------------------------- |
-| 1            | |
-| ------------ | --------------------------- |
-| 2            |                             |
+| Step         | Action                      | Expected Result             |
+| 1            |                             |                             |
+| 2            |                             |                             |
 
-### 6.4.1 Test case <TC-INTERFACE-ASSETMANAGEMENT-002>
+### 6.4.1 Test case \<TC-INTERFACE-ASSETMANAGEMENT-002>
 
-| Testcase    |               |
-| ----------- | --------------------------- |
+| Testcase    |                                  |
+| ----------- | -------------------------------- |
 | ID:         | TC-INTERFACE-ASSETMANAGEMENT-001 |
-| ----------- | --------------------------- |
-| Name:       |  |
-| ----------- | --------------------------- |
-| Req.-ID:    | REQ4, REQ5 |
-| ----------- | --------------------------- |
-| Description |  |
+| Name:       |                                  |
+| Req.-ID:    | REQ4, REQ5                       |
+| Description |                                  |
 
-| Teststeps    |               |
-| ------------ | --------------------------- |
-| Step         | Action | Expected Result   |
+| Teststeps    |                             |                             |
 | ------------ | --------------------------- | --------------------------- |
-| 1            | |
-| ------------ | --------------------------- |
-| 2            |                             |
+| Step         | Action                      | Expected Result             |
+| 1            |                             |                             |
+| 2            |                             |                             |
 
 
 # TS-REQ1-AAS-Server-Setup
