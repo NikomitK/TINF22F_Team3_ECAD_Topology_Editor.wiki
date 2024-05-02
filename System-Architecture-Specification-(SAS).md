@@ -4,6 +4,7 @@
 | 0.1   |  27.10.2023 | Nikolas Bodenmüller| Created Document, added structure, added initial content                      |
 | 0.2   | 29.10.2023 | Nikolas Bodenmüller| Review of details          |
 | 1.0   | 07.11.2023 | Aziz Carducci | Final polish    |
+| 1.1   | 02.05.2024 | Nikolas Bodenmüller | Change availability description |
 
 
 # Introduction
@@ -14,15 +15,16 @@ The system provides the user with a graphical user interface, that offers the po
 
 # Software Environment
 The frontend of the previous application relies on the React library, which uses the back-end JavaScript runtime environment Node.js. This existing code will be migrated into an application that utilizes the Angular framework. When the application is running, the user can access the GUI with any browser supporting the HTML 5 standard.
-The backend of the application is a nodeJS server, which can be accessed by a Rest API.
+The backend of the application is a http server based on the bun JavaScript runtime, which can easily be accessed by a Rest API.
 
 # Quality Concept
 This part of the SAS explains and breaks down the problems that usually arise during the further development of software. This includes concepts for dealing with these problems and thus improving the quality of the final product.
 
 # Maintainability
 Because every system needs maintenance, a major focus of this project lies within dividing the system into maintainable modules. Dividing the software into smaller modules should help to make the software easier to analyze, maintain and modify.
+To accomplish this, a component based frontend framework was chosen, to ensure the separation of independent functionalities.
 
-# Usibility Concept
+# Usability Concept
 The usability of the application is the main factor that determines whether users will consider it worth using. In order to assure usability, the following criteria are to be considered and maintained:
 
 ### Intuitiveness: 
@@ -60,9 +62,9 @@ The application is designed in a frontend-backend architecture. The frontend rep
 
 ![image](https://github.com/NikomitK/TINF22F_Team3_ECAD_Topology_Editor/assets/68833349/eb306013-3aa5-4aa4-bb9c-9ab6d45850f2)
 
-The frontend consists of one module, the GUI. The GUI is an Angular based website, which can be accessed from the users web browser. It is tasked with displaying information to the user and taking their inputs. This works by sending HTTP requests to the backend, which responds with the data to display. The frontend also performs minor logic like filtering and ordering search results.
+The frontend consists of one module, the GUI. The GUI is an Angular based website, which can be accessed from the users web browser. It is tasked with displaying information to the user and taking their inputs. It is also responsible for providing a drag and drop mechanism to create topologies using the AAS-Components. 
 
-The backend is a simple nodeJS server, which handles the incoming HTTP requests by sending the responses back to the frontend. The responses are in the JSON format.
+The backend is a simple server, which handles the incoming HTTP requests by sending JSON responses of AAS Model Data to the frontend. 
 
 # Technical Concepts
 
@@ -75,10 +77,10 @@ The predecessor project specified a JSON model for the communication between fro
 This model will be expanded on by including the specified connection types.
 
 ## Persistence
-he application does not require storing data between sessions, but the user has the possibility to import/export their topologies from/to a JSON file.
+The application does not require storing data between sessions, but the user has the possibility to import/export their topologies from/to a JSON file.
 
 ## User Interface
-The graphical user interface (GUI) is the interface between user and program logic. The user can use this GUI to list all parts on the server and sort them. The user can also get more detailed information about the parts and create topologies with them.
+The graphical user interface (GUI) is the interface between user and program logic. The user can use this GUI to list all parts on a server and sort them. The user can also get more detailed information about the parts and create topologies with them.
 
 ## Ergonomics
 It is important for an ergonomic GUI to be intuitive, and the user experience as appealing as possible. This includes making sure that the GUI is visually appealing and that it is designed in such a way that the user intuitively understands how to use it.
@@ -87,4 +89,4 @@ It is important for an ergonomic GUI to be intuitive, and the user experience as
 The software is composed of different modules. These modules are tested separately. The system test plan will provide more information, and the system test report will contain the results.
 
 ## Availability
-The software is only distributed on GitHub.
+The frontend application will be deployed in a GitHub pages environment, while the backend is only used for testing the frontend and will only be available as source code in the GitHub repository.
