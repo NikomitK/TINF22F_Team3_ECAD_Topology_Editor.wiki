@@ -8,9 +8,37 @@
 | 1.5.0   | 19.04.2024 | Sven Sendke   | Added table 3                     |
 | 2.0.0   | 19.04.2024 | Sven Sendke   | Added table 5                     |
 | 3.0.0   | 01.05.2024 | Sven Sendke   | Added test suits                  |
-
+| 3.1.0   | 05.05.2024 | Sven Sendke   | Added table of contents           |
 
 # Table of contents
+1. [Introduction](#1-introduction)
+    - [1.1 Scope](#11-scope)
+    - [1.2 Definitions](#12-definitions)
+    - [1.3 Product names and attributes](#13-product-names-and-attributes)
+2. [Features](#2-features)
+3. [Overall Strategy and Approach](#3-overall-strategy-and-approach)
+    - [3.1 Testing Strategy](#31-testing-strategy)
+    - [3.2 System Testing Entrance Criteria](#32-system-testing-entrance-criteria)
+    - [3.3 Test Preparation](#33-test-preparation)
+    - [3.4 Testing Types](#34-testing-types)
+        - [3.4.1 Usability Testing](#341-usability-testing)
+        - [3.4.2 Functional Testing](#342-functional-testing)
+    - [3.5 Suspension Criteria and Resumption Requirements](#35-suspension-criteria-and-resumption-requirements)
+        - [3.5.1 Suspension Criteria](#351-suspension-criteria)
+        - [3.5.2 Resumption Requirements](#352-resumption-requirements)
+4. [Test Equipment](#4-test-equipment)
+5. [Test Data](#5-test-data)
+6. [Test Specifications](#6-test-specifications)
+    - [6.1 Naming Conventions](#61-naming-conventions)
+    - [6.2 Test Suite \<TS-SERVER>](#62-test-suite-ts-server)
+        - [6.2.1 Test Case \<TC-SERVER-SETUP-001>](#621-test-case-tc-server-setup-001)
+    - [6.3 Test Suite \<TS-TOPOLOGYEDITOR>](#63-test-suite-ts-topologyeditor)
+        - [6.3.1 Test Case \<TC-TOPOLOGYEDITOR-INTEGRATION-001>](#631-test-case-tc-topologyeditor-integration-001)
+        - [6.3.2 Test Case \<TC-TOPOLOGYEDITOR-JSON-002>](#632-test-case-tc-topologyeditor-json-002)
+    - [6.4 Test Suite \<TS-INTERFACE>](#64-test-suite-ts-interface)
+        - [6.4.1 Test Case \<TC-INTERFACE-FUNCTIONALITIES-001>](#641-test-case-tc-interface-functionalities-001)
+        - [6.4.2 Test Case \<TC-INTERFACE-CONNECTIONS-002>](#642-test-case-tc-interface-connections-002)
+
 
 # 1. Introduction
 This document specifies the testing approach and procedures for the software application [TINF22F_Team3_ECAD_Topology_Editor](https://github.com/NikomitK/TINF22F_Team3_ECAD_Topology_Editor). Its purpose is to verify the functionality and reliability of the project before its finalisation.
@@ -38,12 +66,12 @@ The following test object will be examined:
 The following requirements must be verified through the testing process. The table below shows the mapping between the requirements from the SRS and the corresponding test suites or test cases.
 | Requirement ID         | Functionality                                                | Priority | Test suite ID |
 |------------------------|--------------------------------------------------------------|----------|---------------|
-| REQ1: AAS Server Setup | Facilitate setup of AAS server with basic models, including devices and connections with ECAD submodel information. | A |            |
-| REQ2: Implementation of a Topology Editor inside the AAS Viewer | Enhance AAS viewer with Topology Editor for seamless user experience and improved functionality. | A     |            |
-| REQ3: Drag and Drop Mechanism | Implement Drag & Drop between AAS viewer and Topology Editor to simplify modeling. | B |            |
-| REQ4: Node to Edge Connection with wires | Enable users to connect nodes and edges between different AAS models. | A |            |
-| REQ5: Compatibility Check between Nodes and Edges | Perform implicit compatibility check to ensure correct connections. | A |            |
-| REQ6: SVG Graphics Creation | Allow users to create SVG graphics with connection modeling.  | B |            |
+| REQ1: AAS Server Setup | Facilitate setup of AAS server with basic models, including devices and connections with ECAD submodel information. | 4 |            |
+| REQ2: Implementation of a Topology Editor inside the AAS Viewer | Enhance AAS viewer with Topology Editor for seamless user experience and improved functionality. | 5     |            |
+| REQ3: Drag and Drop Mechanism | Implement Drag & Drop between AAS viewer and Topology Editor to simplify modeling. | 3 |            |
+| REQ4: Node to Edge Connection with wires | Enable users to connect nodes and edges between different AAS models. | 3 |            |
+| REQ5: Compatibility Check between Nodes and Edges | Perform implicit compatibility check to ensure correct connections. | 4 |            |
+| REQ6: SVG Graphics Creation | Allow users to create SVG graphics with connection modeling.  | 2 |            |
 
 # 3. Overall strategy and approach
 ## 3.1 Testing strategy
@@ -80,8 +108,10 @@ Testing can be resumed when the functionality that caused the suspension has bee
 
 # 4. Test Equipment
 The requirements for testing are
+* A Running Windows PC
 * A computer with a browser that supports HTML5 standards
 * A working internet connection
+* Angular installed on the environments
 
 # 5. Test data
 We will use ten selected JSON files, where each file contains a model.
@@ -90,11 +120,11 @@ We will use ten selected JSON files, where each file contains a model.
 ## 6.1 Naming conventions
 Testcases and test suites will be named after the following structure:
 
-Test suite = TS- TSFUNC\
-Test case = TC- TSFUNC - TCFUNC - SEQNR\
-TSFUNC = Abbreviation for the related test suite\
-TCFUNC = Abbreviation for the related requirement\
-SEQNR = sequential numbering of testcase within test suite (001)
+**Test suite** = TS- TSFUNC\
+**Test case** = TC- TSFUNC - TCFUNC - SEQNR\
+**TSFUNC** = Abbreviation for the related test suite\
+**TCFUNC** = Abbreviation for the related requirement\
+**SEQNR** = sequential numbering of testcase within test suite (001)
 
 ## 6.2 Test suite \<TS-SERVER>
 ### 6.2.1 Test case \<TC-SERVER-SETUP-001>
@@ -115,14 +145,14 @@ SEQNR = sequential numbering of testcase within test suite (001)
 ## 6.3 Test suite \<TS-TOPOLOGYEDITOR>
 ### 6.3.1 Test case \<TC-TOPOLOGYEDITOR-INTEGRATION-001>
 
-| Testcase    |                                                                                                            |
+| Testcase                                                                                                                 |
 | ----------- | ---------------------------------------------------------------------------------------------------------- |
 | ID:         | TC-TOPOLOGYEDITOR-INTEGRATION-001                                                                          |
 | Name:       | Topology editor window                                                                                     |
 | Req.-ID:    | REQ2, REQ3                                                                                                 |
 | Description | The test case verifies the placement of the topology editor and if the items are displayed as they should. |
 
-| Teststeps    |                             |                             |
+| Teststeps                                                                |
 | ------------ | --------------------------- | --------------------------- |
 | Step         | Action                      | Expected Result             |
 | 1            |                             |                             |
