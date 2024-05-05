@@ -145,14 +145,15 @@ Testcases and test suites will be named after the following structure:
 ## 6.3 Test suite \<TS-TOPOLOGYEDITOR>
 ### 6.3.1 Test case \<TC-TOPOLOGYEDITOR-INTEGRATION-001>
 
-| Testcase                                                                                                                 |
+| Testcase    |                                                                                                            |
 | ----------- | ---------------------------------------------------------------------------------------------------------- |
 | ID:         | TC-TOPOLOGYEDITOR-INTEGRATION-001                                                                          |
 | Name:       | Topology editor window                                                                                     |
 | Req.-ID:    | REQ2, REQ3                                                                                                 |
 | Description | The test case verifies the placement of the topology editor and if the items are displayed as they should. |
 
-| Teststeps                                                                |
+
+| Teststeps    |                             |                             |
 | ------------ | --------------------------- | --------------------------- |
 | Step         | Action                      | Expected Result             |
 | 1            |                             |                             |
