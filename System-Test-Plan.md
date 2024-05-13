@@ -270,9 +270,6 @@ combined with A = Automated and/or S = Smoke/Regression)\
 <td>Two AAS component should be in the Topology Editor.</td></tr><tr>
 <td>6</td>
 <td colspan="2">Press the buttons on both components.</td>
-<td>The components should be connected by a cable.</td></tr><tr>
-<td>7</td>
-<td colspan="2">Connect the first component.</td>
 <td>The components should be connected by a cable.</td></tr>
 </tbody>
 </table>
@@ -291,6 +288,31 @@ combined with A = Automated and/or S = Smoke/Regression)\
 <td colspan="2">Description:</td>
 <td colspan="2">
 <p><em>This testcase verifies that the connections are compatible and made correctly.</em></p></td></tr><tr>
+<td colspan="4">Test steps</td></tr><tr>
+<td>Step</td>
+<td colspan="2">Action</td>
+<td>Expected result</td></tr><tr>
+<td>1</td>
+<td colspan="2"></td>
+<td></td></tr><tr>
+</tbody>
+</table>
+
+## 6.5 Test suite \<TS-LIMIT-VALUE-ANALYSIS>
+### 6.5.1 Test case \<TC-LIMIT-VALUE-ANALYSIS-001>
+
+<table role="table">
+<colgroup><col><col><col><col></colgroup><thead><tr>
+<th colspan="4">Test case</th></tr></thead><tbody><tr>
+<td colspan="2">ID:</td>
+<td colspan="2">&lt;TC-LIMIT-VALUE-ANALYSIS-001&gt;</td></tr><tr>
+<td colspan="2">Name:</td>
+<td colspan="2">Attempt to save a JSON file larger than the defined size limit.</td></tr><tr>
+<td colspan="2">Req. -ID:</td>
+<td colspan="2"></td></tr><tr>
+<td colspan="2">Description:</td>
+<td colspan="2">
+<p><em>.</em></p></td></tr><tr>
 <td colspan="4">Test steps</td></tr><tr>
 <td>Step</td>
 <td colspan="2">Action</td>
