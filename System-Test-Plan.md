@@ -9,6 +9,7 @@
 | 2.0.0   | 19.04.2024 | Sven Sendke   | Added table 5                     |
 | 3.0.0   | 01.05.2024 | Sven Sendke   | Added test suits                  |
 | 3.1.0   | 05.05.2024 | Sven Sendke   | Added table of contents           |
+| 4.0.0   | 13.05.2024 | Sven Sendke   | Added first test case             |
 
 # Table of contents
 1. [Introduction](#1-introduction)
@@ -132,18 +133,36 @@ combined with A = Automated and/or S = Smoke/Regression)\
 ## 6.2 Test suite \<TS-SERVER>
 ### 6.2.1 Test case \<TC-SERVER-SETUP-001>
 
-| Testcase    |                                                                                                                    |
-| ----------- | ------------------------------------------------------------------------------------------------------------------ |
-| ID:         | TC-SERVER-SETUP-001                                                                                                |
-| Name:       | Verify AAS Server Setup                                                                                            |                     
-| Req.-ID:    | REQ1                                                                                                               |
-| Description | This testcase verifies the setup of AAS server with basic models, including devices and connections with ECAD submodel information |
-
-| Teststeps    |                             |                             |
-| ------------ | --------------------------- | --------------------------- |
-| Step         | Action                      | Expected Result             |
-| 1            |                             |                             |
-| 2            |                             |                             |
+<table role="table">
+<colgroup><col><col><col><col></colgroup><thead><tr>
+<th colspan="4">Test case</th></tr></thead><tbody><tr>
+<td colspan="2">ID:</td>
+<td colspan="2">&lt;TC-SERVER-SETUP-001&gt;</td></tr><tr>
+<td colspan="2">Name:</td>
+<td colspan="2">Verify AAS Server Setup </td></tr><tr>
+<td colspan="2">Req. -ID:</td>
+<td colspan="2">REQ1</td></tr><tr>
+<td colspan="2">Description:</td>
+<td colspan="2">
+<p><em>This testcase verifies the setup of AAS server with basic models, including devices and connections with ECAD submodel information</em></p></td></tr><tr>
+<td colspan="4">Test steps</td></tr><tr>
+<td>Step</td>
+<td colspan="2">Action</td>
+<td>Expected result</td></tr><tr>
+<td>1</td>
+<td colspan="2">Clone Repository with 'git clone https://github.com/NikomitK/TINF22F_Team3_ECAD_Topology_Editor.git'</td>
+<td>Github Repository should be cloned</td></tr><tr>
+<td>2</td>
+<td colspan="2">Use the cd command to move through the console to the 'SOURCE' directory within the repository.</td>
+<td>In the console, navigate to the 'SOURCE' directory of the repository using 'cd .\SOURCE\'.</td></tr><tr>
+<td>3</td>
+<td colspan="2">Run the following command in the console 'ng serve'</td>
+<td>The command local server should be launched</td></tr><tr>
+<td>4</td>
+<td colspan="2">Go to the browser and open 'http://localhost:4200/'</td>
+<td>localhost should be opened on port 4200</td></tr>
+</tbody>
+</table>
 
 ## 6.3 Test suite \<TS-TOPOLOGYEDITOR>
 ### 6.3.1 Test case \<TC-TOPOLOGYEDITOR-INTEGRATION-001>
