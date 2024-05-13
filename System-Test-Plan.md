@@ -154,11 +154,14 @@ combined with A = Automated and/or S = Smoke/Regression)\
 <td>Github Repository should be cloned</td></tr><tr>
 <td>2</td>
 <td colspan="2">Use the cd command to move through the console to the 'SOURCE' directory within the repository.</td>
-<td>In the console, navigate to the 'SOURCE' directory of the repository using 'cd .\SOURCE\'.</td></tr><tr>
+<td>In the console, navigate to the 'ecad-topologie-editor' directory of the repository using 'cd .\SOURCE\' and then 'cd .\ecad-topologie-editor\.'</td></tr><tr>
 <td>3</td>
-<td colspan="2">Run the following command in the console 'ng serve'</td>
-<td>The command local server should be launched</td></tr><tr>
+<td colspan="2">Run the following command in the console 'npm install'</td>
+<td>Node packages should be installed</td></tr><tr>
 <td>4</td>
+<td colspan="2">Run the following command in the console 'ng serve'</td>
+<td>The command local server should be launched</td></tr>
+<td>5</td>
 <td colspan="2">Go to the browser and open 'http://localhost:4200/'</td>
 <td>localhost should be opened on port 4200</td></tr>
 </tbody>
