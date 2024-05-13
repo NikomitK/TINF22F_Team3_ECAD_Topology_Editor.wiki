@@ -167,19 +167,27 @@ combined with A = Automated and/or S = Smoke/Regression)\
 ## 6.3 Test suite \<TS-TOPOLOGYEDITOR>
 ### 6.3.1 Test case \<TC-TOPOLOGYEDITOR-INTEGRATION-001>
 
-| Testcase    |                                                                                                            |
-| ----------- | ---------------------------------------------------------------------------------------------------------- |
-| ID:         | TC-TOPOLOGYEDITOR-INTEGRATION-001                                                                          |
-| Name:       | Topology editor window                                                                                     |
-| Req.-ID:    | REQ2, REQ3                                                                                                 |
-| Description | This testcase verifies the placement of the topology editor and if the items are displayed as they should. |
-
-
-| Teststeps    |                             |                             |
-| ------------ | --------------------------- | --------------------------- |
-| Step         | Action                      | Expected Result             |
-| 1            |                             |                             |
-| 2            |                             |                             |
+<table role="table">
+<colgroup><col><col><col><col></colgroup><thead><tr>
+<th colspan="4">Test case</th></tr></thead><tbody><tr>
+<td colspan="2">ID:</td>
+<td colspan="2">&lt;TC-TOPOLOGYEDITOR-INTEGRATION-001&gt;</td></tr><tr>
+<td colspan="2">Name:</td>
+<td colspan="2">Topology editor window</td></tr><tr>
+<td colspan="2">Req. -ID:</td>
+<td colspan="2">REQ2, REQ3</td></tr><tr>
+<td colspan="2">Description:</td>
+<td colspan="2">
+<p><em>This testcase verifies the placement of the topology editor and if the items are displayed as they should.</em></p></td></tr><tr>
+<td colspan="4">Test steps</td></tr><tr>
+<td>Step</td>
+<td colspan="2">Action</td>
+<td>Expected result</td></tr><tr>
+<td>1</td>
+<td colspan="2"></td>
+<td></td></tr><tr>
+</tbody>
+</table>
 
 ### 6.3.2 Test case \<TC-TOPOLOGYEDITOR-JSON-002>
 
