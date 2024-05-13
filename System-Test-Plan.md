@@ -118,13 +118,16 @@ We will use ten selected JSON files, where each file contains a model.
 
 # 6 Test specifications
 ## 6.1 Naming conventions
-Testcases and test suites will be named after the following structure:
+Testcases and test suites will be named after the following convention:
 
-**Test suite** = TS- TSFUNC\
-**Test case** = TC- TSFUNC - TCFUNC - SEQNR\
-**TSFUNC** = Abbreviation for the related test suite\
-**TCFUNC** = Abbreviation for the related requirement\
-**SEQNR** = sequential numbering of testcase within test suite (001)
+**TCT.FUNC.REQID.SQNR.TT**:\
+– **TCT** = Testcase Type (TS = Test Suite, TC = Testcase\
+– **FUNC** = Abbreviation for the related requirement functionality\
+– **REQID** = sequential numbering of testcase, related to requirement numbering (123)\
+– **SEQNR** = sequential numbering of testcase, not related to requirement numbering (001)\
+– **TT** = Test type (C = Conformance, F = Functional, L = Load/Stress,
+combined with A = Automated and/or S = Smoke/Regression)\
+– **Short Description** with less than 50 characters\
 
 ## 6.2 Test suite \<TS-SERVER>
 ### 6.2.1 Test case \<TC-SERVER-SETUP-001>
@@ -134,7 +137,7 @@ Testcases and test suites will be named after the following structure:
 | ID:         | TC-SERVER-SETUP-001                                                                                                |
 | Name:       | Verify AAS Server Setup                                                                                            |                     
 | Req.-ID:    | REQ1                                                                                                               |
-| Description | Verify the setup of AAS server with basic models, including devices and connections with ECAD submodel information |
+| Description | This testcase verifies the setup of AAS server with basic models, including devices and connections with ECAD submodel information |
 
 | Teststeps    |                             |                             |
 | ------------ | --------------------------- | --------------------------- |
@@ -150,7 +153,7 @@ Testcases and test suites will be named after the following structure:
 | ID:         | TC-TOPOLOGYEDITOR-INTEGRATION-001                                                                          |
 | Name:       | Topology editor window                                                                                     |
 | Req.-ID:    | REQ2, REQ3                                                                                                 |
-| Description | The test case verifies the placement of the topology editor and if the items are displayed as they should. |
+| Description | This testcase verifies the placement of the topology editor and if the items are displayed as they should. |
 
 
 | Teststeps    |                             |                             |
@@ -166,7 +169,7 @@ Testcases and test suites will be named after the following structure:
 | ID:         | TC-TOPOLOGYEDITOR-JSON-002                                                           |
 | Name:       | Load and save JSON-file                                                              |
 | Req.-ID:    | REQ6                                                                                 |
-| Description | The test case verifies the ability to save and load a connection model in JSON format|
+| Description | This testcase verifies the ability to save and load a connection model in JSON format|
 
 | Teststeps    |                             |                             |
 | ------------ | --------------------------- | --------------------------- |
@@ -182,7 +185,7 @@ Testcases and test suites will be named after the following structure:
 | ID:         | TC-INTERFACE-FUNCTIONALITIES-002 |
 | Name:       | Drag & drop and connections functionalities                                 |
 | Req.-ID:    | REQ3, REQ4                       |
-| Description | The test case verifies that the elements interact correctly, i.e. that the drag & drop and connections work correctly. |                            
+| Description | This testcase verifies that the elements interact correctly, i.e. that the drag & drop and connections work correctly. |                            
 
 | Teststeps    |                             |                             |
 | ------------ | --------------------------- | --------------------------- |
@@ -197,7 +200,7 @@ Testcases and test suites will be named after the following structure:
 | ID:         | TC-INTERFACE-CONNECTIONS-002     |
 | Name:       | Nodes and edges connections |
 | Req.-ID:    | REQ4, REQ5                       |
-| Description | The test case checks that the connections are compatible and made correctly. |
+| Description | This testcase verifies that the connections are compatible and made correctly. |
 
 | Teststeps    |                             |                             |
 | ------------ | --------------------------- | --------------------------- |
