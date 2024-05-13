@@ -139,12 +139,12 @@ combined with A = Automated and/or S = Smoke/Regression)\
 <td colspan="2">ID:</td>
 <td colspan="2">&lt;TC-SERVER-SETUP-001&gt;</td></tr><tr>
 <td colspan="2">Name:</td>
-<td colspan="2">Verify AAS Server Setup </td></tr><tr>
+<td colspan="2">Verify AAS Topology Editor </td></tr><tr>
 <td colspan="2">Req. -ID:</td>
 <td colspan="2">REQ1</td></tr><tr>
 <td colspan="2">Description:</td>
 <td colspan="2">
-<p><em>This testcase verifies the setup of AAS server with basic models, including devices and connections with ECAD submodel information</em></p></td></tr><tr>
+<p><em>This testcase checks if the AAS Topology Editor can be started.</em></p></td></tr><tr>
 <td colspan="4">Test steps</td></tr><tr>
 <td>Step</td>
 <td colspan="2">Action</td>
@@ -164,6 +164,36 @@ combined with A = Automated and/or S = Smoke/Regression)\
 <td>5</td>
 <td colspan="2">Go to the browser and open 'http://localhost:4200/'</td>
 <td>localhost should be opened on port 4200</td></tr>
+</tbody>
+</table>
+
+### 6.2.2 Test case \<TC-SERVER-SETUP-002>
+
+<table role="table">
+<colgroup><col><col><col><col></colgroup><thead><tr>
+<th colspan="4">Test case</th></tr></thead><tbody><tr>
+<td colspan="2">ID:</td>
+<td colspan="2">&lt;TC-SERVER-SETUP-001&gt;</td></tr><tr>
+<td colspan="2">Name:</td>
+<td colspan="2">Verify AAS Server Setup </td></tr><tr>
+<td colspan="2">Req. -ID:</td>
+<td colspan="2">REQ1</td></tr><tr>
+<td colspan="2">Description:</td>
+<td colspan="2">
+<p><em>This testcase verifies the setup of AAS server with basic models, including devices and connections with ECAD submodel information</em></p></td></tr><tr>
+<td colspan="4">Test steps</td></tr><tr>
+<td>Step</td>
+<td colspan="2">Action</td>
+<td>Expected result</td></tr><tr>
+<td>1</td>
+<td colspan="2">Open the topology editor in a supported browser.</td>
+<td>The AAS Topology Editor should be loaded with the header and the input.</td></tr><tr>
+<td>2</td>
+<td colspan="2">Click on the input 'Server' in the header.</td>
+<td>The different server option should appear.</td></tr><tr>
+<td>3</td>
+<td colspan="2">Select the first server.</td>
+<td>The different components should appear.</td></tr>
 </tbody>
 </table>
 
@@ -187,7 +217,7 @@ combined with A = Automated and/or S = Smoke/Regression)\
 <td colspan="2">Action</td>
 <td>Expected result</td></tr><tr>
 <td>1</td>
-<td colspan="2">Open the project in any browser.</td>
+<td colspan="2">Open the topology editor in a supported browser.</td>
 <td>Topology Editor should appear on the right hand side of the screen.</td></tr><tr>
 <td>2</td>
 <td colspan="2">Press an item on the left.</td>
@@ -231,6 +261,38 @@ combined with A = Automated and/or S = Smoke/Regression)\
 <td>6</td>
 <td colspan="2">Load the new JSON file using the 'Load' button.</td>
 <td>The newly downloaded topology should look the same as before.</td></tr>
+</tbody>
+</table>
+
+### 6.3.3 Test case <TC-TOPOLOGYEDITOR-UI-003>
+<table role="table">
+<colgroup><col><col><col><col></colgroup><thead><tr>
+<th colspan="4">Test case</th></tr></thead><tbody><tr>
+<td colspan="2">ID:</td>
+<td colspan="2">&lt;TC-TOPOLOGYEDITOR-UI-003&gt;</td></tr><tr>
+<td colspan="2">Name:</td>
+<td colspan="2">Verify Topology Editor User Interface</td></tr><tr>
+<td colspan="2">Req. -ID:</td>
+<td colspan="2">REQ2, REQ3, REQ4, REQ5</td></tr><tr>
+<td colspan="2">Description:</td>
+<td colspan="2">
+<p><em>This testcase verifies the user interface (UI) of the topology editor to ensure it meets usability and design requirements.</em></p></td></tr><tr>
+<td colspan="4">Test steps</td></tr><tr>
+<td>Step</td>
+<td colspan="2">Action</td>
+<td>Expected result</td></tr><tr>
+<td>1</td>
+<td colspan="2">Open the topology editor in a supported browser.</td>
+<td>The topology editor UI should load without errors.</td></tr><tr>
+<td>2</td>
+<td colspan="2">Navigate through the UI elements (Server input, search field, search button, download button).</td>
+<td>All UI elements should be responsive and visually aligned to the design specifications..</td></tr><tr>
+<td>3</td>
+<td colspan="2">Perform basic interactions (drag & drop, cable connection).</td>
+<td>The UI should respond smoothly and intuitively to user actions.</td></tr><tr>
+<td>4</td>
+<td colspan="2">Test UI behavior across different monitor resolutions.</td>
+<td>The UI layout should adapt and remain functional on various monitor sizes.</td></tr>
 </tbody>
 </table>
 
@@ -313,6 +375,52 @@ combined with A = Automated and/or S = Smoke/Regression)\
 <td colspan="2">Description:</td>
 <td colspan="2">
 <p><em>.</em></p></td></tr><tr>
+<td colspan="4">Test steps</td></tr><tr>
+<td>Step</td>
+<td colspan="2">Action</td>
+<td>Expected result</td></tr><tr>
+<td>1</td>
+<td colspan="2"></td>
+<td></td></tr><tr>
+</tbody>
+</table>
+
+### 6.5.2 Test case \<TC-LIMIT-VALUE-ANALYSIS-002>
+
+<table role="table">
+<colgroup><col><col><col><col></colgroup><thead><tr>
+<th colspan="4">Test case</th></tr></thead><tbody><tr>
+<td colspan="2">ID:</td>
+<td colspan="2">&lt;TC-LIMIT-VALUE-ANALYSIS-002&gt;</td></tr><tr>
+<td colspan="2">Name:</td>
+<td colspan="2"></td></tr><tr>
+<td colspan="2">Req. -ID:</td>
+<td colspan="2"></td></tr><tr>
+<td colspan="2">Description:</td>
+<td colspan="2"><p><em>Attempt to put a lot of components.</em></p></td></tr><tr>
+<td colspan="4">Test steps</td></tr><tr>
+<td>Step</td>
+<td colspan="2">Action</td>
+<td>Expected result</td></tr><tr>
+<td>1</td>
+<td colspan="2"></td>
+<td></td></tr><tr>
+</tbody>
+</table>
+
+### 6.5.3 Test case \<TC-LIMIT-VALUE-ANALYSIS-003>
+
+<table role="table">
+<colgroup><col><col><col><col></colgroup><thead><tr>
+<th colspan="4">Test case</th></tr></thead><tbody><tr>
+<td colspan="2">ID:</td>
+<td colspan="2">&lt;TC-LIMIT-VALUE-ANALYSIS-003&gt;</td></tr><tr>
+<td colspan="2">Name:</td>
+<td colspan="2"></td></tr><tr>
+<td colspan="2">Req. -ID:</td>
+<td colspan="2"></td></tr><tr>
+<td colspan="2">Description:</td>
+<td colspan="2"><p><em>Attempt to put a lot of components.</em></p></td></tr><tr>
 <td colspan="4">Test steps</td></tr><tr>
 <td>Step</td>
 <td colspan="2">Action</td>
