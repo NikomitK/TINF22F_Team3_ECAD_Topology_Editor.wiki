@@ -90,7 +90,7 @@ This SRS outlines the key features and functionality of the proposed system, inc
 
 ### /REQ6/: JSON Creation
 
-**Description:** The system must allow users to create SVG graphics with connection modeling.
+**Description:** The system must allow users to create JSON files with connection modeling.
 
 | Input                 | Processing                           | Output                  |
 |-----------------------|--------------------------------------|-------------------------|
