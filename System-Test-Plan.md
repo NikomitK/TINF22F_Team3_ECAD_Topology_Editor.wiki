@@ -191,46 +191,73 @@ combined with A = Automated and/or S = Smoke/Regression)\
 
 ### 6.3.2 Test case \<TC-TOPOLOGYEDITOR-JSON-002>
 
-| Testcase    |                                                                                      |
-| ----------- | ------------------------------------------------------------------------------------ |
-| ID:         | TC-TOPOLOGYEDITOR-JSON-002                                                           |
-| Name:       | Load and save JSON-file                                                              |
-| Req.-ID:    | REQ6                                                                                 |
-| Description | This testcase verifies the ability to save and load a connection model in JSON format|
-
-| Teststeps    |                             |                             |
-| ------------ | --------------------------- | --------------------------- |
-| Step         | Action                      | Expected Result             |
-| 1            |                             |                             |
-| 2            |                             |                             |
+<table role="table">
+<colgroup><col><col><col><col></colgroup><thead><tr>
+<th colspan="4">Test case</th></tr></thead><tbody><tr>
+<td colspan="2">ID:</td>
+<td colspan="2">&lt;TC-TOPOLOGYEDITOR-JSON-002&gt;</td></tr><tr>
+<td colspan="2">Name:</td>
+<td colspan="2">Load and save JSON-file</td></tr><tr>
+<td colspan="2">Req. -ID:</td>
+<td colspan="2">REQ6</td></tr><tr>
+<td colspan="2">Description:</td>
+<td colspan="2">
+<p><em>This testcase verifies the ability to save and load a connection model in JSON format</em></p></td></tr><tr>
+<td colspan="4">Test steps</td></tr><tr>
+<td>Step</td>
+<td colspan="2">Action</td>
+<td>Expected result</td></tr><tr>
+<td>1</td>
+<td colspan="2"></td>
+<td></td></tr><tr>
+</tbody>
+</table>
 
 ## 6.4 Test suite \<TS-INTERFACE>
 ### 6.4.1 Test case \<TC-INTERFACE-FUNCTIONALITIES-001>
 
-| Testcase    |                                  |
-| ----------- | -------------------------------- |
-| ID:         | TC-INTERFACE-FUNCTIONALITIES-002 |
-| Name:       | Drag & drop and connections functionalities                                 |
-| Req.-ID:    | REQ3, REQ4                       |
-| Description | This testcase verifies that the elements interact correctly, i.e. that the drag & drop and connections work correctly. |                            
-
-| Teststeps    |                             |                             |
-| ------------ | --------------------------- | --------------------------- |
-| Step         | Action                      | Expected Result             |
-| 1            |                             |                             |
-| 2            |                             |                             |
+<table role="table">
+<colgroup><col><col><col><col></colgroup><thead><tr>
+<th colspan="4">Test case</th></tr></thead><tbody><tr>
+<td colspan="2">ID:</td>
+<td colspan="2">&lt;TC-INTERFACE-FUNCTIONALITIES-001&gt;</td></tr><tr>
+<td colspan="2">Name:</td>
+<td colspan="2">Drag & drop and connections functionalities</td></tr><tr>
+<td colspan="2">Req. -ID:</td>
+<td colspan="2">REQ3, REQ4</td></tr><tr>
+<td colspan="2">Description:</td>
+<td colspan="2">
+<p><em>This testcase verifies that the elements interact correctly, i.e. that the drag & drop and connections work correctly.</em></p></td></tr><tr>
+<td colspan="4">Test steps</td></tr><tr>
+<td>Step</td>
+<td colspan="2">Action</td>
+<td>Expected result</td></tr><tr>
+<td>1</td>
+<td colspan="2"></td>
+<td></td></tr><tr>
+</tbody>
+</table>
 
 ### 6.4.2 Test case \<TC-INTERFACE-CONNECTIONS-002>
 
-| Testcase    |                                  |
-| ----------- | -------------------------------- |
-| ID:         | TC-INTERFACE-CONNECTIONS-002     |
-| Name:       | Nodes and edges connections |
-| Req.-ID:    | REQ4, REQ5                       |
-| Description | This testcase verifies that the connections are compatible and made correctly. |
-
-| Teststeps    |                             |                             |
-| ------------ | --------------------------- | --------------------------- |
-| Step         | Action                      | Expected Result             |
-| 1            |                             |                             |
-| 2            |                             |                             |
+<table role="table">
+<colgroup><col><col><col><col></colgroup><thead><tr>
+<th colspan="4">Test case</th></tr></thead><tbody><tr>
+<td colspan="2">ID:</td>
+<td colspan="2">&lt;TC-INTERFACE-CONNECTIONS-002&gt;</td></tr><tr>
+<td colspan="2">Name:</td>
+<td colspan="2">Drag & drop and connections functionalities</td></tr><tr>
+<td colspan="2">Req. -ID:</td>
+<td colspan="2">REQ3, REQ4</td></tr><tr>
+<td colspan="2">Description:</td>
+<td colspan="2">
+<p><em>This testcase verifies that the connections are compatible and made correctly.</em></p></td></tr><tr>
+<td colspan="4">Test steps</td></tr><tr>
+<td>Step</td>
+<td colspan="2">Action</td>
+<td>Expected result</td></tr><tr>
+<td>1</td>
+<td colspan="2"></td>
+<td></td></tr><tr>
+</tbody>
+</table>
