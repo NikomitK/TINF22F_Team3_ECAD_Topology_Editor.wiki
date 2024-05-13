@@ -230,7 +230,7 @@ combined with A = Automated and/or S = Smoke/Regression)\
 <td>No topology should be displayed.</td></tr><tr>
 <td>6</td>
 <td colspan="2">Load the new JSON file using the 'Load' button.</td>
-<td>The newly downloaded topology should look the same as before.</td></tr><tr>
+<td>The newly downloaded topology should look the same as before.</td></tr>
 </tbody>
 </table>
 
@@ -254,8 +254,26 @@ combined with A = Automated and/or S = Smoke/Regression)\
 <td colspan="2">Action</td>
 <td>Expected result</td></tr><tr>
 <td>1</td>
-<td colspan="2"></td>
-<td></td></tr><tr>
+<td colspan="2">Click on a component on the left.</td>
+<td>The AAS component should appear in the Topology Editor.</td></tr><tr>
+<td>2</td>
+<td colspan="2">Click on a AAS component on the left.</td>
+<td>The AAS component should appear in the Topology Editor.</td></tr><tr>
+<td>3</td>
+<td colspan="2">Press on the component.</td>
+<td>The cursor should change to a hand.</td></tr><tr>
+<td>4</td>
+<td colspan="2">Drag the component.</td>
+<td>The component should follow the mouse pointer.</td></tr><tr>
+<td>5</td>
+<td colspan="2">Click on a second AAS component on the left.</td>
+<td>Two AAS component should be in the Topology Editor.</td></tr><tr>
+<td>6</td>
+<td colspan="2">Press the buttons on both components.</td>
+<td>The components should be connected by a cable.</td></tr><tr>
+<td>7</td>
+<td colspan="2">Connect the first component.</td>
+<td>The components should be connected by a cable.</td></tr>
 </tbody>
 </table>
 
