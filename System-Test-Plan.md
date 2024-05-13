@@ -214,8 +214,23 @@ combined with A = Automated and/or S = Smoke/Regression)\
 <td colspan="2">Action</td>
 <td>Expected result</td></tr><tr>
 <td>1</td>
-<td colspan="2"></td>
-<td></td></tr><tr>
+<td colspan="2">Click on the 'Load' button at the top right of the page.</td>
+<td>A window to choose a JSON file should be displayed.</td></tr><tr>
+<td>2</td>
+<td colspan="2">Select a JSON file.</td>
+<td>The topology editor should now display the various AAS components and connections.</td></tr><tr>
+<td>3</td>
+<td colspan="2">Change the topology by adding an AAS component.</td>
+<td>The Topology should now look different from before.</td></tr><tr>
+<td>4</td>
+<td colspan="2">Press the "Save" button.</td>
+<td>The JSON file should now exist locally.</td></tr><tr>
+<td>5</td>
+<td colspan="2">Reload the page.</td>
+<td>No topology should be displayed.</td></tr><tr>
+<td>5</td>
+<td colspan="2">Load the new JSON file using the 'Load' button.</td>
+<td>The newly downloaded topology should look the same as before.</td></tr><tr>
 </tbody>
 </table>
 
