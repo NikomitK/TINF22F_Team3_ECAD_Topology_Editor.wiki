@@ -64,7 +64,7 @@ This SRS outlines the key features and functionality of the proposed system, inc
 
 ---
 
-### /REQ4/: Node to Edge Connection with wires
+### /REQ4/: Node to Node Connection with wires
 
 **Description:** The system should enable users to connect nodes and edges between the different AAS models
 
