@@ -228,7 +228,7 @@ combined with A = Automated and/or S = Smoke/Regression)\
 <td>5</td>
 <td colspan="2">Reload the page.</td>
 <td>No topology should be displayed.</td></tr><tr>
-<td>5</td>
+<td>6</td>
 <td colspan="2">Load the new JSON file using the 'Load' button.</td>
 <td>The newly downloaded topology should look the same as before.</td></tr><tr>
 </tbody>
