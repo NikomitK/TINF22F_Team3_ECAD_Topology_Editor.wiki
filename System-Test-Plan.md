@@ -73,7 +73,7 @@ The following requirements must be verified through the testing process. The tab
 | REQ3: Drag and Drop Mechanism | Implement Drag & Drop between AAS viewer and Topology Editor to simplify modeling. | 3 |            |
 | REQ4: Node to Edge Connection with wires | Enable users to connect nodes and edges between different AAS models. | 3 |            |
 | REQ5: Compatibility Check between Nodes and Edges | Perform implicit compatibility check to ensure correct connections. | 4 |            |
-| REQ6: SVG Graphics Creation | Allow users to create SVG graphics with connection modeling.  | 2 |            |
+| REQ6: JSON Creation | Allow users to create JSONs with connection modeling.  | 2 |            |
 
 # 3. Overall strategy and approach
 ## 3.1 Testing strategy
@@ -181,7 +181,7 @@ combined with A = Automated and/or S = Smoke/Regression)\
 <td colspan="2">REQ1</td></tr><tr>
 <td colspan="2">Description:</td>
 <td colspan="2">
-<p><em>This testcase checks if the AAS Topology Editor can be started.</em></p></td></tr><tr>
+<p><em>This test case checks if the AAS Topology Editor can be started.</em></p></td></tr><tr>
 <td colspan="4">Test steps</td></tr><tr>
 <td>Step</td>
 <td colspan="2">Action</td>
@@ -217,7 +217,7 @@ combined with A = Automated and/or S = Smoke/Regression)\
 <td colspan="2">REQ1</td></tr><tr>
 <td colspan="2">Description:</td>
 <td colspan="2">
-<p><em>This testcase verifies the setup of AAS server with basic models, including devices and connections with ECAD submodel information</em></p></td></tr><tr>
+<p><em>This test case verifies the setup of AAS server with basic models, including devices and connections with ECAD submodel information</em></p></td></tr><tr>
 <td colspan="4">Test steps</td></tr><tr>
 <td>Step</td>
 <td colspan="2">Action</td>
@@ -248,7 +248,7 @@ combined with A = Automated and/or S = Smoke/Regression)\
 <td colspan="2">REQ2, REQ3</td></tr><tr>
 <td colspan="2">Description:</td>
 <td colspan="2">
-<p><em>This testcase verifies the placement of the topology editor and if the items are displayed as they should.</em></p></td></tr><tr>
+<p><em>This test case verifies the placement of the topology editor and if the items are displayed as they should.</em></p></td></tr><tr>
 <td colspan="4">Test steps</td></tr><tr>
 <td>Step</td>
 <td colspan="2">Action</td>
@@ -275,7 +275,7 @@ combined with A = Automated and/or S = Smoke/Regression)\
 <td colspan="2">REQ6</td></tr><tr>
 <td colspan="2">Description:</td>
 <td colspan="2">
-<p><em>This testcase verifies the ability to save and load a connection model in JSON format</em></p></td></tr><tr>
+<p><em>This test case verifies the ability to save and load a connection model in JSON format</em></p></td></tr><tr>
 <td colspan="4">Test steps</td></tr><tr>
 <td>Step</td>
 <td colspan="2">Action</td>
@@ -313,7 +313,7 @@ combined with A = Automated and/or S = Smoke/Regression)\
 <td colspan="2">REQ2, REQ3, REQ4, REQ5</td></tr><tr>
 <td colspan="2">Description:</td>
 <td colspan="2">
-<p><em>This testcase verifies the user interface (UI) of the topology editor to ensure it meets usability and design requirements.</em></p></td></tr><tr>
+<p><em>This test case verifies the user interface (UI) of the topology editor to ensure it meets usability and design requirements.</em></p></td></tr><tr>
 <td colspan="4">Test steps</td></tr><tr>
 <td>Step</td>
 <td colspan="2">Action</td>
@@ -347,7 +347,7 @@ combined with A = Automated and/or S = Smoke/Regression)\
 <td colspan="2">REQ3, REQ4</td></tr><tr>
 <td colspan="2">Description:</td>
 <td colspan="2">
-<p><em>This testcase verifies that the elements interact correctly, i.e. that the drag & drop and connections work correctly.</em></p></td></tr><tr>
+<p><em>This test case verifies that the elements interact correctly, i.e. that the drag & drop and connections work correctly.</em></p></td></tr><tr>
 <td colspan="4">Test steps</td></tr><tr>
 <td>Step</td>
 <td colspan="2">Action</td>
@@ -381,17 +381,23 @@ combined with A = Automated and/or S = Smoke/Regression)\
 <td colspan="2">ID:</td>
 <td colspan="2">&lt;TC-INTERFACE-CONNECTIONS-002&gt;</td></tr><tr>
 <td colspan="2">Name:</td>
-<td colspan="2">Drag & drop and connections functionalities</td></tr><tr>
+<td colspan="2">Connection of two cables.</td></tr><tr>
 <td colspan="2">Req. -ID:</td>
-<td colspan="2">REQ3, REQ4</td></tr><tr>
+<td colspan="2">REQ4, REQ5</td></tr><tr>
 <td colspan="2">Description:</td>
 <td colspan="2">
-<p><em>This testcase verifies that the connections are compatible and made correctly.</em></p></td></tr><tr>
+<p><em>This test case verifies that it's not possible to connect two cables.</em></p></td></tr><tr>
 <td colspan="4">Test steps</td></tr><tr>
 <td>Step</td>
 <td colspan="2">Action</td>
 <td>Expected result</td></tr><tr>
 <td>1</td>
+<td colspan="2">Click on 2 AAS-models</td>
+<td>The two AAS models should appear in the Topology Editor.</td></tr><tr>
+<td>2</td>
+<td colspan="2">Press the first button on the model.</td>
+<td></td></tr><tr>
+<td>3</td>
 <td colspan="2"></td>
 <td></td></tr><tr>
 </tbody>
