@@ -10,6 +10,7 @@
 | 3.0.0   | 01.05.2024 | Sven Sendke   | Added test suits                  |
 | 3.1.0   | 05.05.2024 | Sven Sendke   | Added table of contents           |
 | 4.0.0   | 13.05.2024 | Sven Sendke   | Added first test case             |
+| 4.1.0   | 14.05.2024 | Sven Sendke   | Added JSON test cases             |
 
 # Table of contents
 1. [Introduction](#1-introduction)
