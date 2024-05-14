@@ -117,6 +117,42 @@ The requirements for testing are
 # 5. Test data
 We will use ten selected JSON files, where each file contains a model.
 
+<table role="table">
+<colgroup>
+<col>
+<col>
+<col>
+</colgroup>
+<thead>
+<tr>
+<th colspan="1">Test data:</th>
+<th colspan="2">TD-001</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td colspan="1">Dataset</td>
+<td colspan="1">JSON</td>
+<td colspan="1">Expected result</td>
+</tr>
+<tr>
+<td colspan="1">01</td>
+<td colspan="1">testjson.json</td>
+<td colspan="1">PASS</td>
+</tr>
+<tr>
+<td colspan="1">02</td>
+<td colspan="1">58160.json</td>
+<td colspan="1">PASS</td>
+</tr>
+<tr>
+<td colspan="1">03</td>
+<td colspan="1">testjson_f.json</td>
+<td colspan="1">FAIL</td>
+</tr>
+</tbody>
+</table>
+
 # 6 Test specifications
 ## 6.1 Naming conventions
 Testcases and test suites will be named after the following convention:
@@ -430,3 +466,10 @@ combined with A = Automated and/or S = Smoke/Regression)\
 <td></td></tr><tr>
 </tbody>
 </table>
+
+2 Mal der gleiche Kabel sollte nicht gehen
+
+sv
+ss
+vdsv
+svsdvs
