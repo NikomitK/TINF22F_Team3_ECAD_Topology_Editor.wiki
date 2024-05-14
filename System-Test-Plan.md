@@ -132,9 +132,9 @@ We will use ten selected JSON files, where each file contains a model.
 </thead>
 <tbody>
 <tr>
-<td colspan="1">Dataset</td>
-<td colspan="1">JSON</td>
-<td colspan="1">Expected result</td>
+<th colspan="1">Dataset</th>
+<th colspan="1">JSON</th>
+<th colspan="1">Expected result</th>
 </tr>
 <tr>
 <td colspan="1">01</td>
