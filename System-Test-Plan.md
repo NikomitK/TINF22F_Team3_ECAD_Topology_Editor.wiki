@@ -419,7 +419,7 @@ combined with A = Automated and/or S = Smoke/Regression)\
 <td colspan="2">RE02, RE06</td></tr><tr>
 <td colspan="2">Description:</td>
 <td colspan="2">
-<p><em>Attempt to load a topology with missing elements.</em></p></td></tr><tr>
+<p><em>This test case verifies that Attempt to load a topology with missing elements.</em></p></td></tr><tr>
 <td colspan="4">Test steps</td></tr><tr>
 <td>Step</td>
 <td colspan="2">Action</td>
