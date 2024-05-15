@@ -337,7 +337,7 @@ combined with A = Automated and/or S = Smoke/Regression)\
 <td>All UI elements should be responsive and visually appealing</td></tr><tr>
 <td>3</td>
 <td colspan="2">Perform basic interactions (drag & drop, cable connection)</td>
-<td>The UI should respond smoothly and intuitively to user actions</td></tr><tr>
+<td>The UI should respond smoothly and intuitively to user actions</td></tr>
 </tbody>
 </table>
 
