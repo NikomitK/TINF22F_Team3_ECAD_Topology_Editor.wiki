@@ -312,7 +312,7 @@ combined with A = Automated and/or S = Smoke/Regression)\
 </tbody>
 </table>
 
-### 6.3.3 Test case <TC-TOPOLOGYEDITOR-UI-003>
+### 6.3.3 Test case \<TC-TOPOLOGYEDITOR-UI-003>
 <table role="table">
 <colgroup><col><col><col><col></colgroup><thead><tr>
 <th colspan="4">Test case</th></tr></thead><tbody><tr>
