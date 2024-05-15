@@ -206,15 +206,15 @@ combined with A = Automated and/or S = Smoke/Regression)\
 </tbody>
 </table>
 
-### 6.2.2 Test case \<TC-SERVER-SETUP-002>
+### 6.2.2 Test case \<TC-SERVER-CONNECTION-002>
 
 <table role="table">
 <colgroup><col><col><col><col></colgroup><thead><tr>
 <th colspan="4">Test case</th></tr></thead><tbody><tr>
 <td colspan="2">ID:</td>
-<td colspan="2">&lt;TC-SERVER-SETUP-001&gt;</td></tr><tr>
+<td colspan="2">&lt;TC-SERVER-CONNECTION-002&gt;</td></tr><tr>
 <td colspan="2">Name:</td>
-<td colspan="2">Verify AAS Server Setup </td></tr><tr>
+<td colspan="2">Verify AAS Server Setup</td></tr><tr>
 <td colspan="2">Req. -ID:</td>
 <td colspan="2">REQ1</td></tr><tr>
 <td colspan="2">Description:</td>
@@ -250,7 +250,7 @@ combined with A = Automated and/or S = Smoke/Regression)\
 <td colspan="2">REQ2, REQ3</td></tr><tr>
 <td colspan="2">Description:</td>
 <td colspan="2">
-<p><em>This test case verifies the placement of the topology editor and if the items are displayed as they should.</em></p></td></tr><tr>
+<p><em>This test case verifies the placement of the topology editor and if the items are displayed as they should</em></p></td></tr><tr>
 <td colspan="4">Test steps</td></tr><tr>
 <td>Step</td>
 <td colspan="2">Action</td>
@@ -355,7 +355,7 @@ combined with A = Automated and/or S = Smoke/Regression)\
 <td colspan="2">REQ3, REQ4</td></tr><tr>
 <td colspan="2">Description:</td>
 <td colspan="2">
-<p><em>This test case verifies that the elements interact correctly, i.e. that the drag & drop and connections work correctly.</em></p></td></tr><tr>
+<p><em>This test case verifies that the elements interact correctly, i.e. that the drag & drop and connections work correctly</em></p></td></tr><tr>
 <td colspan="4">Test steps</td></tr><tr>
 <td>Step</td>
 <td colspan="2">Action</td>
@@ -375,15 +375,15 @@ combined with A = Automated and/or S = Smoke/Regression)\
 </tbody>
 </table>
 
-### 6.4.2 Test case \<TC-INTERFACE-CONNECTIONS-002>
+### 6.4.2 Test case \<TC-INTERFACE-CABLES-002>
 
 <table role="table">
 <colgroup><col><col><col><col></colgroup><thead><tr>
 <th colspan="4">Test case</th></tr></thead><tbody><tr>
 <td colspan="2">ID:</td>
-<td colspan="2">&lt;TC-INTERFACE-CONNECTIONS-002&gt;</td></tr><tr>
+<td colspan="2">&lt;TC-INTERFACE-CABLES-002&gt;</td></tr><tr>
 <td colspan="2">Name:</td>
-<td colspan="2">Connection of two cables.</td></tr><tr>
+<td colspan="2">Connection of two cables</td></tr><tr>
 <td colspan="2">Req. -ID:</td>
 <td colspan="2">REQ4, REQ5</td></tr><tr>
 <td colspan="2">Description:</td>
@@ -406,13 +406,13 @@ combined with A = Automated and/or S = Smoke/Regression)\
 </table>
 
 ## 6.5 Test suite \<TS-LIMIT-VALUE-ANALYSIS>
-### 6.5.1 Test case \<TC-LIMIT-VALUE-ANALYSIS-001>
+### 6.5.1 Test case \<TC-LIMITVALUEANALYSIS-JSON-001>
 
 <table role="table">
 <colgroup><col><col><col><col></colgroup><thead><tr>
 <th colspan="4">Test case</th></tr></thead><tbody><tr>
 <td colspan="2">ID:</td>
-<td colspan="2">&lt;TC-LIMIT-VALUE-ANALYSIS-001&gt;</td></tr><tr>
+<td colspan="2">&lt;TC-LIMITVALUEANALYSIS-001&gt;</td></tr><tr>
 <td colspan="2">Name:</td>
 <td colspan="2"></td></tr><tr>
 <td colspan="2">Req. -ID:</td>
@@ -433,54 +433,54 @@ combined with A = Automated and/or S = Smoke/Regression)\
 </tbody>
 </table>
 
-### 6.5.2 Test case \<TC-LIMIT-VALUE-ANALYSIS-002>
+### 6.5.2 Test case \<TC-LIMITVALUEANALYSIS-CAPACITY-002>
 
 <table role="table">
 <colgroup><col><col><col><col></colgroup><thead><tr>
 <th colspan="4">Test case</th></tr></thead><tbody><tr>
 <td colspan="2">ID:</td>
-<td colspan="2">&lt;TC-LIMIT-VALUE-ANALYSIS-002&gt;</td></tr><tr>
+<td colspan="2">&lt;TC-LIMITVALUEANALYSIS-CAPACITY-002&gt;</td></tr><tr>
 <td colspan="2">Name:</td>
 <td colspan="2">Many models on Topology Editor</td></tr><tr>
 <td colspan="2">Req. -ID:</td>
 <td colspan="2">RE02, RE03, RE04</td></tr><tr>
 <td colspan="2">Description:</td>
-<td colspan="2"><p><em>This test case verifies that all available models fit on the topology editor without slowing down the program.</em></p></td></tr><tr>
+<td colspan="2"><p><em>This test case verifies that all available models fit on the topology editor without slowing down the program</em></p></td></tr><tr>
 <td colspan="4">Test steps</td></tr><tr>
 <td>Step</td>
 <td colspan="2">Action</td>
 <td>Expected result</td></tr><tr>
 <td>1</td>
 <td colspan="2">Click on the editor button</td>
-<td>The Topology Editor should open.</td></tr><tr>
+<td>The Topology Editor should open</td></tr><tr>
 <td>2</td>
-<td colspan="2">CLick on every arrow of every model</td>
-<td>All models should be displayed in the topology editor.</td></tr><tr>
+<td colspan="2">Click on every arrow of every model</td>
+<td>All models should be displayed in the topology editor</td></tr><tr>
 <td>3</td>
 <td colspan="2">Press on multiple connection buttons</td>
-<td>The connections should be made without being slower than normaly.</td></tr><tr>
+<td>The connections should be made without being slower than normaly</td></tr><tr>
 <td>3</td>
-<td colspan="2">drag and drop multiple models.</td>
-<td>The models should be dragged without slowing down the program.</td></tr><tr>
+<td colspan="2">drag and drop multiple models</td>
+<td>The models should be dragged without slowing down the program</td></tr><tr>
 <td>4</td>
-<td colspan="2">delete some models with the delete button.</td>
-<td>The models should be deleted without slowing down the program.</td></tr>
+<td colspan="2">delete some models with the delete button</td>
+<td>The models should be deleted without slowing down the program</td></tr>
 </tbody>
 </table>
 
-### 6.5.3 Test case \<TC-LIMIT-VALUE-ANALYSIS-003>
+### 6.5.3 Test case \<TC-LIMITVALUEANALYSIS-MODEL-003>
 
 <table role="table">
 <colgroup><col><col><col><col></colgroup><thead><tr>
 <th colspan="4">Test case</th></tr></thead><tbody><tr>
 <td colspan="2">ID:</td>
-<td colspan="2">&lt;TC-LIMIT-VALUE-ANALYSIS-003&gt;</td></tr><tr>
+<td colspan="2">&lt;TC-LIMITVALUEANALYSIS-MODEL-003&gt;</td></tr><tr>
 <td colspan="2">Name:</td>
 <td colspan="2">Wrong model</td></tr><tr>
 <td colspan="2">Req. -ID:</td>
 <td colspan="2">REQ02</td></tr><tr>
 <td colspan="2">Description:</td>
-<td colspan="2"><p><em>This test case verifies that you can't add wrong model.</em></p></td></tr><tr>
+<td colspan="2"><p><em>This test case verifies that you can't add wrong models</em></p></td></tr><tr>
 <td colspan="4">Test steps</td></tr><tr>
 <td>Step</td>
 <td colspan="2">Action</td>
@@ -489,7 +489,7 @@ combined with A = Automated and/or S = Smoke/Regression)\
 <td colspan="2">Click on the editor button</td>
 <td>The topology editor should open</td></tr><tr>
 <td>2</td>
-<td colspan="2">Click on the 'load' button</td>
+<td colspan="2">Click on the 'load model' button</td>
 <td>The file selection should open</td></tr><tr>
 <td>3</td>
 <td colspan="2">Load the wrong JSON file</td>
