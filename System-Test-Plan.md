@@ -70,12 +70,12 @@ The following test object will be examined:
 The following requirements must be verified through the testing process. The table below shows the mapping between the requirements from the SRS and the corresponding test suites or test cases.
 | Requirement ID         | Functionality                                                | Priority | Test suite ID |
 |------------------------|--------------------------------------------------------------|----------|---------------|
-| REQ1: AAS Server Setup | Facilitate setup of AAS server with basic models, including devices and connections with ECAD submodel information. | 4 |            |
-| REQ2: Implementation of a Topology Editor inside the AAS Viewer | Enhance AAS viewer with Topology Editor for seamless user experience and improved functionality. | 5     |            |
-| REQ3: Drag and Drop Mechanism | Implement Drag & Drop between AAS viewer and Topology Editor to simplify modeling. | 3 |            |
-| REQ4: Node to Node Connection with wires | Enable users to connect nodes between different AAS models. | 3 |            |
-| REQ5: Compatibility Check between Nodes and Edges | Perform implicit compatibility check to ensure correct connections. | 4 |            |
-| REQ6: JSON Creation | Allow users to create JSONs with connection modeling.  | 2 |            |
+| REQ1: AAS Server Setup | Facilitate setup of AAS server with basic models, including devices and connections with ECAD submodel information. | 4 | TC-SERVER-SETUP-001, TC-SERVER-CONNECTION-002 |
+| REQ2: Implementation of a Topology Editor inside the AAS Viewer | Enhance AAS viewer with Topology Editor for seamless user experience and improved functionality. | 5     | TC-TOPOLOGYEDITOR-INTEGRATION-001, TC-TOPOLOGYEDITOR-UI-003, TC-LIMITVALUEANALYSIS-JSON-001, TC-LIMITVALUEANALYSIS-CAPACITY-002, TC-LIMITVALUEANALYSIS-MODEL-003 |
+| REQ3: Drag and Drop Mechanism | Implement Drag & Drop between AAS viewer and Topology Editor to simplify modeling. | 3 | TC-TOPOLOGYEDITOR-INTEGRATION-001, TC-TOPOLOGYEDITOR-UI-003, TC-INTERFACE-FUNCTIONALITIES-001, TC-LIMITVALUEANALYSIS-CAPACITY-002 |
+| REQ4: Node to Node Connection with wires | Enable users to connect nodes between different AAS models. | 3 | TC-TOPOLOGYEDITOR-UI-003, TC-INTERFACE-FUNCTIONALITIES-001, TC-INTERFACE-CABLES-002, TC-LIMITVALUEANALYSIS-CAPACITY-002 |
+| REQ5: Compatibility Check between Nodes and Edges | Perform implicit compatibility check to ensure correct connections. | 4 | TC-TOPOLOGYEDITOR-UI-003, TC-INTERFACE-CABLES-002 |
+| REQ6: JSON Creation | Allow users to create JSONs with connection modeling.  | 2 | TC-TOPOLOGYEDITOR-JSON-002, TC-LIMITVALUEANALYSIS-JSON-001 |
 
 # 3. Overall strategy and approach
 ## 3.1 Testing strategy
@@ -167,7 +167,7 @@ Testcases and test suites will be named after the following convention:
 – **SEQNR** = sequential numbering of testcase, not related to requirement numbering (001)\
 – **TT** = Test type (C = Conformance, F = Functional, L = Load/Stress,
 combined with A = Automated and/or S = Smoke/Regression)\
-– **Short Description** with less than 50 characters\
+– **Short Description** with less than 50 characters
 
 ## 6.2 Test suite \<TS-SERVER>
 ### 6.2.1 Test case \<TC-SERVER-SETUP-001>
