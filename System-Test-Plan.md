@@ -192,14 +192,14 @@ combined with A = Automated and/or S = Smoke/Regression)\
 <td colspan="2">Clone Repository with 'git clone https://github.com/NikomitK/TINF22F_Team3_ECAD_Topology_Editor.git'</td>
 <td>Github Repository should be cloned</td></tr><tr>
 <td>2</td>
-<td colspan="2">Use the cd command to move through the console to the 'SOURCE' directory within the repository.</td>
-<td>In the console, navigate to the 'ecad-topologie-editor' directory of the repository using 'cd .\SOURCE\' and then 'cd .\ecad-topologie-editor\.'</td></tr><tr>
+<td colspan="2">Use the cd command to move through the console to the 'SOURCE' directory within the repository using 'cd .\SOURCE\' and then 'cd .\ecad-topologie-editor\.</td>
+<td>The console should be in the 'ecad-topology-editor' directory.</td></tr><tr>
 <td>3</td>
 <td colspan="2">Run the following command in the console 'npm install'</td>
 <td>Node packages should be installed</td></tr><tr>
 <td>4</td>
 <td colspan="2">Run the following command in the console 'ng serve'</td>
-<td>The command local server should be launched</td></tr>
+<td>The local server should be launched</td></tr>
 <td>5</td>
 <td colspan="2">Go to the browser and open 'http://localhost:4200/'</td>
 <td>localhost should be opened on port 4200</td></tr>
@@ -225,14 +225,14 @@ combined with A = Automated and/or S = Smoke/Regression)\
 <td colspan="2">Action</td>
 <td>Expected result</td></tr><tr>
 <td>1</td>
-<td colspan="2">Open the topology editor in a supported browser.</td>
-<td>The AAS Topology Editor should be loaded with the header and the input.</td></tr><tr>
+<td colspan="2">Open the topology editor in a supported browser</td>
+<td>The AAS Topology Editor should be loaded</td></tr><tr>
 <td>2</td>
-<td colspan="2">Click on the input 'Server' in the header.</td>
-<td>The different server option should appear.</td></tr><tr>
+<td colspan="2">Click on the input 'Server' in the header</td>
+<td>The different server option should appear</td></tr><tr>
 <td>3</td>
-<td colspan="2">Select the first server.</td>
-<td>The different components should appear.</td></tr>
+<td colspan="2">Select the first server</td>
+<td>The different AAS models should appear on the left side</td></tr>
 </tbody>
 </table>
 
@@ -256,11 +256,14 @@ combined with A = Automated and/or S = Smoke/Regression)\
 <td colspan="2">Action</td>
 <td>Expected result</td></tr><tr>
 <td>1</td>
-<td colspan="2">Open the topology editor in a supported browser.</td>
-<td>Topology Editor should appear on the right hand side of the screen.</td></tr><tr>
+<td colspan="2">Open the topology editor in a supported browser</td>
+<td>The Website should load</td></tr><tr>
 <td>2</td>
-<td colspan="2">Press an item on the left.</td>
-<td>The element should appear in the Topology Editor.</td></tr>
+<td colspan="2">Click on the button 'Editormodus'</td>
+<td>The topology editor should open</td></tr><tr>
+<td>2</td>
+<td colspan="2">Click the arrow on an AAS module</td>
+<td>The module should appear in the topology editor</td></tr>
 </tbody>
 </table>
 
@@ -283,23 +286,29 @@ combined with A = Automated and/or S = Smoke/Regression)\
 <td colspan="2">Action</td>
 <td>Expected result</td></tr><tr>
 <td>1</td>
-<td colspan="2">Click on the 'Load' button at the top right of the page.</td>
-<td>A window to choose a JSON file should be displayed.</td></tr><tr>
+<td colspan="2">Open the topology editor in a supported browser</td>
+<td>The Website should load</td></tr><tr>
 <td>2</td>
-<td colspan="2">Select a JSON file.</td>
-<td>The topology editor should now display the various AAS components and connections.</td></tr><tr>
+<td colspan="2">Click on the button 'Editormodus'</td>
+<td>The topology editor should open</td></tr><tr>
 <td>3</td>
-<td colspan="2">Change the topology by adding an AAS component.</td>
-<td>The Topology should now look different from before.</td></tr><tr>
+<td colspan="2">Click on the 'Load' button at the top right of the page</td>
+<td>A window to choose a JSON file should be displayed</td></tr><tr>
 <td>4</td>
-<td colspan="2">Press the "Save" button.</td>
-<td>The JSON file should now exist locally.</td></tr><tr>
+<td colspan="2">Select a JSON file</td>
+<td>The topology editor should now display the various AAS modules and connections</td></tr><tr>
 <td>5</td>
-<td colspan="2">Reload the page.</td>
-<td>No topology should be displayed.</td></tr><tr>
+<td colspan="2">Change the topology by adding an AAS component</td>
+<td>The Topology should now look different from before</td></tr><tr>
 <td>6</td>
-<td colspan="2">Load the new JSON file using the 'Load' button.</td>
-<td>The newly downloaded topology should look the same as before.</td></tr>
+<td colspan="2">Press the "Save" button</td>
+<td>The JSON file should now be installed locally</td></tr><tr>
+<td>7</td>
+<td colspan="2">Reload the page</td>
+<td>No topology should be displayed</td></tr><tr>
+<td>8</td>
+<td colspan="2">Load the new JSON file using the 'Load' button</td>
+<td>The newly downloaded topology should look the same as before</td></tr>
 </tbody>
 </table>
 
@@ -315,23 +324,20 @@ combined with A = Automated and/or S = Smoke/Regression)\
 <td colspan="2">REQ2, REQ3, REQ4, REQ5</td></tr><tr>
 <td colspan="2">Description:</td>
 <td colspan="2">
-<p><em>This test case verifies the user interface (UI) of the topology editor to ensure it meets usability and design requirements.</em></p></td></tr><tr>
+<p><em>This test case verifies the user interface (UI) of the topology editor to ensure it meets usability and design requirements</em></p></td></tr><tr>
 <td colspan="4">Test steps</td></tr><tr>
 <td>Step</td>
 <td colspan="2">Action</td>
 <td>Expected result</td></tr><tr>
 <td>1</td>
-<td colspan="2">Open the topology editor in a supported browser.</td>
-<td>The topology editor UI should load without errors.</td></tr><tr>
+<td colspan="2">Open the topology editor in a supported browser</td>
+<td>The topology editor UI should load without errors</td></tr><tr>
 <td>2</td>
-<td colspan="2">Navigate through the UI elements (Server input, search field, search button, download button).</td>
-<td>All UI elements should be responsive and visually aligned to the design specifications..</td></tr><tr>
+<td colspan="2">Navigate through the UI elements (Server input, search field, search button, arrow button, download button)</td>
+<td>All UI elements should be responsive and visually appealing</td></tr><tr>
 <td>3</td>
-<td colspan="2">Perform basic interactions (drag & drop, cable connection).</td>
-<td>The UI should respond smoothly and intuitively to user actions.</td></tr><tr>
-<td>4</td>
-<td colspan="2">Test UI behavior across different monitor resolutions.</td>
-<td>The UI layout should adapt and remain functional on various monitor sizes.</td></tr>
+<td colspan="2">Perform basic interactions (drag & drop, cable connection)</td>
+<td>The UI should respond smoothly and intuitively to user actions</td></tr><tr>
 </tbody>
 </table>
 
@@ -355,23 +361,17 @@ combined with A = Automated and/or S = Smoke/Regression)\
 <td colspan="2">Action</td>
 <td>Expected result</td></tr><tr>
 <td>1</td>
-<td colspan="2">Click on a component on the left.</td>
-<td>The AAS component should appear in the Topology Editor.</td></tr><tr>
+<td colspan="2">Click on an AAS module in the list on the left</td>
+<td>The AAS module should appear in the topology editor</td></tr><tr>
 <td>2</td>
-<td colspan="2">Click on a AAS component on the left.</td>
-<td>The AAS component should appear in the Topology Editor.</td></tr><tr>
-<td>3</td>
-<td colspan="2">Press on the component.</td>
-<td>The cursor should change to a hand.</td></tr><tr>
+<td colspan="2">Press on the module and drag it</td>
+<td>The module should follow the mouse pointer</td></tr><tr>
 <td>4</td>
-<td colspan="2">Drag the component.</td>
-<td>The component should follow the mouse pointer.</td></tr><tr>
+<td colspan="2">Click on a second AAS module in the left list</td>
+<td>Two AAS modules should be in the topology editor</td></tr><tr>
 <td>5</td>
-<td colspan="2">Click on a second AAS component on the left.</td>
-<td>Two AAS component should be in the Topology Editor.</td></tr><tr>
-<td>6</td>
-<td colspan="2">Press the buttons on both components.</td>
-<td>The components should be connected by a cable.</td></tr>
+<td colspan="2">Press the buttons 'O' on both modules</td>
+<td>The modules should now be connected by a cable</td></tr>
 </tbody>
 </table>
 
@@ -395,13 +395,13 @@ combined with A = Automated and/or S = Smoke/Regression)\
 <td>Expected result</td></tr><tr>
 <td>1</td>
 <td colspan="2">Click on the editor button</td>
-<td>The Topology Editor should open.</td></tr><tr>
+<td>The Topology Editor should open</td></tr><tr>
 <td>2</td>
-<td colspan="2">Click on the arrow buttons of two cable models</td>
-<td>The two cable models should appear in the Topology Editor.</td></tr><tr>
+<td colspan="2">Click on the arrow button of two cable models</td>
+<td>The two cable models should appear in the Topology Editor</td></tr><tr>
 <td>3</td>
-<td colspan="2">Press on one button of each model</td>
-<td>A message error should appear.</td></tr>
+<td colspan="2">Press the 'O' (connection) button of each model</td>
+<td>A error message should appear and the models won't connect</td></tr>
 </tbody>
 </table>
 
@@ -419,29 +419,17 @@ combined with A = Automated and/or S = Smoke/Regression)\
 <td colspan="2">RE02, RE06</td></tr><tr>
 <td colspan="2">Description:</td>
 <td colspan="2">
-<p><em>This test case verifies that Attempt to load a topology with missing elements.</em></p></td></tr><tr>
+<p><em>This test case verifies that a topology with missing elements can't be loaded</em></p></td></tr><tr>
 <td colspan="4">Test steps</td></tr><tr>
 <td>Step</td>
 <td colspan="2">Action</td>
 <td>Expected result</td></tr><tr>
-<td>1</td>
-<td colspan="2">Click on the editor button</td>
-<td>The Topology Editor should open.</td></tr><tr>
 <td>2</td>
-<td colspan="2">Create a topology.</td>
-<td>The topology should</td></tr><tr>
-<td>3</td>
-<td colspan="2">Press on the save button</td>
-<td>The topology should be saved locally.</td></tr><tr>
-<td>4</td>
-<td colspan="2">Delete lines in the JSON file</td>
-<td>The JSON file should look different.</td></tr><tr>
-<td>5</td>
 <td colspan="2">Click on the load button</td>
-<td>The file selection should appear.</td></tr><tr>
-<td>6</td>
-<td colspan="2">Load the created JSON</td>
-<td>The System should throw an error.</td></tr>
+<td>The file selection should appear</td></tr><tr>
+<td>3</td>
+<td colspan="2">Load a faulty JSON</td>
+<td>The System should throw an error</td></tr>
 </tbody>
 </table>
 
@@ -499,9 +487,12 @@ combined with A = Automated and/or S = Smoke/Regression)\
 <td>Expected result</td></tr><tr>
 <td>1</td>
 <td colspan="2">Click on the editor button</td>
-<td>The Topology Editor should open.</td></tr><tr>
+<td>The topology editor should open</td></tr><tr>
 <td>2</td>
-<td colspan="2">Load the wrong JSON file using the 'Load' button.</td>
-<td>The topology error should throw a error.</td></tr>
+<td colspan="2">Click on the 'load' button</td>
+<td>The file selection should open</td></tr><tr>
+<td>3</td>
+<td colspan="2">Load the wrong JSON file</td>
+<td>The topology should throw an error and doesn't show any topology</td></tr>
 </tbody>
 </table>
