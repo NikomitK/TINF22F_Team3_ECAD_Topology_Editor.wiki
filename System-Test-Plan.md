@@ -405,7 +405,7 @@ combined with A = Automated and/or S = Smoke/Regression)\
 </tbody>
 </table>
 
-## 6.5 Test suite \<TS-LIMIT-VALUE-ANALYSIS>
+## 6.5 Test suite \<TS-LIMITVALUEANALYSIS>
 ### 6.5.1 Test case \<TC-LIMITVALUEANALYSIS-JSON-001>
 
 <table role="table">
