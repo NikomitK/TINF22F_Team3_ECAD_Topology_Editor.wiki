@@ -416,7 +416,7 @@ combined with A = Automated and/or S = Smoke/Regression)\
 <td colspan="2">Name:</td>
 <td colspan="2"></td></tr><tr>
 <td colspan="2">Req. -ID:</td>
-<td colspan="2"></td></tr><tr>
+<td colspan="2">RE02, RE06</td></tr><tr>
 <td colspan="2">Description:</td>
 <td colspan="2">
 <p><em>Attempt to load a topology with missing elements.</em></p></td></tr><tr>
@@ -455,7 +455,7 @@ combined with A = Automated and/or S = Smoke/Regression)\
 <td colspan="2">Name:</td>
 <td colspan="2">Many models on Topology Editor</td></tr><tr>
 <td colspan="2">Req. -ID:</td>
-<td colspan="2"></td></tr><tr>
+<td colspan="2">RE02, RE03, RE04</td></tr><tr>
 <td colspan="2">Description:</td>
 <td colspan="2"><p><em>This test case verifies that all available models fit on the topology editor without slowing down the program.</em></p></td></tr><tr>
 <td colspan="4">Test steps</td></tr><tr>
@@ -490,7 +490,7 @@ combined with A = Automated and/or S = Smoke/Regression)\
 <td colspan="2">Name:</td>
 <td colspan="2">Wrong model</td></tr><tr>
 <td colspan="2">Req. -ID:</td>
-<td colspan="2"></td></tr><tr>
+<td colspan="2">REQ02</td></tr><tr>
 <td colspan="2">Description:</td>
 <td colspan="2"><p><em>Attempt to add a wrong model.</em></p></td></tr><tr>
 <td colspan="4">Test steps</td></tr><tr>
