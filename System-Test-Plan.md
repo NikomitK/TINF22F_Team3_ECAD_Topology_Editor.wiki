@@ -441,7 +441,7 @@ combined with A = Automated and/or S = Smoke/Regression)\
 <td>The file selection should appear.</td></tr><tr>
 <td>6</td>
 <td colspan="2">Load the created JSON</td>
-<td>The System should throw an error.</td></tr><tr>
+<td>The System should throw an error.</td></tr>
 </tbody>
 </table>
 
@@ -502,6 +502,6 @@ combined with A = Automated and/or S = Smoke/Regression)\
 <td>The Topology Editor should open.</td></tr><tr>
 <td>2</td>
 <td colspan="2">Load the wrong JSON file using the 'Load' button.</td>
-<td>The topology error should throw a error.</td></tr><tr>
+<td>The topology error should throw a error.</td></tr>
 </tbody>
 </table>
