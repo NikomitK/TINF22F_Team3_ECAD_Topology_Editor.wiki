@@ -73,7 +73,7 @@ The following requirements must be verified through the testing process. The tab
 | REQ1: AAS Server Setup | Facilitate setup of AAS server with basic models, including devices and connections with ECAD submodel information. | 4 |            |
 | REQ2: Implementation of a Topology Editor inside the AAS Viewer | Enhance AAS viewer with Topology Editor for seamless user experience and improved functionality. | 5     |            |
 | REQ3: Drag and Drop Mechanism | Implement Drag & Drop between AAS viewer and Topology Editor to simplify modeling. | 3 |            |
-| REQ4: Node to Edge Connection with wires | Enable users to connect nodes and edges between different AAS models. | 3 |            |
+| REQ4: Node to Node Connection with wires | Enable users to connect nodes between different AAS models. | 3 |            |
 | REQ5: Compatibility Check between Nodes and Edges | Perform implicit compatibility check to ensure correct connections. | 4 |            |
 | REQ6: JSON Creation | Allow users to create JSONs with connection modeling.  | 2 |            |
 
