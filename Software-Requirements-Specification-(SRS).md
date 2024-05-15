@@ -79,7 +79,7 @@ This SRS outlines the key features and functionality of the proposed system, inc
 
 ### /REQ5/: Compatibility Check between Nodes 
 
-**Description:** The system shall perform an *abstract compatibility check* to ensure that the connection points on nodes are compatible with the connectors on edges to avoid configuration errors.
+**Description:** The system shall perform an *abstract compatibility check* to ensure that the connection points on nodes are compatible with the connectors on nodes to avoid configuration errors.
 
 | Input                      | Processing                                | Output                       |
 |----------------------------|-------------------------------------------|------------------------------|
