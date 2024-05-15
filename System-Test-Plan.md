@@ -492,7 +492,7 @@ combined with A = Automated and/or S = Smoke/Regression)\
 <td colspan="2">Req. -ID:</td>
 <td colspan="2">REQ02</td></tr><tr>
 <td colspan="2">Description:</td>
-<td colspan="2"><p><em>Attempt to add a wrong model.</em></p></td></tr><tr>
+<td colspan="2"><p><em>This test case verifies that you can't add wrong model.</em></p></td></tr><tr>
 <td colspan="4">Test steps</td></tr><tr>
 <td>Step</td>
 <td colspan="2">Action</td>
