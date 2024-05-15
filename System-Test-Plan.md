@@ -473,11 +473,11 @@ combined with A = Automated and/or S = Smoke/Regression)\
 <td colspan="2">ID:</td>
 <td colspan="2">&lt;TC-LIMIT-VALUE-ANALYSIS-003&gt;</td></tr><tr>
 <td colspan="2">Name:</td>
-<td colspan="2"></td></tr><tr>
+<td colspan="2">Wrong model</td></tr><tr>
 <td colspan="2">Req. -ID:</td>
 <td colspan="2"></td></tr><tr>
 <td colspan="2">Description:</td>
-<td colspan="2"><p><em>Attempt to put a lot of components.</em></p></td></tr><tr>
+<td colspan="2"><p><em>Attempt to add a wrong model.</em></p></td></tr><tr>
 <td colspan="4">Test steps</td></tr><tr>
 <td>Step</td>
 <td colspan="2">Action</td>
