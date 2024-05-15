@@ -17,4 +17,331 @@ The following test object will be examined:
 | ------- | --------------------------- | --------------------- | -------------------------------------------------- |
 | 1       | Build v0.9 (commit cc2da04) | ECAD Topology Editor  | Web-based Topology Editor for AAS Model Assembly   |
 
-# 4. Test cases
+# 4. Results of test cases
+## 4.1 Results Test suite \<TS-SERVER>
+### 4.1.1 Results Test case \<TC-SERVER-SETUP-001>
+
+<table role="table">
+<colgroup><col><col><col><col></colgroup><thead><tr>
+<th colspan="4">Test case</th></tr></thead><tbody><tr>
+<td colspan="2">ID:</td>
+<td colspan="2">&lt;TC-SERVER-SETUP-001&gt;</td></tr><tr>
+<td colspan="2">Name:</td>
+<td colspan="2">Verify AAS Topology Editor </td></tr><tr>
+<td colspan="2">Req. -ID:</td>
+<td colspan="2">REQ1</td></tr><tr>
+<td colspan="2">Description:</td>
+<td colspan="2">
+<p><em>This test case checks if the AAS Topology Editor can be started.</em></p></td></tr><tr>
+<td colspan="4">Test steps</td></tr><tr>
+<td>Step</td>
+<td colspan="2">Action</td>
+<td>Expected result</td></tr><tr>
+<td>1</td>
+<td colspan="2">Clone Repository with 'git clone https://github.com/NikomitK/TINF22F_Team3_ECAD_Topology_Editor.git'</td>
+<td>Github Repository should be cloned</td></tr><tr>
+<td>2</td>
+<td colspan="2">Use the cd command to move through the console to the 'SOURCE' directory within the repository using 'cd .\SOURCE\' and then 'cd .\ecad-topologie-editor\.</td>
+<td>The console should be in the 'ecad-topology-editor' directory.</td></tr><tr>
+<td>3</td>
+<td colspan="2">Run the following command in the console 'npm install'</td>
+<td>Node packages should be installed</td></tr><tr>
+<td>4</td>
+<td colspan="2">Run the following command in the console 'ng serve'</td>
+<td>The local server should be launched</td></tr>
+<td>5</td>
+<td colspan="2">Go to the browser and open 'http://localhost:4200/'</td>
+<td>localhost should be opened on port 4200</td></tr>
+</tbody>
+</table>
+
+### 4.1.2 Results Test case \<TC-SERVER-CONNECTION-002>
+
+<table role="table">
+<colgroup><col><col><col><col></colgroup><thead><tr>
+<th colspan="4">Test case</th></tr></thead><tbody><tr>
+<td colspan="2">ID:</td>
+<td colspan="2">&lt;TC-SERVER-CONNECTION-002&gt;</td></tr><tr>
+<td colspan="2">Name:</td>
+<td colspan="2">Verify AAS Server Setup</td></tr><tr>
+<td colspan="2">Req. -ID:</td>
+<td colspan="2">REQ1</td></tr><tr>
+<td colspan="2">Description:</td>
+<td colspan="2">
+<p><em>This test case verifies the setup of AAS server with basic models, including devices and connections with ECAD submodel information</em></p></td></tr><tr>
+<td colspan="4">Test steps</td></tr><tr>
+<td>Step</td>
+<td colspan="2">Action</td>
+<td>Expected result</td></tr><tr>
+<td>1</td>
+<td colspan="2">Open the topology editor in a supported browser</td>
+<td>The AAS Topology Editor should be loaded</td></tr><tr>
+<td>2</td>
+<td colspan="2">Click on the input 'Server' in the header</td>
+<td>The different server option should appear</td></tr><tr>
+<td>3</td>
+<td colspan="2">Select the first server</td>
+<td>The different AAS models should appear on the left side</td></tr>
+</tbody>
+</table>
+
+## 4.2 Results Test suite \<TS-TOPOLOGYEDITOR>
+### 4.2.1 Results Test case \<TC-TOPOLOGYEDITOR-INTEGRATION-001>
+
+<table role="table">
+<colgroup><col><col><col><col></colgroup><thead><tr>
+<th colspan="4">Test case</th></tr></thead><tbody><tr>
+<td colspan="2">ID:</td>
+<td colspan="2">&lt;TC-TOPOLOGYEDITOR-INTEGRATION-001&gt;</td></tr><tr>
+<td colspan="2">Name:</td>
+<td colspan="2">Topology editor window</td></tr><tr>
+<td colspan="2">Req. -ID:</td>
+<td colspan="2">REQ2, REQ3</td></tr><tr>
+<td colspan="2">Description:</td>
+<td colspan="2">
+<p><em>This test case verifies the placement of the topology editor and if the items are displayed as they should</em></p></td></tr><tr>
+<td colspan="4">Test steps</td></tr><tr>
+<td>Step</td>
+<td colspan="2">Action</td>
+<td>Expected result</td></tr><tr>
+<td>1</td>
+<td colspan="2">Open the topology editor in a supported browser</td>
+<td>The Website should load</td></tr><tr>
+<td>2</td>
+<td colspan="2">Click on the button 'Editormodus'</td>
+<td>The topology editor should open</td></tr><tr>
+<td>2</td>
+<td colspan="2">Click the arrow on an AAS module</td>
+<td>The module should appear in the topology editor</td></tr>
+</tbody>
+</table>
+
+### 4.2.2 Results Test case \<TC-TOPOLOGYEDITOR-JSON-002>
+
+<table role="table">
+<colgroup><col><col><col><col></colgroup><thead><tr>
+<th colspan="4">Test case</th></tr></thead><tbody><tr>
+<td colspan="2">ID:</td>
+<td colspan="2">&lt;TC-TOPOLOGYEDITOR-JSON-002&gt;</td></tr><tr>
+<td colspan="2">Name:</td>
+<td colspan="2">Load and save JSON-file</td></tr><tr>
+<td colspan="2">Req. -ID:</td>
+<td colspan="2">REQ6</td></tr><tr>
+<td colspan="2">Description:</td>
+<td colspan="2">
+<p><em>This test case verifies the ability to save and load a connection model in JSON format</em></p></td></tr><tr>
+<td colspan="4">Test steps</td></tr><tr>
+<td>Step</td>
+<td colspan="2">Action</td>
+<td>Expected result</td></tr><tr>
+<td>1</td>
+<td colspan="2">Open the topology editor in a supported browser</td>
+<td>The Website should load</td></tr><tr>
+<td>2</td>
+<td colspan="2">Click on the button 'Editormodus'</td>
+<td>The topology editor should open</td></tr><tr>
+<td>3</td>
+<td colspan="2">Click on the 'Load' button at the top right of the page</td>
+<td>A window to choose a JSON file should be displayed</td></tr><tr>
+<td>4</td>
+<td colspan="2">Select a JSON file</td>
+<td>The topology editor should now display the various AAS modules and connections</td></tr><tr>
+<td>5</td>
+<td colspan="2">Change the topology by adding an AAS component</td>
+<td>The Topology should now look different from before</td></tr><tr>
+<td>6</td>
+<td colspan="2">Press the "Save" button</td>
+<td>The JSON file should now be installed locally</td></tr><tr>
+<td>7</td>
+<td colspan="2">Reload the page</td>
+<td>No topology should be displayed</td></tr><tr>
+<td>8</td>
+<td colspan="2">Load the new JSON file using the 'Load' button</td>
+<td>The newly downloaded topology should look the same as before</td></tr>
+</tbody>
+</table>
+
+### 4.2.3 Results Test case \<TC-TOPOLOGYEDITOR-UI-003>
+<table role="table">
+<colgroup><col><col><col><col></colgroup><thead><tr>
+<th colspan="4">Test case</th></tr></thead><tbody><tr>
+<td colspan="2">ID:</td>
+<td colspan="2">&lt;TC-TOPOLOGYEDITOR-UI-003&gt;</td></tr><tr>
+<td colspan="2">Name:</td>
+<td colspan="2">Verify Topology Editor User Interface</td></tr><tr>
+<td colspan="2">Req. -ID:</td>
+<td colspan="2">REQ2, REQ3, REQ4, REQ5</td></tr><tr>
+<td colspan="2">Description:</td>
+<td colspan="2">
+<p><em>This test case verifies the user interface (UI) of the topology editor to ensure it meets usability and design requirements</em></p></td></tr><tr>
+<td colspan="4">Test steps</td></tr><tr>
+<td>Step</td>
+<td colspan="2">Action</td>
+<td>Expected result</td></tr><tr>
+<td>1</td>
+<td colspan="2">Open the topology editor in a supported browser</td>
+<td>The topology editor UI should load without errors</td></tr><tr>
+<td>2</td>
+<td colspan="2">Navigate through the UI elements (Server input, search field, search button, arrow button, download button)</td>
+<td>All UI elements should be responsive and visually appealing</td></tr><tr>
+<td>3</td>
+<td colspan="2">Perform basic interactions (drag & drop, cable connection)</td>
+<td>The UI should respond smoothly and intuitively to user actions</td></tr>
+</tbody>
+</table>
+
+## 4.3 Results Test suite \<TS-INTERFACE>
+### 4.3.1 Results Test case \<TC-INTERFACE-FUNCTIONALITIES-001>
+
+<table role="table">
+<colgroup><col><col><col><col></colgroup><thead><tr>
+<th colspan="4">Test case</th></tr></thead><tbody><tr>
+<td colspan="2">ID:</td>
+<td colspan="2">&lt;TC-INTERFACE-FUNCTIONALITIES-001&gt;</td></tr><tr>
+<td colspan="2">Name:</td>
+<td colspan="2">Drag & drop and connections functionalities</td></tr><tr>
+<td colspan="2">Req. -ID:</td>
+<td colspan="2">REQ3, REQ4</td></tr><tr>
+<td colspan="2">Description:</td>
+<td colspan="2">
+<p><em>This test case verifies that the elements interact correctly, i.e. that the drag & drop and connections work correctly</em></p></td></tr><tr>
+<td colspan="4">Test steps</td></tr><tr>
+<td>Step</td>
+<td colspan="2">Action</td>
+<td>Expected result</td></tr><tr>
+<td>1</td>
+<td colspan="2">Click on an AAS module in the list on the left</td>
+<td>The AAS module should appear in the topology editor</td></tr><tr>
+<td>2</td>
+<td colspan="2">Press on the module and drag it</td>
+<td>The module should follow the mouse pointer</td></tr><tr>
+<td>4</td>
+<td colspan="2">Click on a second AAS module in the left list</td>
+<td>Two AAS modules should be in the topology editor</td></tr><tr>
+<td>5</td>
+<td colspan="2">Press the buttons 'O' on both modules</td>
+<td>The modules should now be connected by a cable</td></tr>
+</tbody>
+</table>
+
+### 4.3.2 Results Test case \<TC-INTERFACE-CABLES-002>
+
+<table role="table">
+<colgroup><col><col><col><col></colgroup><thead><tr>
+<th colspan="4">Test case</th></tr></thead><tbody><tr>
+<td colspan="2">ID:</td>
+<td colspan="2">&lt;TC-INTERFACE-CABLES-002&gt;</td></tr><tr>
+<td colspan="2">Name:</td>
+<td colspan="2">Connection of two cables</td></tr><tr>
+<td colspan="2">Req. -ID:</td>
+<td colspan="2">REQ4, REQ5</td></tr><tr>
+<td colspan="2">Description:</td>
+<td colspan="2">
+<p><em>This test case verifies that it's not possible to connect two cables.</em></p></td></tr><tr>
+<td colspan="4">Test steps</td></tr><tr>
+<td>Step</td>
+<td colspan="2">Action</td>
+<td>Expected result</td></tr><tr>
+<td>1</td>
+<td colspan="2">Click on the editor button</td>
+<td>The Topology Editor should open</td></tr><tr>
+<td>2</td>
+<td colspan="2">Click on the arrow button of two cable models</td>
+<td>The two cable models should appear in the Topology Editor</td></tr><tr>
+<td>3</td>
+<td colspan="2">Press the 'O' (connection) button of each model</td>
+<td>A error message should appear and the models won't connect</td></tr>
+</tbody>
+</table>
+
+## 4.4 Results Test suite \<TS-LIMITVALUEANALYSIS>
+### 4.4.1 Results Test case \<TC-LIMITVALUEANALYSIS-JSON-001>
+
+<table role="table">
+<colgroup><col><col><col><col></colgroup><thead><tr>
+<th colspan="4">Test case</th></tr></thead><tbody><tr>
+<td colspan="2">ID:</td>
+<td colspan="2">&lt;TC-LIMITVALUEANALYSIS-001&gt;</td></tr><tr>
+<td colspan="2">Name:</td>
+<td colspan="2"></td></tr><tr>
+<td colspan="2">Req. -ID:</td>
+<td colspan="2">RE02, RE06</td></tr><tr>
+<td colspan="2">Description:</td>
+<td colspan="2">
+<p><em>This test case verifies that a topology with missing elements can't be loaded</em></p></td></tr><tr>
+<td colspan="4">Test steps</td></tr><tr>
+<td>Step</td>
+<td colspan="2">Action</td>
+<td>Expected result</td></tr><tr>
+<td>2</td>
+<td colspan="2">Click on the load button</td>
+<td>The file selection should appear</td></tr><tr>
+<td>3</td>
+<td colspan="2">Load a faulty JSON</td>
+<td>The System should throw an error</td></tr>
+</tbody>
+</table>
+
+### 4.4.2 Results Test case \<TC-LIMITVALUEANALYSIS-CAPACITY-002>
+
+<table role="table">
+<colgroup><col><col><col><col></colgroup><thead><tr>
+<th colspan="4">Test case</th></tr></thead><tbody><tr>
+<td colspan="2">ID:</td>
+<td colspan="2">&lt;TC-LIMITVALUEANALYSIS-CAPACITY-002&gt;</td></tr><tr>
+<td colspan="2">Name:</td>
+<td colspan="2">Many models on Topology Editor</td></tr><tr>
+<td colspan="2">Req. -ID:</td>
+<td colspan="2">RE02, RE03, RE04</td></tr><tr>
+<td colspan="2">Description:</td>
+<td colspan="2"><p><em>This test case verifies that all available models fit on the topology editor without slowing down the program</em></p></td></tr><tr>
+<td colspan="4">Test steps</td></tr><tr>
+<td>Step</td>
+<td colspan="2">Action</td>
+<td>Expected result</td></tr><tr>
+<td>1</td>
+<td colspan="2">Click on the editor button</td>
+<td>The Topology Editor should open</td></tr><tr>
+<td>2</td>
+<td colspan="2">Click on every arrow of every model</td>
+<td>All models should be displayed in the topology editor</td></tr><tr>
+<td>3</td>
+<td colspan="2">Press on multiple connection buttons</td>
+<td>The connections should be made without being slower than normaly</td></tr><tr>
+<td>3</td>
+<td colspan="2">drag and drop multiple models</td>
+<td>The models should be dragged without slowing down the program</td></tr><tr>
+<td>4</td>
+<td colspan="2">delete some models with the delete button</td>
+<td>The models should be deleted without slowing down the program</td></tr>
+</tbody>
+</table>
+
+### 4.4.3 Results Test case \<TC-LIMITVALUEANALYSIS-MODEL-003>
+
+<table role="table">
+<colgroup><col><col><col><col></colgroup><thead><tr>
+<th colspan="4">Test case</th></tr></thead><tbody><tr>
+<td colspan="2">ID:</td>
+<td colspan="2">&lt;TC-LIMITVALUEANALYSIS-MODEL-003&gt;</td></tr><tr>
+<td colspan="2">Name:</td>
+<td colspan="2">Wrong model</td></tr><tr>
+<td colspan="2">Req. -ID:</td>
+<td colspan="2">REQ02</td></tr><tr>
+<td colspan="2">Description:</td>
+<td colspan="2"><p><em>This test case verifies that you can't add wrong models</em></p></td></tr><tr>
+<td colspan="4">Test steps</td></tr><tr>
+<td>Step</td>
+<td colspan="2">Action</td>
+<td>Expected result</td></tr><tr>
+<td>1</td>
+<td colspan="2">Click on the editor button</td>
+<td>The topology editor should open</td></tr><tr>
+<td>2</td>
+<td colspan="2">Click on the 'load model' button</td>
+<td>The file selection should open</td></tr><tr>
+<td>3</td>
+<td colspan="2">Load the wrong JSON file</td>
+<td>The topology should throw an error and doesn't show any topology</td></tr>
+</tbody>
+</table>
