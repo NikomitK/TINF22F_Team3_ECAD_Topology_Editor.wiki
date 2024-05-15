@@ -7,6 +7,7 @@
 | 1.3.0   | 04.11.2023 | Aziz Carducci | Fixed Layout, added requirements   |
 | 1.4.0   | 19.04.2024 | Aziz Carducci | updated requirements after change  |
 | 1.5.0   | 01.05.2024 | Aziz Carducci | Changed Requirement 6              |
+| 1.6.0   | 15.05.2024 | Aziz Carducci | Finished "Processing"              |
 
 ## Purpose
 The purpose of this Software Requirements Specification (SRS) is to provide a detailed description of the requirements for the development of a web-based ECAD Topology Editor, written in java-script with the Framework Angular, integrated with the existing AAS Viewer. The system aims to facilitate the assembly and manipulation of electrical wiring topologies derived from AAS models.
@@ -76,27 +77,27 @@ This SRS outlines the key features and functionality of the proposed system, inc
 
 ---
 
-### /REQ5/: Compatibility Check between Nodes and Edges
+### /REQ5/: Compatibility Check between Nodes 
 
 **Description:** The system shall perform an *abstract compatibility check* to ensure that the connection points on nodes are compatible with the connectors on edges to avoid configuration errors.
 
 | Input                      | Processing                                | Output                       |
 |----------------------------|-------------------------------------------|------------------------------|
-| Node to Edge connection    | //Check with the developer team   | Compatibility validation     |
+| Node to Edge connection    | Development of Compatibility Check        | Compatibility validation     |
 
 **Acceptance Criteria:** The requirement is met when the compatibility check process validates the connections on an *abstract level* correctly.
 
 ---
 
-### /REQ6/: JSON Creation
+### /REQ6/: JSON Download
 
-**Description:** The system must allow users to create JSON files with connection modeling.
+**Description:** The system must allow users to Download JSON files with connection modeling.
 
 | Input                 | Processing                           | Output                  |
 |-----------------------|--------------------------------------|-------------------------|
-|  AAS Modeling with connections| //check with developer Team          | Created JSON file|
+|  AAS Modeling with connections| Development of JSON Output          | Created JSON file|
 
-**Acceptance Criteria:** The requirement is met when users can successfully create JSON files with connection modeling within the system.
+**Acceptance Criteria:** The requirement is met when users can successfully Download JSON files with connection modeling within the system.
 
 ---
 
