@@ -414,19 +414,34 @@ combined with A = Automated and/or S = Smoke/Regression)\
 <td colspan="2">ID:</td>
 <td colspan="2">&lt;TC-LIMIT-VALUE-ANALYSIS-001&gt;</td></tr><tr>
 <td colspan="2">Name:</td>
-<td colspan="2">Attempt to save a JSON file with missing elements.</td></tr><tr>
+<td colspan="2"></td></tr><tr>
 <td colspan="2">Req. -ID:</td>
 <td colspan="2"></td></tr><tr>
 <td colspan="2">Description:</td>
 <td colspan="2">
-<p><em>.</em></p></td></tr><tr>
+<p><em>Attempt to load a topology with missing elements.</em></p></td></tr><tr>
 <td colspan="4">Test steps</td></tr><tr>
 <td>Step</td>
 <td colspan="2">Action</td>
 <td>Expected result</td></tr><tr>
 <td>1</td>
-<td colspan="2"></td>
-<td></td></tr><tr>
+<td colspan="2">Click on the editor button</td>
+<td>The Topology Editor should open.</td></tr><tr>
+<td>2</td>
+<td colspan="2">Create a topology.</td>
+<td>The topology should</td></tr><tr>
+<td>3</td>
+<td colspan="2">Press on the save button</td>
+<td>The topology should be saved locally.</td></tr><tr>
+<td>4</td>
+<td colspan="2">Delete lines in the JSON file</td>
+<td>The JSON file should look different.</td></tr><tr>
+<td>5</td>
+<td colspan="2">Click on the load button</td>
+<td>The file selection should appear.</td></tr><tr>
+<td>6</td>
+<td colspan="2">Load the created JSON</td>
+<td>The System should throw an error.</td></tr><tr>
 </tbody>
 </table>
 
@@ -451,8 +466,8 @@ combined with A = Automated and/or S = Smoke/Regression)\
 <td colspan="2">Click on the editor button</td>
 <td>The Topology Editor should open.</td></tr><tr>
 <td>2</td>
-<td colspan="2">Click on the editor button</td>
-<td>CLick on every arrow of every model.</td></tr><tr>
+<td colspan="2">CLick on every arrow of every model</td>
+<td>All models should be displayed in the topology editor.</td></tr><tr>
 <td>3</td>
 <td colspan="2">Press on multiple connection buttons</td>
 <td>The connections should be made without being slower than normaly.</td></tr><tr>
@@ -483,7 +498,10 @@ combined with A = Automated and/or S = Smoke/Regression)\
 <td colspan="2">Action</td>
 <td>Expected result</td></tr><tr>
 <td>1</td>
-<td colspan="2"></td>
-<td></td></tr><tr>
+<td colspan="2">Click on the editor button</td>
+<td>The Topology Editor should open.</td></tr><tr>
+<td>2</td>
+<td colspan="2">Load the wrong JSON file using the 'Load' button.</td>
+<td>The topology error should throw a error.</td></tr><tr>
 </tbody>
 </table>
