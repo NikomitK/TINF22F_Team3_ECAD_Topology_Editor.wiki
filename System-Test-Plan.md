@@ -392,14 +392,14 @@ combined with A = Automated and/or S = Smoke/Regression)\
 <td colspan="2">Action</td>
 <td>Expected result</td></tr><tr>
 <td>1</td>
-<td colspan="2">Click on 2 AAS-models</td>
-<td>The two AAS models should appear in the Topology Editor.</td></tr><tr>
+<td colspan="2">Click on the editor button</td>
+<td>The Topology Editor should open.</td></tr><tr>
 <td>2</td>
-<td colspan="2">Press the first button on the model.</td>
-<td></td></tr><tr>
+<td colspan="2">Click on the arrow buttons of two cable models</td>
+<td>The two cable models should appear in the Topology Editor.</td></tr><tr>
 <td>3</td>
-<td colspan="2"></td>
-<td></td></tr><tr>
+<td colspan="2">Press on one button of each model</td>
+<td>A message error should appear.</td></tr>
 </tbody>
 </table>
 
@@ -412,7 +412,7 @@ combined with A = Automated and/or S = Smoke/Regression)\
 <td colspan="2">ID:</td>
 <td colspan="2">&lt;TC-LIMIT-VALUE-ANALYSIS-001&gt;</td></tr><tr>
 <td colspan="2">Name:</td>
-<td colspan="2">Attempt to save a JSON file larger than the defined size limit.</td></tr><tr>
+<td colspan="2">Attempt to save a JSON file with missing elements.</td></tr><tr>
 <td colspan="2">Req. -ID:</td>
 <td colspan="2"></td></tr><tr>
 <td colspan="2">Description:</td>
@@ -436,18 +436,30 @@ combined with A = Automated and/or S = Smoke/Regression)\
 <td colspan="2">ID:</td>
 <td colspan="2">&lt;TC-LIMIT-VALUE-ANALYSIS-002&gt;</td></tr><tr>
 <td colspan="2">Name:</td>
-<td colspan="2"></td></tr><tr>
+<td colspan="2">Many models on Topology Editor</td></tr><tr>
 <td colspan="2">Req. -ID:</td>
 <td colspan="2"></td></tr><tr>
 <td colspan="2">Description:</td>
-<td colspan="2"><p><em>Attempt to put a lot of components.</em></p></td></tr><tr>
+<td colspan="2"><p><em>This test case verifies that all available models fit on the topology editor without slowing down the program.</em></p></td></tr><tr>
 <td colspan="4">Test steps</td></tr><tr>
 <td>Step</td>
 <td colspan="2">Action</td>
 <td>Expected result</td></tr><tr>
 <td>1</td>
-<td colspan="2"></td>
-<td></td></tr><tr>
+<td colspan="2">Click on the editor button</td>
+<td>The Topology Editor should open.</td></tr><tr>
+<td>2</td>
+<td colspan="2">Click on the editor button</td>
+<td>CLick on every arrow of every model.</td></tr><tr>
+<td>3</td>
+<td colspan="2">Press on multiple connection buttons</td>
+<td>The connections should be made without being slower than normaly.</td></tr><tr>
+<td>3</td>
+<td colspan="2">drag and drop multiple models.</td>
+<td>The models should be dragged without slowing down the program.</td></tr><tr>
+<td>4</td>
+<td colspan="2">delete some models with the delete button.</td>
+<td>The models should be deleted without slowing down the program.</td></tr>
 </tbody>
 </table>
 
@@ -473,10 +485,3 @@ combined with A = Automated and/or S = Smoke/Regression)\
 <td></td></tr><tr>
 </tbody>
 </table>
-
-2 Mal der gleiche Kabel sollte nicht gehen
-
-sv
-ss
-vdsv
-svsdvs
