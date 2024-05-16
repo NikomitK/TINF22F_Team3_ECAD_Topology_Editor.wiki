@@ -1,18 +1,18 @@
-| Version | Date       | Author        | Comments                          |
-| ------- | ---------- | --------      | --------------------------------- |
-| 1.0.0   | 12.04.2024 | Sven Sendke   | Started Document, added layout    |
-| 1.1.0   | 12.04.2024 | Sven Sendke   | Added Introduction                |
-| 1.2.0   | 12.04.2024 | Sven Sendke   | Added 1.1 to 1.3                  |
-| 1.3.0   | 12.04.2024 | Sven Sendke   | Added 2 and 3                     |
-| 1.4.0   | 19.04.2024 | Sven Sendke   | Added table 2                     |
-| 1.5.0   | 19.04.2024 | Sven Sendke   | Added table 3                     |
-| 2.0.0   | 19.04.2024 | Sven Sendke   | Added table 5                     |
-| 3.0.0   | 01.05.2024 | Sven Sendke   | Added test suits                  |
-| 3.1.0   | 05.05.2024 | Sven Sendke   | Added table of contents           |
-| 4.0.0   | 13.05.2024 | Sven Sendke   | Added first test case             |
-| 4.1.0   | 13.05.2024 | Sven Sendke   | Added 4 test cases                |
-| 4.2.0   | 14.05.2024 | Sven Sendke   | Added JSON test cases             |
-| 4.3.0   | 15.05.2024 | Sven Sendke   | Added the last 4 test cases       |
+| Version | Date       | Author        | Comments                                               |
+| ------- | ---------- | --------      | ------------------------------------------------------ |
+| 1.0.0   | 12.04.2024 | Sven Sendke   | Started Document, added layout                         |
+| 1.1.0   | 12.04.2024 | Sven Sendke   | Added Introduction                                     |
+| 1.2.0   | 12.04.2024 | Sven Sendke   | Added Scope, Definitions, Product names and attributes |
+| 1.3.0   | 12.04.2024 | Sven Sendke   | Added Features, Overall Strategy and Approach          |
+| 1.4.0   | 19.04.2024 | Sven Sendke   | Added test equipment                                   |
+| 1.5.0   | 19.04.2024 | Sven Sendke   | Added table 3                                          |
+| 2.0.0   | 19.04.2024 | Sven Sendke   | Added test data                                        |
+| 3.0.0   | 01.05.2024 | Sven Sendke   | Added test suits                                       |
+| 3.1.0   | 05.05.2024 | Sven Sendke   | Added table of contents                                |
+| 4.0.0   | 13.05.2024 | Sven Sendke   | Added first test case                                  |
+| 4.1.0   | 13.05.2024 | Sven Sendke   | Added 4 test cases                                     |
+| 4.2.0   | 14.05.2024 | Sven Sendke   | Added JSON test cases                                  |
+| 4.3.0   | 15.05.2024 | Sven Sendke   | Added the last 6 test cases                            |
 
 # Table of contents
 1. [Introduction](#1-introduction)
