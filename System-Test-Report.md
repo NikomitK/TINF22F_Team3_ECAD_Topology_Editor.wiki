@@ -606,3 +606,5 @@ The following test object will be examined:
 </tr>
 </tbody>
 </table>
+
+# 4. Conclusion
