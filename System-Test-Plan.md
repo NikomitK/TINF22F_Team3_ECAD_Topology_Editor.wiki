@@ -226,7 +226,7 @@ combined with A = Automated and/or S = Smoke/Regression)\
 <td>Expected result</td></tr><tr>
 <td>1</td>
 <td colspan="2">Open the topology editor in a supported browser</td>
-<td>The AAS Topology Editor should be loaded</td></tr><tr>
+<td>The AAS topology editor should load</td></tr><tr>
 <td>2</td>
 <td colspan="2">Click on the input 'Server' in the header</td>
 <td>The different server option should appear</td></tr><tr>
@@ -257,7 +257,7 @@ combined with A = Automated and/or S = Smoke/Regression)\
 <td>Expected result</td></tr><tr>
 <td>1</td>
 <td colspan="2">Open the topology editor in a supported browser</td>
-<td>The Website should load</td></tr><tr>
+<td>The AAS topology editor should load</td></tr><tr>
 <td>2</td>
 <td colspan="2">Click on the button 'Editormodus'</td>
 <td>The topology editor should open</td></tr><tr>
