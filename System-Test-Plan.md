@@ -261,7 +261,7 @@ combined with A = Automated and/or S = Smoke/Regression)\
 <td>2</td>
 <td colspan="2">Click on the button 'Editormodus'</td>
 <td>The topology editor should open</td></tr><tr>
-<td>2</td>
+<td>3</td>
 <td colspan="2">Click the arrow on an AAS module</td>
 <td>The module should appear in the topology editor</td></tr>
 </tbody>
