@@ -2,6 +2,7 @@
 | ------- | ---------- | --------      | --------------------------------- |
 | 1.0.0   | 01.05.2024 | Sven Sendke   | Started Document, added layout    |
 | 2.0.0   | 01.05.2024 | Sven Sendke   | Filled 1, 2 and 3                 |
+| 3.0.0   | 16.05.2024 | Sven Sendke   | Added the testcases               |
 
 # Table of contents
 
