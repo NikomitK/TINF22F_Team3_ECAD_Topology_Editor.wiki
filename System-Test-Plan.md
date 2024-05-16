@@ -471,7 +471,7 @@ combined with A = Automated and/or S = Smoke/Regression)\
 </tbody>
 </table>
 
-### 6.5.3 Test case \<TC-MODEL-VALIDATION-MODEL-003>
+### 6.5.3 Test case \<TC-VALIDATION-MODEL-003>
 
 <table role="table">
 <colgroup><col><col><col><col></colgroup><thead><tr>
