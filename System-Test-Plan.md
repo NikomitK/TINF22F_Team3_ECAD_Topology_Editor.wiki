@@ -397,7 +397,7 @@ combined with A = Automated and/or S = Smoke/Regression)\
 <td colspan="2">Action</td>
 <td>Expected result</td></tr><tr>
 <td>1</td>
-<td colspan="2">Click on the editor button</td>
+<td colspan="2">Click on the button 'Editormodus'</td>
 <td>The topology editor should open</td></tr><tr>
 <td>2</td>
 <td colspan="2">Click on the arrow button of two cable models</td>
