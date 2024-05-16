@@ -454,8 +454,8 @@ combined with A = Automated and/or S = Smoke/Regression)\
 <td colspan="2">Action</td>
 <td>Expected result</td></tr><tr>
 <td>1</td>
-<td colspan="2">Click on the editor button</td>
-<td>The Topology Editor should open</td></tr><tr>
+<td colspan="2">Click on the button 'Editormodus'</td>
+<td>The topology editor should open</td></tr><tr>
 <td>2</td>
 <td colspan="2">Click on every arrow of every model</td>
 <td>All models should be displayed in the topology editor</td></tr><tr>
