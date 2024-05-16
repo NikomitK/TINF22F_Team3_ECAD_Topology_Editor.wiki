@@ -62,6 +62,23 @@ The following test object will be examined:
 </tbody>
 </table>
 
+<table>
+<tbody>
+<tr>
+<td colspan="1">Tester</td>
+<td colspan="3">Sven Sendke</td>
+</tr>
+<tr>
+<td colspan="1">Date</td>
+<td colspan="3">16.05.2024</td>
+</tr>
+<tr>
+<td colspan="2">Testcase Result</td>
+<td colspan="2">PASS</td>
+</tr>
+</tbody>
+</table>
+
 ### 4.1.2 Results Test case \<TC-SERVER-CONNECTION-002>
 
 <table role="table">
@@ -93,6 +110,23 @@ The following test object will be examined:
 <td colspan="2">Select the first server</td>
 <td>The different AAS models should appear on the left side</td>
 <td></td></tr>
+</tbody>
+</table>
+
+<table>
+<tbody>
+<tr>
+<td colspan="1">Tester</td>
+<td colspan="3">Sven Sendke</td>
+</tr>
+<tr>
+<td colspan="1">Date</td>
+<td colspan="3">16.05.2024</td>
+</tr>
+<tr>
+<td colspan="2">Testcase Result</td>
+<td colspan="2">PASS</td>
+</tr>
 </tbody>
 </table>
 
@@ -128,6 +162,23 @@ The following test object will be examined:
 <td colspan="2">Click the arrow on an AAS module</td>
 <td>The module should appear in the topology editor</td>
 <td></td></tr>
+</tbody>
+</table>
+
+<table>
+<tbody>
+<tr>
+<td colspan="1">Tester</td>
+<td colspan="3">Sven Sendke</td>
+</tr>
+<tr>
+<td colspan="1">Date</td>
+<td colspan="3">16.05.2024</td>
+</tr>
+<tr>
+<td colspan="2">Testcase Result</td>
+<td colspan="2">PASS</td>
+</tr>
 </tbody>
 </table>
 
@@ -185,6 +236,23 @@ The following test object will be examined:
 </tbody>
 </table>
 
+<table>
+<tbody>
+<tr>
+<td colspan="1">Tester</td>
+<td colspan="3">Sven Sendke</td>
+</tr>
+<tr>
+<td colspan="1">Date</td>
+<td colspan="3">16.05.2024</td>
+</tr>
+<tr>
+<td colspan="2">Testcase Result</td>
+<td colspan="2">PASS</td>
+</tr>
+</tbody>
+</table>
+
 ### 4.2.3 Results Test case \<TC-TOPOLOGYEDITOR-UI-003>
 <table role="table">
 <colgroup><col><col><col><col></colgroup><thead><tr>
@@ -215,6 +283,23 @@ The following test object will be examined:
 <td colspan="2">Perform basic interactions (drag & drop, cable connection)</td>
 <td>The UI should respond smoothly and intuitively to user actions</td>
 <td></td></tr>
+</tbody>
+</table>
+
+<table>
+<tbody>
+<tr>
+<td colspan="1">Tester</td>
+<td colspan="3">Sven Sendke</td>
+</tr>
+<tr>
+<td colspan="1">Date</td>
+<td colspan="3">16.05.2024</td>
+</tr>
+<tr>
+<td colspan="2">Testcase Result</td>
+<td colspan="2">PASS</td>
+</tr>
 </tbody>
 </table>
 
@@ -257,6 +342,23 @@ The following test object will be examined:
 </tbody>
 </table>
 
+<table>
+<tbody>
+<tr>
+<td colspan="1">Tester</td>
+<td colspan="3">Sven Sendke</td>
+</tr>
+<tr>
+<td colspan="1">Date</td>
+<td colspan="3">16.05.2024</td>
+</tr>
+<tr>
+<td colspan="2">Testcase Result</td>
+<td colspan="2">PASS</td>
+</tr>
+</tbody>
+</table>
+
 ### 4.3.2 Results Test case \<TC-INTERFACE-CABLES-002>
 
 <table role="table">
@@ -291,6 +393,23 @@ The following test object will be examined:
 </tbody>
 </table>
 
+<table>
+<tbody>
+<tr>
+<td colspan="1">Tester</td>
+<td colspan="3">Sven Sendke</td>
+</tr>
+<tr>
+<td colspan="1">Date</td>
+<td colspan="3">16.05.2024</td>
+</tr>
+<tr>
+<td colspan="2">Testcase Result</td>
+<td colspan="2">PASS</td>
+</tr>
+</tbody>
+</table>
+
 ## 4.4 Results Test suite \<TS-LIMITVALUEANALYSIS>
 ### 4.4.1 Results Test case \<TC-LIMITVALUEANALYSIS-JSON-001>
 
@@ -319,6 +438,23 @@ The following test object will be examined:
 <td colspan="2">Load a faulty JSON</td>
 <td>The System should throw an error</td>
 <td></td></tr>
+</tbody>
+</table>
+
+<table>
+<tbody>
+<tr>
+<td colspan="1">Tester</td>
+<td colspan="3">Sven Sendke</td>
+</tr>
+<tr>
+<td colspan="1">Date</td>
+<td colspan="3">16.05.2024</td>
+</tr>
+<tr>
+<td colspan="2">Testcase Result</td>
+<td colspan="2">PASS</td>
+</tr>
 </tbody>
 </table>
 
@@ -363,6 +499,23 @@ The following test object will be examined:
 </tbody>
 </table>
 
+<table>
+<tbody>
+<tr>
+<td colspan="1">Tester</td>
+<td colspan="3">Sven Sendke</td>
+</tr>
+<tr>
+<td colspan="1">Date</td>
+<td colspan="3">16.05.2024</td>
+</tr>
+<tr>
+<td colspan="2">Testcase Result</td>
+<td colspan="2">PASS</td>
+</tr>
+</tbody>
+</table>
+
 ### 4.4.3 Results Test case \<TC-LIMITVALUEANALYSIS-MODEL-003>
 
 <table role="table">
@@ -394,5 +547,22 @@ The following test object will be examined:
 <td colspan="2">Load the wrong JSON file</td>
 <td>The topology should throw an error and doesn't show any topology</td>
 <td></td></tr>
+</tbody>
+</table>
+
+<table>
+<tbody>
+<tr>
+<td colspan="1">Tester</td>
+<td colspan="3">Sven Sendke</td>
+</tr>
+<tr>
+<td colspan="1">Date</td>
+<td colspan="3">16.05.2024</td>
+</tr>
+<tr>
+<td colspan="2">Testcase Result</td>
+<td colspan="2">PASS</td>
+</tr>
 </tbody>
 </table>
