@@ -100,8 +100,8 @@ The following test object will be examined:
 <td>Actual result</td></tr><tr>
 <td>1</td>
 <td colspan="2">Open the topology editor in a supported browser</td>
-<td>The AAS topology editor should be loaded</td>
-<td>The AAS topology editor is loaded</td></tr><tr>
+<td>The AAS topology editor should load</td>
+<td>The AAS topology editor loaded</td></tr><tr>
 <td>2</td>
 <td colspan="2">Click on the input 'Server' in the header</td>
 <td>The different server option should appear</td>
@@ -152,16 +152,16 @@ The following test object will be examined:
 <td>Actual result</td></tr><tr>
 <td>1</td>
 <td colspan="2">Open the topology editor in a supported browser</td>
-<td>The Website should load</td>
-<td></td></tr><tr>
+<td>The AAS topology editor should load</td>
+<td>The AAS topology editor loaded</td></tr><tr>
 <td>2</td>
 <td colspan="2">Click on the button 'Editormodus'</td>
 <td>The topology editor should open</td>
-<td></td></tr><tr>
+<td>The topology editor is open</td></tr><tr>
 <td>3</td>
 <td colspan="2">Click the arrow on an AAS module</td>
 <td>The module should appear in the topology editor</td>
-<td></td></tr>
+<td>The module is displayed correctly in the topology editor</td></tr>
 </tbody>
 </table>
 
