@@ -71,11 +71,11 @@ The following requirements must be verified through the testing process. The tab
 | Requirement ID         | Functionality                                                | Priority | Test suite ID |
 |------------------------|--------------------------------------------------------------|----------|---------------|
 | REQ1: AAS Server Setup | Facilitate setup of AAS server with basic models, including devices and connections with ECAD submodel information. | 4 | TC-SERVER-SETUP-001, TC-SERVER-CONNECTION-002 |
-| REQ2: Implementation of a Topology Editor inside the AAS Viewer | Enhance AAS viewer with Topology Editor for seamless user experience and improved functionality. | 5     | TC-TOPOLOGYEDITOR-INTEGRATION-001, TC-TOPOLOGYEDITOR-UI-003, TC-LIMITVALUEANALYSIS-JSON-001, TC-LIMITVALUEANALYSIS-CAPACITY-002, TC-LIMITVALUEANALYSIS-MODEL-003 |
-| REQ3: Drag and Drop Mechanism | Implement Drag & Drop between AAS viewer and Topology Editor to simplify modeling. | 3 | TC-TOPOLOGYEDITOR-INTEGRATION-001, TC-TOPOLOGYEDITOR-UI-003, TC-INTERFACE-FUNCTIONALITIES-001, TC-LIMITVALUEANALYSIS-CAPACITY-002 |
-| REQ4: Node to Node Connection with wires | Enable users to connect nodes between different AAS models. | 3 | TC-TOPOLOGYEDITOR-UI-003, TC-INTERFACE-FUNCTIONALITIES-001, TC-INTERFACE-CABLES-002, TC-LIMITVALUEANALYSIS-CAPACITY-002 |
+| REQ2: Implementation of a Topology Editor inside the AAS Viewer | Enhance AAS viewer with Topology Editor for seamless user experience and improved functionality. | 5     | TC-TOPOLOGYEDITOR-INTEGRATION-001, TC-TOPOLOGYEDITOR-UI-003, TC-VALIDATION-JSON-001, TC-VALIDATION-CAPACITY-002, TC-VALIDATION-MODEL-003 |
+| REQ3: Drag and Drop Mechanism | Implement Drag & Drop between AAS viewer and Topology Editor to simplify modeling. | 3 | TC-TOPOLOGYEDITOR-INTEGRATION-001, TC-TOPOLOGYEDITOR-UI-003, TC-INTERFACE-FUNCTIONALITIES-001, TC-VALIDATION-CAPACITY-002 |
+| REQ4: Node to Node Connection with wires | Enable users to connect nodes between different AAS models. | 3 | TC-TOPOLOGYEDITOR-UI-003, TC-INTERFACE-FUNCTIONALITIES-001, TC-INTERFACE-CABLES-002, TC-VALIDATION-CAPACITY-002 |
 | REQ5: Compatibility Check between Nodes | Perform implicit compatibility check to ensure correct connections. | 4 | TC-TOPOLOGYEDITOR-UI-003, TC-INTERFACE-CABLES-002 |
-| REQ6: JSON Creation | Allow users to create JSONs with connection modeling.  | 2 | TC-TOPOLOGYEDITOR-JSON-002, TC-LIMITVALUEANALYSIS-JSON-001 |
+| REQ6: JSON Creation | Allow users to create JSONs with connection modeling.  | 2 | TC-TOPOLOGYEDITOR-JSON-002, TC-VALIDATION-JSON-001 |
 
 # 3. Overall strategy and approach
 ## 3.1 Testing strategy
@@ -408,14 +408,14 @@ combined with A = Automated and/or S = Smoke/Regression)\
 </tbody>
 </table>
 
-## 6.5 Test suite \<TS-LIMITVALUEANALYSIS>
-### 6.5.1 Test case \<TC-LIMITVALUEANALYSIS-JSON-001>
+## 6.5 Test suite \<TS-VALIDATION>
+### 6.5.1 Test case \<TC-VALIDATION-JSON-001>
 
 <table role="table">
 <colgroup><col><col><col><col></colgroup><thead><tr>
 <th colspan="4">Test case</th></tr></thead><tbody><tr>
 <td colspan="2">ID:</td>
-<td colspan="2">&lt;TC-LIMITVALUEANALYSIS-001&gt;</td></tr><tr>
+<td colspan="2">&lt;TC-VALIDATION-JSON-001&gt;</td></tr><tr>
 <td colspan="2">Name:</td>
 <td colspan="2">Faulty topology</td></tr><tr>
 <td colspan="2">Req. -ID:</td>
@@ -436,13 +436,13 @@ combined with A = Automated and/or S = Smoke/Regression)\
 </tbody>
 </table>
 
-### 6.5.2 Test case \<TC-LIMITVALUEANALYSIS-CAPACITY-002>
+### 6.5.2 Test case \<TC-VALIDATION-CAPACITY-002>
 
 <table role="table">
 <colgroup><col><col><col><col></colgroup><thead><tr>
 <th colspan="4">Test case</th></tr></thead><tbody><tr>
 <td colspan="2">ID:</td>
-<td colspan="2">&lt;TC-LIMITVALUEANALYSIS-CAPACITY-002&gt;</td></tr><tr>
+<td colspan="2">&lt;TC-VALIDATION-CAPACITY-002&gt;</td></tr><tr>
 <td colspan="2">Name:</td>
 <td colspan="2">Many models on Topology Editor</td></tr><tr>
 <td colspan="2">Req. -ID:</td>
@@ -471,13 +471,13 @@ combined with A = Automated and/or S = Smoke/Regression)\
 </tbody>
 </table>
 
-### 6.5.3 Test case \<TC-LIMITVALUEANALYSIS-MODEL-003>
+### 6.5.3 Test case \<TC-MODEL-VALIDATION-MODEL-003>
 
 <table role="table">
 <colgroup><col><col><col><col></colgroup><thead><tr>
 <th colspan="4">Test case</th></tr></thead><tbody><tr>
 <td colspan="2">ID:</td>
-<td colspan="2">&lt;TC-LIMITVALUEANALYSIS-MODEL-003&gt;</td></tr><tr>
+<td colspan="2">&lt;TC-VALIDATION-MODEL-003&gt;</td></tr><tr>
 <td colspan="2">Name:</td>
 <td colspan="2">Wrong model</td></tr><tr>
 <td colspan="2">Req. -ID:</td>
