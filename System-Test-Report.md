@@ -100,16 +100,16 @@ The following test object will be examined:
 <td>Actual result</td></tr><tr>
 <td>1</td>
 <td colspan="2">Open the topology editor in a supported browser</td>
-<td>The AAS Topology Editor should be loaded</td>
-<td></td></tr><tr>
+<td>The AAS topology editor should be loaded</td>
+<td>The AAS topology editor is loaded</td></tr><tr>
 <td>2</td>
 <td colspan="2">Click on the input 'Server' in the header</td>
 <td>The different server option should appear</td>
-<td></td></tr><tr>
+<td>The three options "test", "test2" and "test3" appear</td></tr><tr>
 <td>3</td>
 <td colspan="2">Select the first server</td>
 <td>The different AAS models should appear on the left side</td>
-<td></td></tr>
+<td>Only the models that were already in the list are here</td></tr>
 </tbody>
 </table>
 
@@ -125,7 +125,7 @@ The following test object will be examined:
 </tr>
 <tr>
 <td colspan="2">Testcase Result</td>
-<td colspan="2">PASS</td>
+<td colspan="2">FAIL</td>
 </tr>
 </tbody>
 </table>
