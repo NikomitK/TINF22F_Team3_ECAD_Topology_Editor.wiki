@@ -100,6 +100,7 @@ Now you can click on the of the item you want the item to connect witch, if they
 
 ![image](https://github.com/NikomitK/TINF22F_Team3_ECAD_Topology_Editor/assets/124078600/8e0a73cc-6136-48a3-909d-d1d6be85f2c5)
 
+To cut the cables you have to double click on one of the circles that is connected by the cable.
 ## Editormodus
 The Editormodus shows all details of the items in the server. To access him you have to select a server as previously shown and click on the button “Detailansicht” on the right above the working space:
  
@@ -111,4 +112,6 @@ After that the name of the button switches to “Editormodus” and you will see
  
 ![image](https://github.com/NikomitK/TINF22F_Team3_ECAD_Topology_Editor/assets/124078600/92df02a8-bc09-4fd5-ae58-b48466bbdd0b)
 
+You can download a json file of the items by clicking the arrow-button on the right of the selection box:
 
+![image](https://github.com/NikomitK/TINF22F_Team3_ECAD_Topology_Editor/assets/124078600/b097f87e-5a1a-41bf-b034-1c03c2b3cdb9)
