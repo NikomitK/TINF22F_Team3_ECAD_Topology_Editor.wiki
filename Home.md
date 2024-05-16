@@ -13,7 +13,7 @@
 
 
 **Business case: '/PROJECT/BC/'**\
-\**Presentation: '/PROJECT/Presentations/'**
+**Presentation: '/PROJECT/Presentations/'**\
 **Project schedule: '/PROJECT/TIME_SCHEDULE/'**
 
 
