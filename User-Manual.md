@@ -3,7 +3,9 @@
 | 1.0.0   | 10.05.2024 | Ralf Kunath | Initial release                     |
 | 1.0.1   | 11.05.2024 | Ralf Kunath | Fixed spelling mistakes |
 | 1.1.0   | 11.05.2024 | Ralf Kunath | Added more Information       |
-
+| 1.2.0   | 12.05.2024 | Ralf Kunath | Added Graphics |
+| 1.2.1   | 12.05.2024 | Ralf Kunath | More description|
+| 1.2.2   | 12.05.2024 | Nico Anders| Fixed markdown format |
 # User Manual
 ## Goal 
 The overall goal of this website is to view the details of AAS-Components, and having a topology which connects them.
