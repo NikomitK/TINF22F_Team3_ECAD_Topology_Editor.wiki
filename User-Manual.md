@@ -6,6 +6,7 @@
 | 1.2.0   | 12.05.2024 | Ralf Kunath | Added Graphics |
 | 1.2.1   | 12.05.2024 | Ralf Kunath | More description|
 | 1.2.2   | 12.05.2024 | Nico Anders| Fixed markdown format |
+| 1.2.3   | 14.05.2024 | Ralf Kunath | Added forgotten feature |
 # User Manual
 ## Goal 
 The overall goal of this website is to view the details of AAS-Components, and having a topology which connects them.
@@ -112,6 +113,6 @@ After that the name of the button switches to “Editormodus” and you will see
  
 ![image](https://github.com/NikomitK/TINF22F_Team3_ECAD_Topology_Editor/assets/124078600/92df02a8-bc09-4fd5-ae58-b48466bbdd0b)
 
-You can download a json file of the items by clicking the arrow-button on the right of the selection box:
+You can download a json file of the items by clicking the download-button on the right of the selection box:
 
 ![image](https://github.com/NikomitK/TINF22F_Team3_ECAD_Topology_Editor/assets/124078600/b097f87e-5a1a-41bf-b034-1c03c2b3cdb9)
