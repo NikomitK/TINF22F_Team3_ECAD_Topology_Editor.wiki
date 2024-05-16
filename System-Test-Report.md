@@ -441,6 +441,46 @@ The following test object will be examined:
 </tbody>
 </table>
 
+<table role="table">
+<colgroup>
+<col>
+<col>
+<col>
+</colgroup>
+<thead>
+<tr>
+<th colspan="1">Test data:</th>
+<th colspan="3">TD-001</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th colspan="1">Dataset</th>
+<th colspan="1">JSON</th>
+<th colspan="1">Expected result</th>
+<th colspan="1">Actual result</th>
+</tr>
+<tr>
+<td colspan="1">01</td>
+<td colspan="1">testjson.json</td>
+<td colspan="1">PASS</td>
+<td colspan="1"></td>
+</tr>
+<tr>
+<td colspan="1">02</td>
+<td colspan="1">58160.json</td>
+<td colspan="1">PASS</td>
+<td colspan="1"></td>
+</tr>
+<tr>
+<td colspan="1">03</td>
+<td colspan="1">testjson_f.json</td>
+<td colspan="1">FAIL</td>
+<td colspan="1"></td>
+</tr>
+</tbody>
+</table>
+
 <table>
 <tbody>
 <tr>
