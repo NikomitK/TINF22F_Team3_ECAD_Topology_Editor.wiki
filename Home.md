@@ -10,10 +10,11 @@
 
 **Further documentation can be found in our project at:**
 
+**Presentation: '/PROJECT/Presentations/'**
 **Business case: '/PROJECT/BC/'**\
 **Project schedule: '/PROJECT/TIME_SCHEDULE/'**
 
-**Presentation: '/PROJECT/Presentations/'**
+
 
 ## About
 In the course of a graded project in the lecture "Software engineering," we got the task to think about how to enhance the usability of an application that enables the assembly of electrical wiring topologies from AAS models. This involved developing a web-based Topology Editor using Angular, which would be integrated with an existing AAS-Viewer. The application allows users to combine nodes (devices with electrical connections) to create topologies. Users can conveniently extract Topologies from the AAS-Viewer. The User can move the models via drag-and-drop. Furthermore, the nodes and their associated connection points are realistically represented using SVG graphics, and the application implicitly performs compatibility checks between node connections to ensure accurate topologies.
