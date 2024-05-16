@@ -1,9 +1,9 @@
-| Version | Date       | Author        | Comments                          |
-| ------- | ---------- | --------      | --------------------------------- |
-| 1.0.0   | 01.05.2024 | Sven Sendke   | Started Document, added layout    |
-| 2.0.0   | 01.05.2024 | Sven Sendke   | Filled 1, 2 and 3                 |
-| 3.0.0   | 16.05.2024 | Sven Sendke   | Added the testcases               |
-| 4.0.0   | 16.05.2024 | Sven Sendke   | Test cases executed               |
+| Version | Date       | Author        | Comments                                   |
+| ------- | ---------- | --------      | ------------------------------------------ |
+| 1.0.0   | 01.05.2024 | Sven Sendke   | Started Document, added layout             |
+| 2.0.0   | 01.05.2024 | Sven Sendke   | Added Scope, Definitions and Test objects |
+| 3.0.0   | 16.05.2024 | Sven Sendke   | Added the testcases                        |
+| 4.0.0   | 16.05.2024 | Sven Sendke   | Test cases executed                        |
 
 # Table of contents
 
