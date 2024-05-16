@@ -274,15 +274,15 @@ The following test object will be examined:
 <td>1</td>
 <td colspan="2">Open the topology editor in a supported browser</td>
 <td>The topology editor UI should load without errors</td>
-<td></td></tr><tr>
+<td>There is no error in the topology editor console or on the page</td></tr><tr>
 <td>2</td>
 <td colspan="2">Navigate through the UI elements (Server input, search field, search button, arrow button, download button)</td>
 <td>All UI elements should be responsive and visually appealing</td>
-<td></td></tr><tr>
+<td>All UI elements are responsive, fast and visually appealing</td></tr><tr>
 <td>3</td>
 <td colspan="2">Perform basic interactions (drag & drop, cable connection)</td>
 <td>The UI should respond smoothly and intuitively to user actions</td>
-<td></td></tr>
+<td>The UI responded smoothly and intuitively to user actions</td></tr>
 </tbody>
 </table>
 
