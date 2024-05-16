@@ -74,7 +74,7 @@ The following requirements must be verified through the testing process. The tab
 | REQ2: Implementation of a Topology Editor inside the AAS Viewer | Enhance AAS viewer with Topology Editor for seamless user experience and improved functionality. | 5     | TC-TOPOLOGYEDITOR-INTEGRATION-001, TC-TOPOLOGYEDITOR-UI-003, TC-LIMITVALUEANALYSIS-JSON-001, TC-LIMITVALUEANALYSIS-CAPACITY-002, TC-LIMITVALUEANALYSIS-MODEL-003 |
 | REQ3: Drag and Drop Mechanism | Implement Drag & Drop between AAS viewer and Topology Editor to simplify modeling. | 3 | TC-TOPOLOGYEDITOR-INTEGRATION-001, TC-TOPOLOGYEDITOR-UI-003, TC-INTERFACE-FUNCTIONALITIES-001, TC-LIMITVALUEANALYSIS-CAPACITY-002 |
 | REQ4: Node to Node Connection with wires | Enable users to connect nodes between different AAS models. | 3 | TC-TOPOLOGYEDITOR-UI-003, TC-INTERFACE-FUNCTIONALITIES-001, TC-INTERFACE-CABLES-002, TC-LIMITVALUEANALYSIS-CAPACITY-002 |
-| REQ5: Compatibility Check between Nodes and Edges | Perform implicit compatibility check to ensure correct connections. | 4 | TC-TOPOLOGYEDITOR-UI-003, TC-INTERFACE-CABLES-002 |
+| REQ5: Compatibility Check between Nodes | Perform implicit compatibility check to ensure correct connections. | 4 | TC-TOPOLOGYEDITOR-UI-003, TC-INTERFACE-CABLES-002 |
 | REQ6: JSON Creation | Allow users to create JSONs with connection modeling.  | 2 | TC-TOPOLOGYEDITOR-JSON-002, TC-LIMITVALUEANALYSIS-JSON-001 |
 
 # 3. Overall strategy and approach
