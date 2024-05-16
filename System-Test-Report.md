@@ -1,27 +1,24 @@
 | Version | Date       | Author        | Comments                                   |
 | ------- | ---------- | --------      | ------------------------------------------ |
 | 1.0.0   | 01.05.2024 | Sven Sendke   | Started Document, added layout             |
-| 2.0.0   | 01.05.2024 | Sven Sendke   | Added Scope, Definitions and Test objects |
+| 2.0.0   | 01.05.2024 | Sven Sendke   | Added Scope, Definitions and Test objects  |
 | 3.0.0   | 16.05.2024 | Sven Sendke   | Added the testcases                        |
 | 4.0.0   | 16.05.2024 | Sven Sendke   | Test cases executed                        |
 
 # Table of contents
 
 # 1. Scope
-The System Test Report (STR) records the outcomes of tests that originated from the System Test Plan (STP). It comprises the test cases outlined in the STP, along with their corresponding results obtained from carrying out the test plan.
+The System Test Report (STR) records the results of tests derived from the System Test Plan (STP). It includes the test cases outlined in the STP and the corresponding results obtained from executing the test plan.
 
-# 2. Definitions
-TC Test case TS Test suite STP System test plan TD Test data
-
-# 3. Test objects
+# 2. Test objects
 The following test object will be examined:
 | Ref.-Id | Product Number              | Product Name          | Product Description                                |
 | ------- | --------------------------- | --------------------- | -------------------------------------------------- |
 | 1       | Build v0.9 (commit cc2da04) | ECAD Topology Editor  | Web-based Topology Editor for AAS Model Assembly   |
 
-# 4. Results of test cases
-## 4.1 Results Test suite \<TS-SERVER>
-### 4.1.1 Results Test case \<TC-SERVER-SETUP-001>
+# 3. Results of test cases
+## 3.1 Results Test suite \<TS-SERVER>
+### 3.1.1 Results Test case \<TC-SERVER-SETUP-001>
 
 <table role="table">
 <colgroup><col><col><col><col></colgroup><thead><tr>
@@ -80,7 +77,7 @@ The following test object will be examined:
 </tbody>
 </table>
 
-### 4.1.2 Results Test case \<TC-SERVER-CONNECTION-002>
+### 3.1.2 Results Test case \<TC-SERVER-CONNECTION-002>
 
 <table role="table">
 <colgroup><col><col><col><col></colgroup><thead><tr>
@@ -131,8 +128,8 @@ The following test object will be examined:
 </tbody>
 </table>
 
-## 4.2 Results Test suite \<TS-TOPOLOGYEDITOR>
-### 4.2.1 Results Test case \<TC-TOPOLOGYEDITOR-INTEGRATION-001>
+## 3.2 Results Test suite \<TS-TOPOLOGYEDITOR>
+### 3.2.1 Results Test case \<TC-TOPOLOGYEDITOR-INTEGRATION-001>
 
 <table role="table">
 <colgroup><col><col><col><col></colgroup><thead><tr>
@@ -183,7 +180,7 @@ The following test object will be examined:
 </tbody>
 </table>
 
-### 4.2.2 Results Test case \<TC-TOPOLOGYEDITOR-JSON-002>
+### 3.2.2 Results Test case \<TC-TOPOLOGYEDITOR-JSON-002>
 
 <table role="table">
 <colgroup><col><col><col><col></colgroup><thead><tr>
@@ -254,7 +251,7 @@ The following test object will be examined:
 </tbody>
 </table>
 
-### 4.2.3 Results Test case \<TC-TOPOLOGYEDITOR-UI-003>
+### 3.2.3 Results Test case \<TC-TOPOLOGYEDITOR-UI-003>
 <table role="table">
 <colgroup><col><col><col><col></colgroup><thead><tr>
 <th colspan="5">Test case</th></tr></thead><tbody><tr>
@@ -304,8 +301,8 @@ The following test object will be examined:
 </tbody>
 </table>
 
-## 4.3 Results Test suite \<TS-INTERFACE>
-### 4.3.1 Results Test case \<TC-INTERFACE-FUNCTIONALITIES-001>
+## 3.3 Results Test suite \<TS-INTERFACE>
+### 3.3.1 Results Test case \<TC-INTERFACE-FUNCTIONALITIES-001>
 
 <table role="table">
 <colgroup><col><col><col><col></colgroup><thead><tr>
@@ -364,7 +361,7 @@ The following test object will be examined:
 </tbody>
 </table>
 
-### 4.3.2 Results Test case \<TC-INTERFACE-CABLES-002>
+### 3.3.2 Results Test case \<TC-INTERFACE-CABLES-002>
 
 <table role="table">
 <colgroup><col><col><col><col></colgroup><thead><tr>
@@ -415,8 +412,8 @@ The following test object will be examined:
 </tbody>
 </table>
 
-## 4.4 Results Test suite \<TS-VALIDATION>
-### 4.4.1 Results Test case \<TC-VALIDATION-JSON-001>
+## 3.4 Results Test suite \<TS-VALIDATION>
+### 3.4.1 Results Test case \<TC-VALIDATION-JSON-001>
 
 <table role="table">
 <colgroup><col><col><col><col></colgroup><thead><tr>
@@ -463,7 +460,7 @@ The following test object will be examined:
 </tbody>
 </table>
 
-### 4.4.2 Results Test case \<TC-VALIDATION-CAPACITY-002>
+### 3.4.2 Results Test case \<TC-VALIDATION-CAPACITY-002>
 
 <table role="table">
 <colgroup><col><col><col><col></colgroup><thead><tr>
@@ -521,7 +518,7 @@ The following test object will be examined:
 </tbody>
 </table>
 
-### 4.4.3 Results Test case \<TC-VALIDATION-MODEL-003>
+### 3.4.3 Results Test case \<TC-VALIDATION-MODEL-003>
 
 <table role="table">
 <colgroup><col><col><col><col></colgroup><thead><tr>
