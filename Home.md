@@ -10,9 +10,10 @@
 
 **Further documentation can be found in our project at:**
 
-**Presentation: '/PROJECT/Presentations/'**
+
 
 **Business case: '/PROJECT/BC/'**\
+**Presentation: '/PROJECT/Presentations/'**
 **Project schedule: '/PROJECT/TIME_SCHEDULE/'**
 
 
