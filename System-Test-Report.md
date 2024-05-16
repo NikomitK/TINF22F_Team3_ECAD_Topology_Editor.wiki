@@ -383,9 +383,9 @@ The following test object will be examined:
 <td>Expected result</td>
 <td>Actual result</td></tr><tr>
 <td>1</td>
-<td colspan="2">Click on the editor button</td>
-<td>The Topology Editor should open</td>
-<td></td></tr><tr>
+<td colspan="2">Click on the button 'Editormodus'</td>
+<td>The topology editor should open</td>
+<td>The topology editor is open</td></tr><tr>
 <td>2</td>
 <td colspan="2">Click on the arrow button of two cable models</td>
 <td>The two cable models should appear in the Topology Editor</td>
@@ -435,13 +435,13 @@ The following test object will be examined:
 <td>Expected result</td>
 <td>Actual result</td></tr><tr>
 <td>1</td>
-<td colspan="2">Click on the load button</td>
-<td>The file selection should appear</td>
-<td></td></tr><tr>
+<td colspan="2">Click on the 'Load' button at the top right of the page</td>
+<td>A window to choose a JSON file should be displayed</td>
+<td>There is no 'Load' button</td></tr><tr>
 <td>2</td>
 <td colspan="2">Load a faulty JSON</td>
 <td>The System should throw an error</td>
-<td></td></tr>
+<td>No faulty JSON can be loaded</td></tr>
 </tbody>
 </table>
 
