@@ -1,5 +1,7 @@
 # Topology Editor
-
+| Version | Date       | Author   | Comments                              |
+| ------- | ---------- | -------- | ------------------------------------- |
+| 1.0.0   | 16.05.2024 | Simon Braun / Alexander Regemann| Initial release                     |
 ```
 tree
 SOURCE
