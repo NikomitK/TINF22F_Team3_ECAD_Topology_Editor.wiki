@@ -111,8 +111,7 @@ The Editormodus shows all details of the items in the server. To access him you 
 After that the name of the button switches to “Editormodus” and you will see all the details:
 
  
-![image](https://github.com/NikomitK/TINF22F_Team3_ECAD_Topology_Editor/assets/124078600/92df02a8-bc09-4fd5-ae58-b48466bbdd0b)
-
+![image](https://github.com/NikomitK/TINF22F_Team3_ECAD_Topology_Editor/assets/124078600/8330564b-43ab-4486-b814-7983ec174f90)
 You can download a json file of the items by clicking the download-button on the right of the selection box:
 
 ![image](https://github.com/NikomitK/TINF22F_Team3_ECAD_Topology_Editor/assets/124078600/b097f87e-5a1a-41bf-b034-1c03c2b3cdb9)
