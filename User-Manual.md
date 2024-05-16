@@ -1,4 +1,9 @@
-	
+| Version | Date       | Author   | Comments                              |
+| ------- | ---------- | -------- | ------------------------------------- |
+| 1.0.0   | 29.09.2023 | Sven Sendke| Initial release                     |
+| 1.0.1   | 29.09.2023 | Sven Sendke| Corrected the library used          |
+| 1.1.0   | 07.11.2023 | Aziz Carducci | Sorted and added Requirements    |
+
 # User Manual
 ## Goal 
 The overall goal of this website is to view the details of AAS-Components, and having a topology which connects them.
