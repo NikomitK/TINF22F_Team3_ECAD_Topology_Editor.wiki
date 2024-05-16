@@ -66,15 +66,15 @@ The following test object will be examined:
 
 <table role="table">
 <colgroup><col><col><col><col></colgroup><thead><tr>
-<th colspan="4">Test case</th></tr></thead><tbody><tr>
+<th colspan="5">Test case</th></tr></thead><tbody><tr>
 <td colspan="2">ID:</td>
-<td colspan="2">&lt;TC-SERVER-CONNECTION-002&gt;</td></tr><tr>
+<td colspan="4">&lt;TC-SERVER-CONNECTION-002&gt;</td></tr><tr>
 <td colspan="2">Name:</td>
-<td colspan="2">Verify AAS Server Setup</td></tr><tr>
+<td colspan="4">Verify AAS Server Setup</td></tr><tr>
 <td colspan="2">Req. -ID:</td>
-<td colspan="2">REQ1</td></tr><tr>
+<td colspan="4">REQ1</td></tr><tr>
 <td colspan="2">Description:</td>
-<td colspan="2">
+<td colspan="4">
 <p><em>This test case verifies the setup of AAS server with basic models, including devices and connections with ECAD submodel information</em></p></td></tr><tr>
 <td colspan="4">Test steps</td></tr><tr>
 <td>Step</td>
@@ -82,13 +82,16 @@ The following test object will be examined:
 <td>Expected result</td></tr><tr>
 <td>1</td>
 <td colspan="2">Open the topology editor in a supported browser</td>
-<td>The AAS Topology Editor should be loaded</td></tr><tr>
+<td>The AAS Topology Editor should be loaded</td>
+<td></td></tr><tr>
 <td>2</td>
 <td colspan="2">Click on the input 'Server' in the header</td>
-<td>The different server option should appear</td></tr><tr>
+<td>The different server option should appear</td>
+<td></td></tr><tr>
 <td>3</td>
 <td colspan="2">Select the first server</td>
-<td>The different AAS models should appear on the left side</td></tr>
+<td>The different AAS models should appear on the left side</td>
+<td></td></tr>
 </tbody>
 </table>
 
@@ -97,15 +100,15 @@ The following test object will be examined:
 
 <table role="table">
 <colgroup><col><col><col><col></colgroup><thead><tr>
-<th colspan="4">Test case</th></tr></thead><tbody><tr>
+<th colspan="5">Test case</th></tr></thead><tbody><tr>
 <td colspan="2">ID:</td>
-<td colspan="2">&lt;TC-TOPOLOGYEDITOR-INTEGRATION-001&gt;</td></tr><tr>
+<td colspan="4">&lt;TC-TOPOLOGYEDITOR-INTEGRATION-001&gt;</td></tr><tr>
 <td colspan="2">Name:</td>
-<td colspan="2">Topology editor window</td></tr><tr>
+<td colspan="4">Topology editor window</td></tr><tr>
 <td colspan="2">Req. -ID:</td>
-<td colspan="2">REQ2, REQ3</td></tr><tr>
+<td colspan="4">REQ2, REQ3</td></tr><tr>
 <td colspan="2">Description:</td>
-<td colspan="2">
+<td colspan="4">
 <p><em>This test case verifies the placement of the topology editor and if the items are displayed as they should</em></p></td></tr><tr>
 <td colspan="4">Test steps</td></tr><tr>
 <td>Step</td>
@@ -113,13 +116,16 @@ The following test object will be examined:
 <td>Expected result</td></tr><tr>
 <td>1</td>
 <td colspan="2">Open the topology editor in a supported browser</td>
-<td>The Website should load</td></tr><tr>
+<td>The Website should load</td>
+<td></td></tr><tr>
 <td>2</td>
 <td colspan="2">Click on the button 'Editormodus'</td>
-<td>The topology editor should open</td></tr><tr>
-<td>2</td>
+<td>The topology editor should open</td>
+<td></td></tr><tr>
+<td>3</td>
 <td colspan="2">Click the arrow on an AAS module</td>
-<td>The module should appear in the topology editor</td></tr>
+<td>The module should appear in the topology editor</td>
+<td></td></tr>
 </tbody>
 </table>
 
