@@ -43,7 +43,6 @@
         - [6.4.1 Test Case \<TC-INTERFACE-FUNCTIONALITIES-001>](#641-test-case-tc-interface-functionalities-001)
         - [6.4.2 Test Case \<TC-INTERFACE-CONNECTIONS-002>](#642-test-case-tc-interface-connections-002)
 
-
 # 1. Introduction
 This document specifies the testing approach and procedures for the software application [TINF22F_Team3_ECAD_Topology_Editor](https://github.com/NikomitK/TINF22F_Team3_ECAD_Topology_Editor). Its purpose is to verify the functionality and reliability of the project before its finalisation.
 
