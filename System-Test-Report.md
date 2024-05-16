@@ -203,36 +203,36 @@ The following test object will be examined:
 <td>Actual result</td></tr><tr>
 <td>1</td>
 <td colspan="2">Open the topology editor in a supported browser</td>
-<td>The Website should load</td>
-<td></td></tr><tr>
+<td>The AAS topology editor should load</td>
+<td>The AAS topology editor loaded</td></tr><tr>
 <td>2</td>
 <td colspan="2">Click on the button 'Editormodus'</td>
 <td>The topology editor should open</td>
-<td></td></tr><tr>
+<td>The topology editor is open</td></tr><tr>
 <td>3</td>
 <td colspan="2">Click on the 'Load' button at the top right of the page</td>
 <td>A window to choose a JSON file should be displayed</td>
-<td></td></tr><tr>
+<td>There is no 'Load' button</td></tr><tr>
 <td>4</td>
 <td colspan="2">Select a JSON file</td>
 <td>The topology editor should now display the various AAS modules and connections</td>
-<td></td></tr><tr>
+<td>No window to open a JSON file is shown</td></tr><tr>
 <td>5</td>
 <td colspan="2">Change the topology by adding an AAS component</td>
-<td>The Topology should now look different from before</td>
-<td></td></tr><tr>
+<td>The topology should now look different from before</td>
+<td>The topology couldn't be changed</td></tr><tr>
 <td>6</td>
-<td colspan="2">Press the "Save" button</td>
+<td colspan="2">Press the 'Save' button</td>
 <td>The JSON file should now be installed locally</td>
-<td></td></tr><tr>
+<td>There is no 'Save' button</td></tr><tr>
 <td>7</td>
 <td colspan="2">Reload the page</td>
 <td>No topology should be displayed</td>
-<td></td></tr><tr>
+<td>No topology is displayed as expected</td></tr><tr>
 <td>8</td>
 <td colspan="2">Load the new JSON file using the 'Load' button</td>
 <td>The newly downloaded topology should look the same as before</td>
-<td></td></tr>
+<td>There is no 'Load' button</td></tr>
 </tbody>
 </table>
 
