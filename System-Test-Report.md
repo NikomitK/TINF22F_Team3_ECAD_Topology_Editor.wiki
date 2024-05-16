@@ -41,24 +41,24 @@ The following test object will be examined:
 <td>Actual result</td></tr><tr>
 <td>1</td>
 <td colspan="2">Clone Repository with 'git clone https://github.com/NikomitK/TINF22F_Team3_ECAD_Topology_Editor.git'</td>
-<td>Github Repository should be cloned</td>
-<td></td></tr><tr>
+<td>Github repository should be cloned</td>
+<td>The project is now cloned locally</td></tr><tr>
 <td>2</td>
-<td colspan="2">Use the cd command to move through the console to the 'SOURCE' directory within the repository using 'cd .\SOURCE\' and then 'cd .\ecad-topologie-editor\.</td>
-<td>The console should be in the 'ecad-topology-editor' directory.</td>
-<td></td></tr><tr>
+<td colspan="2">Use the cd command to move through the console to the 'SOURCE' directory within the repository using 'cd .\SOURCE\' and then 'cd .\ecad-topologie-editor\</td>
+<td>The console should be in the 'ecad-topology-editor' directory</td>
+<td>The console is in the 'ecad-topology-editor' directory</td></tr><tr>
 <td>3</td>
 <td colspan="2">Run the following command in the console 'npm install'</td>
 <td>Node packages should be installed</td>
-<td></td></tr><tr>
+<td>Node packages are installed in the project</td></tr><tr>
 <td>4</td>
 <td colspan="2">Run the following command in the console 'ng serve'</td>
-<td>The local server should be launched
-<td></td></td></tr>
+<td>The local server should be launched</td>
+<td>The local server is launched</td></tr><tr>
 <td>5</td>
 <td colspan="2">Go to the browser and open 'http://localhost:4200/'</td>
 <td>localhost should be opened on port 4200</td>
-<td></td></tr>
+<td>The project is open on port 4200</td></tr>
 </tbody>
 </table>
 
