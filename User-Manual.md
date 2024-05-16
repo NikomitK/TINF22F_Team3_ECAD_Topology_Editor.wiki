@@ -8,13 +8,11 @@
 ## Goal 
 The overall goal of this website is to view the details of AAS-Components, and having a topology which connects them.
 
-
-        ## Access
+## Access
 It is not recommended to use the application on a mobile devices, besides that there are no further limitations like special browsers or extra software.  
 
 
-
-	## Start
+## Start
 To access the application, you need to click on this link: https://nikomitk.github.io/TINF22F_Team3_ECAD_Topology_Editor/
 
 Now you should be able to see this website:
