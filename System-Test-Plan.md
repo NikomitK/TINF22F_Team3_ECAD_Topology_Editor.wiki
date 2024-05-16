@@ -57,7 +57,8 @@ This STP will verify whether the mentioned software performs well on all the req
 ## 1.2 Definitions
 **STP** System Test Plan\
 **TS** Test Suite\
-**TC** Test Case
+**TC** Test Case\
+**TD** Test Data
 
 ## 1.3 Product names and attributes
 The following test object will be examined:
