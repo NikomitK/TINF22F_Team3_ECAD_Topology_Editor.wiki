@@ -361,9 +361,12 @@ combined with A = Automated and/or S = Smoke/Regression)\
 <td colspan="2">Action</td>
 <td>Expected result</td></tr><tr>
 <td>1</td>
+<td colspan="2">Click on the button 'Editormodus'</td>
+<td>The topology editor should open</td></tr><tr>
+<td>2</td>
 <td colspan="2">Click on an AAS module in the list on the left</td>
 <td>The AAS module should appear in the topology editor</td></tr><tr>
-<td>2</td>
+<td>3</td>
 <td colspan="2">Press on the module and drag it</td>
 <td>The module should follow the mouse pointer</td></tr><tr>
 <td>4</td>
