@@ -82,7 +82,7 @@ The following requirements must be verified through the testing process. The tab
 The test cases are based on the requirements specified in the SRS. More information about these can be found in Chapter 2: Features. Each requirement shall be covered by at least one test case. Where appropriate, equivalence classes will be used to improve the efficiency and coverage of the tests performed. The limits of possible inputs are also tested.
 
 ## 3.2 System testing entrance criteria
-To begin system testing, the software must be signed off as complete by the development team.
+To begin system testing, the software must be signed off as testable by the development team.
 
 # 3.3 Test Preparation
 Before initiating the testing process, the following steps must be completed:
