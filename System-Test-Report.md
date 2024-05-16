@@ -24,17 +24,17 @@ The following test object will be examined:
 
 <table role="table">
 <colgroup><col><col><col><col></colgroup><thead><tr>
-<th colspan="4">Test case</th></tr></thead><tbody><tr>
+<th colspan="5">Test case</th></tr></thead><tbody><tr>
 <td colspan="2">ID:</td>
-<td colspan="2">&lt;TC-SERVER-SETUP-001&gt;</td></tr><tr>
+<td colspan="4">&lt;TC-SERVER-SETUP-001&gt;</td></tr><tr>
 <td colspan="2">Name:</td>
-<td colspan="2">Verify AAS Topology Editor </td></tr><tr>
+<td colspan="4">Verify AAS Topology Editor </td></tr><tr>
 <td colspan="2">Req. -ID:</td>
-<td colspan="2">REQ1</td></tr><tr>
+<td colspan="4">REQ1</td></tr><tr>
 <td colspan="2">Description:</td>
-<td colspan="2">
+<td colspan="4">
 <p><em>This test case checks if the AAS Topology Editor can be started.</em></p></td></tr><tr>
-<td colspan="4">Test steps</td></tr><tr>
+<td colspan="5">Test steps</td></tr><tr>
 <td>Step</td>
 <td colspan="2">Action</td>
 <td>Expected result</td>
@@ -45,16 +45,20 @@ The following test object will be examined:
 <td></td></tr><tr>
 <td>2</td>
 <td colspan="2">Use the cd command to move through the console to the 'SOURCE' directory within the repository using 'cd .\SOURCE\' and then 'cd .\ecad-topologie-editor\.</td>
-<td>The console should be in the 'ecad-topology-editor' directory.</td></tr><tr>
+<td>The console should be in the 'ecad-topology-editor' directory.</td>
+<td></td></tr><tr>
 <td>3</td>
 <td colspan="2">Run the following command in the console 'npm install'</td>
-<td>Node packages should be installed</td></tr><tr>
+<td>Node packages should be installed</td>
+<td></td></tr><tr>
 <td>4</td>
 <td colspan="2">Run the following command in the console 'ng serve'</td>
-<td>The local server should be launched</td></tr>
+<td>The local server should be launched
+<td></td></td></tr>
 <td>5</td>
 <td colspan="2">Go to the browser and open 'http://localhost:4200/'</td>
-<td>localhost should be opened on port 4200</td></tr>
+<td>localhost should be opened on port 4200</td>
+<td></td></tr>
 </tbody>
 </table>
 
