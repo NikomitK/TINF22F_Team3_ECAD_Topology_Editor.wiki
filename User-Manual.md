@@ -1,15 +1,15 @@
 	
-#User Manual
-##Goal 
+# User Manual
+## Goal 
 The overall goal of this website is to view the details of AAS-Components, and having a topology which connects them.
 
 
-        ##Access
+        ## Access
 It is not recommended to use the application on a mobile devices, besides that there are no further limitations like special browsers or extra software.  
 
 
 
-	##Start
+	## Start
 To access the application, you need to click on this link: https://nikomitk.github.io/TINF22F_Team3_ECAD_Topology_Editor/
 
 Now you should be able to see this website:
@@ -24,7 +24,7 @@ Now you should be able to see this website:
 
 
 
- ###Server Access
+ ### Server Access
 To see the products you first need to access the server where they are currently saved. To do that there is a field called Server on the upper right:
 
   
@@ -51,7 +51,7 @@ Now there should be appearing Items on the left:
 ![image](https://github.com/NikomitK/TINF22F_Team3_ECAD_Topology_Editor/assets/124078600/908158ac-0a25-42fd-8017-08cb9cc9312b)
 
 
- ###Selection Product
+ ### Selection Product
 After you have established a connection in the first step, you can now select the items you want to view.
 
 To do that you can find a specific item through the search bar on the upper left:
@@ -79,7 +79,7 @@ If you want to delete the item you can do this by clicking on the button with th
 ![image](https://github.com/NikomitK/TINF22F_Team3_ECAD_Topology_Editor/assets/124078600/e36b6d1b-1ec6-4f3f-8b3f-d82e232982d7)
 
  
-   ###Connecting Items
+   ### Connecting Items
 To check if two items are compatible you can connect them via a cable, ich the cable sticks they are compatible, if it doesn’t, they are not compatible.
 
 
@@ -97,7 +97,7 @@ Now you can click on the of the item you want the item to connect witch, if they
 ![image](https://github.com/NikomitK/TINF22F_Team3_ECAD_Topology_Editor/assets/124078600/8e0a73cc-6136-48a3-909d-d1d6be85f2c5)
 
  
-	##Editormodus
+	## Editormodus
 The Editormodus shows all details of the items in the server. To access him you have to select a server as previously shown and click on the button “Detailansicht” on the right above the working space:
  
 ![image](https://github.com/NikomitK/TINF22F_Team3_ECAD_Topology_Editor/assets/124078600/d609e19b-f76e-48ab-aee5-e5eb1a32bb7b)
