@@ -287,7 +287,7 @@ combined with A = Automated and/or S = Smoke/Regression)\
 <td>Expected result</td></tr><tr>
 <td>1</td>
 <td colspan="2">Open the topology editor in a supported browser</td>
-<td>The Website should load</td></tr><tr>
+<td>The AAS topology editor should load</td></tr><tr>
 <td>2</td>
 <td colspan="2">Click on the button 'Editormodus'</td>
 <td>The topology editor should open</td></tr><tr>
@@ -395,7 +395,7 @@ combined with A = Automated and/or S = Smoke/Regression)\
 <td>Expected result</td></tr><tr>
 <td>1</td>
 <td colspan="2">Click on the editor button</td>
-<td>The Topology Editor should open</td></tr><tr>
+<td>The topology editor should open</td></tr><tr>
 <td>2</td>
 <td colspan="2">Click on the arrow button of two cable models</td>
 <td>The two cable models should appear in the Topology Editor</td></tr><tr>
