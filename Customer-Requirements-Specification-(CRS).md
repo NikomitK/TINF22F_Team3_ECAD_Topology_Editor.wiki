@@ -9,6 +9,27 @@
 | 1.3.0  | 05.11.2023| Nico Anders | Added Scope |
 | 1.3.1  | 05.11.2023| Nico Anders | Small changes, fixed spelling mistake and formulations |
 | 1.4.1  | 12.04.2024| Nico Anders | Added newly updated requirement |
+
+1. [Version History](#version-history)
+2. [Introduction](#introduction)
+3. [Goal](#goal)
+4. [In-Scope Components](#in-scope-components)
+5. [Out-of-Scope Items](#out-of-scope-items)
+6. [Use Cases](#use-cases)
+7. [Requirements](#requirements)
+    1. [Identification of Primary Use Cases and Usability Concepts](#identification-of-primary-use-cases-and-usability-concepts)
+    2. [Generation of SVG Graphics with Connectivity Modeling](#generation-of-svg-graphics-with-connectivity-modeling)
+    3. [Integration of SVGs into the AntV Editor](#integration-of-svgs-into-the-antv-editor)
+    4. [Establishment of an AAS Server with Foundational Models](#establishment-of-an-aas-server-with-foundational-models)
+    5. [Enhancement of the AAS Viewer with the Topology Editor](#enhancement-of-the-aas-viewer-with-the-topology-editor)
+    6. [Development of a Drag & Drop Mechanism](#development-of-a-drag--drop-mechanism)
+    7. [Loading and Saving of Topologies in JSON Format with AAS Referencing](#loading-and-saving-of-topologies-in-json-format-with-aas-referencing)
+    8. [Implementation and Testing](#implementation-and-testing)
+    9. [Creation of Structured Online User Documentation](#creation-of-structured-online-user-documentation)
+    10. [GitHub Project Hosting](#github-project-hosting)
+8. [Usability Concepts](#usability-concepts)
+9. [Acceptance Criteria](#acceptance-criteria)
+
 # Introduction
 
 This Customer Requirement Specification (CRS) outlines the key requirements for the development of a system that encompasses various components including SVG graphics creation, AAS server setup, and integration with AntV Editor and Topology Editor. The system aims to provide a comprehensive solution for managing Asset Administration Shells (AAS) and associated usability concepts. The system will also include documentation and hosting on Github.
