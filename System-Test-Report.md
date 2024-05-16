@@ -324,18 +324,22 @@ The following test object will be examined:
 <td>Expected result</td>
 <td>Actual result</td></tr><tr>
 <td>1</td>
+<td colspan="2">Click on the button 'Editormodus'</td>
+<td>The topology editor should open</td>
+<td>The topology editor is open</td></tr><tr>
+<td>2</td>
 <td colspan="2">Click on an AAS module in the list on the left</td>
 <td>The AAS module should appear in the topology editor</td>
-<td></td></tr><tr>
-<td>2</td>
+<td>The AAS module appeared in the topology editor</td></tr><tr>
+<td>3</td>
 <td colspan="2">Press on the module and drag it</td>
 <td>The module should follow the mouse pointer</td>
-<td></td></tr><tr>
-<td>3</td>
+<td>The module follows the mouse pointer</td></tr><tr>
+<td>4</td>
 <td colspan="2">Click on a second AAS module in the left list</td>
 <td>Two AAS modules should be in the topology editor</td>
-<td></td></tr><tr>
-<td>4</td>
+<td>The two AAS modules are in the topology editor</td></tr><tr>
+<td>5</td>
 <td colspan="2">Press the buttons 'O' on both modules</td>
 <td>The modules should now be connected by a cable</td>
 <td></td></tr>
