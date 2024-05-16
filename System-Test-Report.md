@@ -579,13 +579,13 @@ The following test object will be examined:
 <td colspan="1">01</td>
 <td colspan="1">testjson.json</td>
 <td colspan="1">PASS</td>
-<td colspan="1">PASS</td>
+<td colspan="1">FAIL</td>
 </tr>
 <tr>
 <td colspan="1">02</td>
 <td colspan="1">58160.json</td>
 <td colspan="1">PASS</td>
-<td colspan="1">PASS</td>
+<td colspan="1">FAIL</td>
 </tr>
 <tr>
 <td colspan="1">03</td>
@@ -608,7 +608,7 @@ The following test object will be examined:
 </tr>
 <tr>
 <td colspan="2">Testcase Result</td>
-<td colspan="2">PASS</td>
+<td colspan="2">FAIL</td>
 </tr>
 </tbody>
 </table>
