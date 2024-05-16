@@ -10,6 +10,7 @@
 | 1.3.1  | 05.11.2023| Nico Anders | Small changes, fixed spelling mistake and formulations |
 | 1.4.1  | 12.04.2024| Nico Anders | Added newly updated requirement |
 
+# Table of Contents
 
 1. [Introduction](#introduction)
 2. [Goal](#goal)
