@@ -319,7 +319,7 @@ combined with A = Automated and/or S = Smoke/Regression)\
 <td colspan="2">ID:</td>
 <td colspan="2">&lt;TC-TOPOLOGYEDITOR-UI-003&gt;</td></tr><tr>
 <td colspan="2">Name:</td>
-<td colspan="2">Verify Topology Editor User Interface</td></tr><tr>
+<td colspan="2">Verify topology editor user interface</td></tr><tr>
 <td colspan="2">Req. -ID:</td>
 <td colspan="2">REQ2, REQ3, REQ4, REQ5</td></tr><tr>
 <td colspan="2">Description:</td>
@@ -417,7 +417,7 @@ combined with A = Automated and/or S = Smoke/Regression)\
 <td colspan="2">ID:</td>
 <td colspan="2">&lt;TC-LIMITVALUEANALYSIS-001&gt;</td></tr><tr>
 <td colspan="2">Name:</td>
-<td colspan="2">Missing elements</td></tr><tr>
+<td colspan="2">Faulty topology</td></tr><tr>
 <td colspan="2">Req. -ID:</td>
 <td colspan="2">RE02, RE06</td></tr><tr>
 <td colspan="2">Description:</td>
