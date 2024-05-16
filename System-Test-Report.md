@@ -579,6 +579,8 @@ The following test object will be examined:
 <td colspan="2">Action</td>
 <td>Expected result</td>
 <td>Actual result</td></tr><tr>
+
+
 <td>1</td>
 <td colspan="2">Click on the editor button</td>
 <td>The topology editor should open</td>
@@ -591,6 +593,19 @@ The following test object will be examined:
 <td colspan="2">Load the wrong JSON file</td>
 <td>The topology should throw an error and doesn't show any topology</td>
 <td></td></tr>
+
+<td>1</td>
+<td colspan="2">In the project, go to the source '/SOURCE/aas-test-data-api/models'</td>
+<td>The directory should be opened</td>
+<td>The directory '/SOURCE/aas-test-data-api/models' is open</td></tr><tr>
+<td>2</td>
+<td colspan="2">Add the faulty AAS model</td>
+<td>The AAS model should be in the directory</td>
+<td>The AAS model is in the directory</td></tr><tr>
+<td>3</td>
+<td colspan="2">Open the topology editor in a supported browser</td>
+<td>The topology editor should throw an error</td>
+<td>No error message is shown</td></tr>
 </tbody>
 </table>
 
