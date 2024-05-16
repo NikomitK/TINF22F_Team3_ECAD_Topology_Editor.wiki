@@ -183,7 +183,7 @@ combined with A = Automated and/or S = Smoke/Regression)\
 <td colspan="2">REQ1</td></tr><tr>
 <td colspan="2">Description:</td>
 <td colspan="2">
-<p><em>This test case checks if the AAS topology editor can be started.</em></p></td></tr><tr>
+<p><em>This test case checks if the AAS topology editor can be started</em></p></td></tr><tr>
 <td colspan="4">Test steps</td></tr><tr>
 <td>Step</td>
 <td colspan="2">Action</td>
@@ -391,7 +391,7 @@ combined with A = Automated and/or S = Smoke/Regression)\
 <td colspan="2">REQ4, REQ5</td></tr><tr>
 <td colspan="2">Description:</td>
 <td colspan="2">
-<p><em>This test case verifies that it's not possible to connect two cables.</em></p></td></tr><tr>
+<p><em>This test case verifies that it's not possible to connect two cables</em></p></td></tr><tr>
 <td colspan="4">Test steps</td></tr><tr>
 <td>Step</td>
 <td colspan="2">Action</td>
@@ -403,7 +403,7 @@ combined with A = Automated and/or S = Smoke/Regression)\
 <td colspan="2">Click on the arrow button of two cable models</td>
 <td>The two cable models should appear in the Topology Editor</td></tr><tr>
 <td>3</td>
-<td colspan="2">Press the 'O' (connection) button of each model</td>
+<td colspan="2">Press on one connection button of each model</td>
 <td>A error message should appear and the models won't connect</td></tr>
 </tbody>
 </table>
@@ -422,7 +422,7 @@ combined with A = Automated and/or S = Smoke/Regression)\
 <td colspan="2">RE02, RE06</td></tr><tr>
 <td colspan="2">Description:</td>
 <td colspan="2">
-<p><em>This test case verifies that a topology with missing elements can't be loaded</em></p></td></tr><tr>
+<p><em>This test case verifies that a faulty topology can't be loaded</em></p></td></tr><tr>
 <td colspan="4">Test steps</td></tr><tr>
 <td>Step</td>
 <td colspan="2">Action</td>
@@ -431,7 +431,7 @@ combined with A = Automated and/or S = Smoke/Regression)\
 <td colspan="2">Click on the 'Load' button at the top right of the page</td>
 <td>A window to choose a JSON file should be displayed</td></tr><tr>
 <td>2</td>
-<td colspan="2">Load a faulty JSON</td>
+<td colspan="2">Load a faulty topology JSON</td>
 <td>The System should throw an error</td></tr>
 </tbody>
 </table>
