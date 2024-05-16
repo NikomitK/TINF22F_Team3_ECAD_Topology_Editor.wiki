@@ -1,8 +1,8 @@
 | Version | Date       | Author   | Comments                              |
 | ------- | ---------- | -------- | ------------------------------------- |
-| 1.0.0   | 29.09.2023 | Sven Sendke| Initial release                     |
-| 1.0.1   | 29.09.2023 | Sven Sendke| Corrected the library used          |
-| 1.1.0   | 07.11.2023 | Aziz Carducci | Sorted and added Requirements    |
+| 1.0.0   | 10.05.2024 | Ralf Kunath | Initial release                     |
+| 1.0.1   | 11.05.2024 | Ralf Kunath | Fixed spelling mistakes |
+| 1.1.0   | 11.05.2024 | Ralf Kunath | Added more Information       |
 
 # User Manual
 ## Goal 
