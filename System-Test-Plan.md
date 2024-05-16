@@ -183,7 +183,7 @@ combined with A = Automated and/or S = Smoke/Regression)\
 <td colspan="2">REQ1</td></tr><tr>
 <td colspan="2">Description:</td>
 <td colspan="2">
-<p><em>This test case checks if the AAS Topology Editor can be started.</em></p></td></tr><tr>
+<p><em>This test case checks if the AAS topology editor can be started.</em></p></td></tr><tr>
 <td colspan="4">Test steps</td></tr><tr>
 <td>Step</td>
 <td colspan="2">Action</td>
