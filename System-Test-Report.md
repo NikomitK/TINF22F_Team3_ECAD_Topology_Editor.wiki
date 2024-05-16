@@ -415,14 +415,14 @@ The following test object will be examined:
 </tbody>
 </table>
 
-## 4.4 Results Test suite \<TS-LIMITVALUEANALYSIS>
-### 4.4.1 Results Test case \<TC-LIMITVALUEANALYSIS-JSON-001>
+## 4.4 Results Test suite \<TS-VALIDATION>
+### 4.4.1 Results Test case \<TC-VALIDATION-JSON-001>
 
 <table role="table">
 <colgroup><col><col><col><col></colgroup><thead><tr>
 <th colspan="5">Test case</th></tr></thead><tbody><tr>
 <td colspan="2">ID:</td>
-<td colspan="4">&lt;TC-LIMITVALUEANALYSIS-001&gt;</td></tr><tr>
+<td colspan="4">&lt;TC-VALIDATION-JSON-001&gt;</td></tr><tr>
 <td colspan="2">Name:</td>
 <td colspan="4">Faulty topology</td></tr><tr>
 <td colspan="2">Req. -ID:</td>
@@ -463,13 +463,13 @@ The following test object will be examined:
 </tbody>
 </table>
 
-### 4.4.2 Results Test case \<TC-LIMITVALUEANALYSIS-CAPACITY-002>
+### 4.4.2 Results Test case \<TC-VALIDATION-CAPACITY-002>
 
 <table role="table">
 <colgroup><col><col><col><col></colgroup><thead><tr>
 <th colspan="5">Test case</th></tr></thead><tbody><tr>
 <td colspan="2">ID:</td>
-<td colspan="4">&lt;TC-LIMITVALUEANALYSIS-CAPACITY-002&gt;</td></tr><tr>
+<td colspan="4">&lt;TC-VALIDATION-CAPACITY-002&gt;</td></tr><tr>
 <td colspan="2">Name:</td>
 <td colspan="4">Many models on topology editor</td></tr><tr>
 <td colspan="2">Req. -ID:</td>
@@ -521,13 +521,13 @@ The following test object will be examined:
 </tbody>
 </table>
 
-### 4.4.3 Results Test case \<TC-LIMITVALUEANALYSIS-MODEL-003>
+### 4.4.3 Results Test case \<TC-VALIDATION-MODEL-003>
 
 <table role="table">
 <colgroup><col><col><col><col></colgroup><thead><tr>
 <th colspan="5">Test case</th></tr></thead><tbody><tr>
 <td colspan="2">ID:</td>
-<td colspan="4">&lt;TC-LIMITVALUEANALYSIS-MODEL-003&gt;</td></tr><tr>
+<td colspan="4">&lt;TC-VALIDATION-MODEL-003&gt;</td></tr><tr>
 <td colspan="2">Name:</td>
 <td colspan="4">Wrong model</td></tr><tr>
 <td colspan="2">Req. -ID:</td>
