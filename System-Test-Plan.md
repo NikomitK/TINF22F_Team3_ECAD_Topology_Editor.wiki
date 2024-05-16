@@ -48,7 +48,7 @@ This document specifies the testing approach and procedures for the software app
 
 The tests described in this document are performed using manual testing methods. Based on this test plan, the System Test Report (STR) is produced, which contains all the results of the tests performed.
 
-This test plan provides an overview of the system test, including the features to be tested, the test strategy and approach, the test equipment, and the various test suites and test cases.
+This test plan provides an overview of the system test, including the features to be tested, the test strategy and approach, and the various test suites and test cases.
 
 ## 1.1 Scope 
 This STP will verify whether the mentioned software performs well on all the requirements and functionalities that have been described by the SRS (System Requirement Specification).
