@@ -76,10 +76,11 @@ The following test object will be examined:
 <td colspan="2">Description:</td>
 <td colspan="4">
 <p><em>This test case verifies the setup of AAS server with basic models, including devices and connections with ECAD submodel information</em></p></td></tr><tr>
-<td colspan="4">Test steps</td></tr><tr>
+<td colspan="5">Test steps</td></tr><tr>
 <td>Step</td>
 <td colspan="2">Action</td>
-<td>Expected result</td></tr><tr>
+<td>Expected result</td>
+<td>Actual result</td></tr><tr>
 <td>1</td>
 <td colspan="2">Open the topology editor in a supported browser</td>
 <td>The AAS Topology Editor should be loaded</td>
@@ -113,7 +114,8 @@ The following test object will be examined:
 <td colspan="4">Test steps</td></tr><tr>
 <td>Step</td>
 <td colspan="2">Action</td>
-<td>Expected result</td></tr><tr>
+<td>Expected result</td>
+<td>Actual result</td></tr><tr>
 <td>1</td>
 <td colspan="2">Open the topology editor in a supported browser</td>
 <td>The Website should load</td>
@@ -133,73 +135,86 @@ The following test object will be examined:
 
 <table role="table">
 <colgroup><col><col><col><col></colgroup><thead><tr>
-<th colspan="4">Test case</th></tr></thead><tbody><tr>
+<th colspan="5">Test case</th></tr></thead><tbody><tr>
 <td colspan="2">ID:</td>
-<td colspan="2">&lt;TC-TOPOLOGYEDITOR-JSON-002&gt;</td></tr><tr>
+<td colspan="4">&lt;TC-TOPOLOGYEDITOR-JSON-002&gt;</td></tr><tr>
 <td colspan="2">Name:</td>
-<td colspan="2">Load and save JSON-file</td></tr><tr>
+<td colspan="4">Load and save JSON-file</td></tr><tr>
 <td colspan="2">Req. -ID:</td>
-<td colspan="2">REQ6</td></tr><tr>
+<td colspan="4">REQ6</td></tr><tr>
 <td colspan="2">Description:</td>
-<td colspan="2">
+<td colspan="4">
 <p><em>This test case verifies the ability to save and load a connection model in JSON format</em></p></td></tr><tr>
-<td colspan="4">Test steps</td></tr><tr>
+<td colspan="5">Test steps</td></tr><tr>
 <td>Step</td>
 <td colspan="2">Action</td>
-<td>Expected result</td></tr><tr>
+<td>Expected result</td>
+<td>Actual result</td></tr><tr>
 <td>1</td>
 <td colspan="2">Open the topology editor in a supported browser</td>
-<td>The Website should load</td></tr><tr>
+<td>The Website should load</td>
+<td></td></tr><tr>
 <td>2</td>
 <td colspan="2">Click on the button 'Editormodus'</td>
-<td>The topology editor should open</td></tr><tr>
+<td>The topology editor should open</td>
+<td></td></tr><tr>
 <td>3</td>
 <td colspan="2">Click on the 'Load' button at the top right of the page</td>
-<td>A window to choose a JSON file should be displayed</td></tr><tr>
+<td>A window to choose a JSON file should be displayed</td>
+<td></td></tr><tr>
 <td>4</td>
 <td colspan="2">Select a JSON file</td>
-<td>The topology editor should now display the various AAS modules and connections</td></tr><tr>
+<td>The topology editor should now display the various AAS modules and connections</td>
+<td></td></tr><tr>
 <td>5</td>
 <td colspan="2">Change the topology by adding an AAS component</td>
-<td>The Topology should now look different from before</td></tr><tr>
+<td>The Topology should now look different from before</td>
+<td></td></tr><tr>
 <td>6</td>
 <td colspan="2">Press the "Save" button</td>
-<td>The JSON file should now be installed locally</td></tr><tr>
+<td>The JSON file should now be installed locally</td>
+<td></td></tr><tr>
 <td>7</td>
 <td colspan="2">Reload the page</td>
-<td>No topology should be displayed</td></tr><tr>
+<td>No topology should be displayed</td>
+<td></td></tr><tr>
 <td>8</td>
 <td colspan="2">Load the new JSON file using the 'Load' button</td>
-<td>The newly downloaded topology should look the same as before</td></tr>
+<td>The newly downloaded topology should look the same as before</td>
+<td></td></tr>
 </tbody>
 </table>
 
 ### 4.2.3 Results Test case \<TC-TOPOLOGYEDITOR-UI-003>
 <table role="table">
 <colgroup><col><col><col><col></colgroup><thead><tr>
-<th colspan="4">Test case</th></tr></thead><tbody><tr>
+<th colspan="5">Test case</th></tr></thead><tbody><tr>
 <td colspan="2">ID:</td>
-<td colspan="2">&lt;TC-TOPOLOGYEDITOR-UI-003&gt;</td></tr><tr>
+<td colspan="4">&lt;TC-TOPOLOGYEDITOR-UI-003&gt;</td></tr><tr>
 <td colspan="2">Name:</td>
-<td colspan="2">Verify Topology Editor User Interface</td></tr><tr>
+<td colspan="4">Verify Topology Editor User Interface</td></tr><tr>
 <td colspan="2">Req. -ID:</td>
-<td colspan="2">REQ2, REQ3, REQ4, REQ5</td></tr><tr>
+<td colspan="4">REQ2, REQ3, REQ4, REQ5</td></tr><tr>
 <td colspan="2">Description:</td>
-<td colspan="2">
+<td colspan="4">
 <p><em>This test case verifies the user interface (UI) of the topology editor to ensure it meets usability and design requirements</em></p></td></tr><tr>
-<td colspan="4">Test steps</td></tr><tr>
+<td colspan="5">Test steps</td></tr><tr>
 <td>Step</td>
 <td colspan="2">Action</td>
-<td>Expected result</td></tr><tr>
+<td>Expected result</td>
+<td>Actual result</td></tr><tr>
 <td>1</td>
 <td colspan="2">Open the topology editor in a supported browser</td>
-<td>The topology editor UI should load without errors</td></tr><tr>
+<td>The topology editor UI should load without errors</td>
+<td></td></tr><tr>
 <td>2</td>
 <td colspan="2">Navigate through the UI elements (Server input, search field, search button, arrow button, download button)</td>
-<td>All UI elements should be responsive and visually appealing</td></tr><tr>
+<td>All UI elements should be responsive and visually appealing</td>
+<td></td></tr><tr>
 <td>3</td>
 <td colspan="2">Perform basic interactions (drag & drop, cable connection)</td>
-<td>The UI should respond smoothly and intuitively to user actions</td></tr>
+<td>The UI should respond smoothly and intuitively to user actions</td>
+<td></td></tr>
 </tbody>
 </table>
 
@@ -208,32 +223,37 @@ The following test object will be examined:
 
 <table role="table">
 <colgroup><col><col><col><col></colgroup><thead><tr>
-<th colspan="4">Test case</th></tr></thead><tbody><tr>
+<th colspan="5">Test case</th></tr></thead><tbody><tr>
 <td colspan="2">ID:</td>
-<td colspan="2">&lt;TC-INTERFACE-FUNCTIONALITIES-001&gt;</td></tr><tr>
+<td colspan="4">&lt;TC-INTERFACE-FUNCTIONALITIES-001&gt;</td></tr><tr>
 <td colspan="2">Name:</td>
-<td colspan="2">Drag & drop and connections functionalities</td></tr><tr>
+<td colspan="4">Drag & drop and connections functionalities</td></tr><tr>
 <td colspan="2">Req. -ID:</td>
-<td colspan="2">REQ3, REQ4</td></tr><tr>
+<td colspan="4">REQ3, REQ4</td></tr><tr>
 <td colspan="2">Description:</td>
-<td colspan="2">
+<td colspan="4">
 <p><em>This test case verifies that the elements interact correctly, i.e. that the drag & drop and connections work correctly</em></p></td></tr><tr>
-<td colspan="4">Test steps</td></tr><tr>
+<td colspan="5">Test steps</td></tr><tr>
 <td>Step</td>
 <td colspan="2">Action</td>
-<td>Expected result</td></tr><tr>
+<td>Expected result</td>
+<td>Actual result</td></tr><tr>
 <td>1</td>
 <td colspan="2">Click on an AAS module in the list on the left</td>
-<td>The AAS module should appear in the topology editor</td></tr><tr>
+<td>The AAS module should appear in the topology editor</td>
+<td></td></tr><tr>
 <td>2</td>
 <td colspan="2">Press on the module and drag it</td>
-<td>The module should follow the mouse pointer</td></tr><tr>
-<td>4</td>
+<td>The module should follow the mouse pointer</td>
+<td></td></tr><tr>
+<td>3</td>
 <td colspan="2">Click on a second AAS module in the left list</td>
-<td>Two AAS modules should be in the topology editor</td></tr><tr>
-<td>5</td>
+<td>Two AAS modules should be in the topology editor</td>
+<td></td></tr><tr>
+<td>4</td>
 <td colspan="2">Press the buttons 'O' on both modules</td>
-<td>The modules should now be connected by a cable</td></tr>
+<td>The modules should now be connected by a cable</td>
+<td></td></tr>
 </tbody>
 </table>
 
@@ -241,29 +261,33 @@ The following test object will be examined:
 
 <table role="table">
 <colgroup><col><col><col><col></colgroup><thead><tr>
-<th colspan="4">Test case</th></tr></thead><tbody><tr>
+<th colspan="5">Test case</th></tr></thead><tbody><tr>
 <td colspan="2">ID:</td>
-<td colspan="2">&lt;TC-INTERFACE-CABLES-002&gt;</td></tr><tr>
+<td colspan="4">&lt;TC-INTERFACE-CABLES-002&gt;</td></tr><tr>
 <td colspan="2">Name:</td>
-<td colspan="2">Connection of two cables</td></tr><tr>
+<td colspan="4">Connection of two cables</td></tr><tr>
 <td colspan="2">Req. -ID:</td>
-<td colspan="2">REQ4, REQ5</td></tr><tr>
+<td colspan="4">REQ4, REQ5</td></tr><tr>
 <td colspan="2">Description:</td>
-<td colspan="2">
+<td colspan="4">
 <p><em>This test case verifies that it's not possible to connect two cables.</em></p></td></tr><tr>
-<td colspan="4">Test steps</td></tr><tr>
+<td colspan="5">Test steps</td></tr><tr>
 <td>Step</td>
 <td colspan="2">Action</td>
-<td>Expected result</td></tr><tr>
+<td>Expected result</td>
+<td>Actual result</td></tr><tr>
 <td>1</td>
 <td colspan="2">Click on the editor button</td>
-<td>The Topology Editor should open</td></tr><tr>
+<td>The Topology Editor should open</td>
+<td></td></tr><tr>
 <td>2</td>
 <td colspan="2">Click on the arrow button of two cable models</td>
-<td>The two cable models should appear in the Topology Editor</td></tr><tr>
+<td>The two cable models should appear in the Topology Editor</td>
+<td></td></tr><tr>
 <td>3</td>
 <td colspan="2">Press the 'O' (connection) button of each model</td>
-<td>A error message should appear and the models won't connect</td></tr>
+<td>A error message should appear and the models won't connect</td>
+<td></td></tr>
 </tbody>
 </table>
 
@@ -272,26 +296,29 @@ The following test object will be examined:
 
 <table role="table">
 <colgroup><col><col><col><col></colgroup><thead><tr>
-<th colspan="4">Test case</th></tr></thead><tbody><tr>
+<th colspan="5">Test case</th></tr></thead><tbody><tr>
 <td colspan="2">ID:</td>
-<td colspan="2">&lt;TC-LIMITVALUEANALYSIS-001&gt;</td></tr><tr>
+<td colspan="4">&lt;TC-LIMITVALUEANALYSIS-001&gt;</td></tr><tr>
 <td colspan="2">Name:</td>
-<td colspan="2"></td></tr><tr>
+<td colspan="4"></td></tr><tr>
 <td colspan="2">Req. -ID:</td>
-<td colspan="2">RE02, RE06</td></tr><tr>
+<td colspan="4">RE02, RE06</td></tr><tr>
 <td colspan="2">Description:</td>
-<td colspan="2">
+<td colspan="4">
 <p><em>This test case verifies that a topology with missing elements can't be loaded</em></p></td></tr><tr>
-<td colspan="4">Test steps</td></tr><tr>
+<td colspan="5">Test steps</td></tr><tr>
 <td>Step</td>
 <td colspan="2">Action</td>
-<td>Expected result</td></tr><tr>
-<td>2</td>
+<td>Expected result</td>
+<td>Actual result</td></tr><tr>
+<td>1</td>
 <td colspan="2">Click on the load button</td>
-<td>The file selection should appear</td></tr><tr>
-<td>3</td>
+<td>The file selection should appear</td>
+<td></td></tr><tr>
+<td>2</td>
 <td colspan="2">Load a faulty JSON</td>
-<td>The System should throw an error</td></tr>
+<td>The System should throw an error</td>
+<td></td></tr>
 </tbody>
 </table>
 
@@ -299,34 +326,40 @@ The following test object will be examined:
 
 <table role="table">
 <colgroup><col><col><col><col></colgroup><thead><tr>
-<th colspan="4">Test case</th></tr></thead><tbody><tr>
+<th colspan="5">Test case</th></tr></thead><tbody><tr>
 <td colspan="2">ID:</td>
-<td colspan="2">&lt;TC-LIMITVALUEANALYSIS-CAPACITY-002&gt;</td></tr><tr>
+<td colspan="4">&lt;TC-LIMITVALUEANALYSIS-CAPACITY-002&gt;</td></tr><tr>
 <td colspan="2">Name:</td>
-<td colspan="2">Many models on Topology Editor</td></tr><tr>
+<td colspan="4">Many models on Topology Editor</td></tr><tr>
 <td colspan="2">Req. -ID:</td>
-<td colspan="2">RE02, RE03, RE04</td></tr><tr>
+<td colspan="4">RE02, RE03, RE04</td></tr><tr>
 <td colspan="2">Description:</td>
-<td colspan="2"><p><em>This test case verifies that all available models fit on the topology editor without slowing down the program</em></p></td></tr><tr>
-<td colspan="4">Test steps</td></tr><tr>
+<td colspan="4"><p><em>This test case verifies that all available models fit on the topology editor without slowing down the program</em></p></td></tr><tr>
+<td colspan="5">Test steps</td></tr><tr>
 <td>Step</td>
 <td colspan="2">Action</td>
-<td>Expected result</td></tr><tr>
+<td>Expected result</td>
+<td>Actual result</td></tr><tr>
 <td>1</td>
 <td colspan="2">Click on the editor button</td>
-<td>The Topology Editor should open</td></tr><tr>
+<td>The Topology Editor should open</td>
+<td></td></tr><tr>
 <td>2</td>
 <td colspan="2">Click on every arrow of every model</td>
-<td>All models should be displayed in the topology editor</td></tr><tr>
+<td>All models should be displayed in the topology editor</td>
+<td></td></tr><tr>
 <td>3</td>
 <td colspan="2">Press on multiple connection buttons</td>
-<td>The connections should be made without being slower than normaly</td></tr><tr>
+<td>The connections should be made without being slower than normaly</td>
+<td></td></tr><tr>
 <td>3</td>
 <td colspan="2">drag and drop multiple models</td>
-<td>The models should be dragged without slowing down the program</td></tr><tr>
+<td>The models should be dragged without slowing down the program</td>
+<td></td></tr><tr>
 <td>4</td>
 <td colspan="2">delete some models with the delete button</td>
-<td>The models should be deleted without slowing down the program</td></tr>
+<td>The models should be deleted without slowing down the program</td>
+<td></td></tr>
 </tbody>
 </table>
 
@@ -334,27 +367,32 @@ The following test object will be examined:
 
 <table role="table">
 <colgroup><col><col><col><col></colgroup><thead><tr>
-<th colspan="4">Test case</th></tr></thead><tbody><tr>
+<th colspan="5">Test case</th></tr></thead><tbody><tr>
 <td colspan="2">ID:</td>
-<td colspan="2">&lt;TC-LIMITVALUEANALYSIS-MODEL-003&gt;</td></tr><tr>
+<td colspan="4">&lt;TC-LIMITVALUEANALYSIS-MODEL-003&gt;</td></tr><tr>
 <td colspan="2">Name:</td>
-<td colspan="2">Wrong model</td></tr><tr>
+<td colspan="4">Wrong model</td></tr><tr>
 <td colspan="2">Req. -ID:</td>
-<td colspan="2">REQ02</td></tr><tr>
+<td colspan="4">REQ02</td></tr><tr>
 <td colspan="2">Description:</td>
-<td colspan="2"><p><em>This test case verifies that you can't add wrong models</em></p></td></tr><tr>
-<td colspan="4">Test steps</td></tr><tr>
+<td colspan="4">
+<p><em>This test case verifies that you can't add wrong models</em></p></td></tr><tr>
+<td colspan="5">Test steps</td></tr><tr>
 <td>Step</td>
 <td colspan="2">Action</td>
-<td>Expected result</td></tr><tr>
+<td>Expected result</td>
+<td>Actual result</td></tr><tr>
 <td>1</td>
 <td colspan="2">Click on the editor button</td>
-<td>The topology editor should open</td></tr><tr>
+<td>The topology editor should open</td>
+<td></td></tr><tr>
 <td>2</td>
 <td colspan="2">Click on the 'load model' button</td>
-<td>The file selection should open</td></tr><tr>
+<td>The file selection should open</td>
+<td></td></tr><tr>
 <td>3</td>
 <td colspan="2">Load the wrong JSON file</td>
-<td>The topology should throw an error and doesn't show any topology</td></tr>
+<td>The topology should throw an error and doesn't show any topology</td>
+<td></td></tr>
 </tbody>
 </table>
