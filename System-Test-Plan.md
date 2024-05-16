@@ -190,7 +190,7 @@ combined with A = Automated and/or S = Smoke/Regression)\
 <td>Expected result</td></tr><tr>
 <td>1</td>
 <td colspan="2">Clone Repository with 'git clone https://github.com/NikomitK/TINF22F_Team3_ECAD_Topology_Editor.git'</td>
-<td>Github Repository should be cloned</td></tr><tr>
+<td>Github repository should be cloned</td></tr><tr>
 <td>2</td>
 <td colspan="2">Use the cd command to move through the console to the 'SOURCE' directory within the repository using 'cd .\SOURCE\' and then 'cd .\ecad-topologie-editor\.</td>
 <td>The console should be in the 'ecad-topology-editor' directory.</td></tr><tr>
