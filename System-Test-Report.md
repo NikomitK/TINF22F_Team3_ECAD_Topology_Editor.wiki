@@ -614,3 +614,4 @@ The following test object will be examined:
 </table>
 
 # 4. Conclusion
+In summary, the test results show a mixed outcome across the test suites. Although many test cases in the <TS-SERVER> and <TS-TOPOLOGYEDITOR> suites passed successfully, we faced challenges due to unimplemented JSON functionality. Moving forward, resolving these outstanding implementations should result in a fully operational and reliable AAS Topology Editor.
