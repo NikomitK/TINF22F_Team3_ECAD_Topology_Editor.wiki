@@ -521,13 +521,13 @@ The following test object will be examined:
 <td>Expected result</td>
 <td>Actual result</td></tr><tr>
 <td>1</td>
-<td colspan="2">Click on the editor button</td>
-<td>The Topology Editor should open</td>
-<td></td></tr><tr>
+<td colspan="2">Click on the button 'Editormodus'</td>
+<td>The topology editor should open</td>
+<td>The topology editor is open</td></tr><tr>
 <td>2</td>
 <td colspan="2">Click on every arrow of every model</td>
 <td>All models should be displayed in the topology editor</td>
-<td></td></tr><tr>
+<td>All models are displayed in the topology editor</td></tr><tr>
 <td>3</td>
 <td colspan="2">Press on multiple connection buttons</td>
 <td>The connections should be made without being slower than normaly</td>
@@ -535,11 +535,11 @@ The following test object will be examined:
 <td>3</td>
 <td colspan="2">drag and drop multiple models</td>
 <td>The models should be dragged without slowing down the program</td>
-<td></td></tr><tr>
+<td>The models are dragged and didn't slow down the program</td></tr><tr>
 <td>4</td>
 <td colspan="2">delete some models with the delete button</td>
 <td>The models should be deleted without slowing down the program</td>
-<td></td></tr>
+<td>The models got deleted without slowing down the program</td></tr>
 </tbody>
 </table>
 
