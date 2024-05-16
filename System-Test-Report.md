@@ -248,7 +248,7 @@ The following test object will be examined:
 </tr>
 <tr>
 <td colspan="2">Testcase Result</td>
-<td colspan="2">PASS</td>
+<td colspan="2">FAIL</td>
 </tr>
 </tbody>
 </table>
@@ -354,7 +354,7 @@ The following test object will be examined:
 </tr>
 <tr>
 <td colspan="2">Testcase Result</td>
-<td colspan="2">PASS</td>
+<td colspan="2">FAIL</td>
 </tr>
 </tbody>
 </table>
@@ -405,7 +405,7 @@ The following test object will be examined:
 </tr>
 <tr>
 <td colspan="2">Testcase Result</td>
-<td colspan="2">PASS</td>
+<td colspan="2">FAIL</td>
 </tr>
 </tbody>
 </table>
@@ -493,7 +493,7 @@ The following test object will be examined:
 </tr>
 <tr>
 <td colspan="2">Testcase Result</td>
-<td colspan="2">PASS</td>
+<td colspan="2">FAIL</td>
 </tr>
 </tbody>
 </table>
@@ -602,7 +602,7 @@ The following test object will be examined:
 </tr>
 <tr>
 <td colspan="2">Testcase Result</td>
-<td colspan="2">PASS</td>
+<td colspan="2">FAIL</td>
 </tr>
 </tbody>
 </table>
