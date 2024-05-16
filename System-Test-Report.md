@@ -110,7 +110,7 @@ The following test object will be examined:
 <td>3</td>
 <td colspan="2">Select the first server</td>
 <td>The different AAS models should appear on the left side</td>
-<td>Only the models that were already in the list are here</td></tr>
+<td>Only the models that were already in the list are here, server isn't implemented</td></tr>
 </tbody>
 </table>
 
@@ -359,7 +359,7 @@ The following test object will be examined:
 </tr>
 <tr>
 <td colspan="2">Testcase Result</td>
-<td colspan="2">FAIL</td>
+<td colspan="2">PASS</td>
 </tr>
 </tbody>
 </table>
@@ -377,7 +377,7 @@ The following test object will be examined:
 <td colspan="4">REQ4, REQ5</td></tr><tr>
 <td colspan="2">Description:</td>
 <td colspan="4">
-<p><em>This test case verifies that it's not possible to connect two cables.</em></p></td></tr><tr>
+<p><em>This test case verifies that it's not possible to connect two cables</em></p></td></tr><tr>
 <td colspan="5">Test steps</td></tr><tr>
 <td>Step</td>
 <td colspan="2">Action</td>
@@ -389,12 +389,12 @@ The following test object will be examined:
 <td>The topology editor is open</td></tr><tr>
 <td>2</td>
 <td colspan="2">Click on the arrow button of two cable models</td>
-<td>The two cable models should appear in the Topology Editor</td>
-<td></td></tr><tr>
+<td>The two cable models should appear in the topology editor</td>
+<td>The two cable models are in the topology editor</td></tr><tr>
 <td>3</td>
-<td colspan="2">Press the 'O' (connection) button of each model</td>
+<td colspan="2">Press on one connection button of each model</td>
 <td>A error message should appear and the models won't connect</td>
-<td></td></tr>
+<td>Cable models can be connected together</td></tr>
 </tbody>
 </table>
 
@@ -424,12 +424,12 @@ The following test object will be examined:
 <td colspan="2">ID:</td>
 <td colspan="4">&lt;TC-LIMITVALUEANALYSIS-001&gt;</td></tr><tr>
 <td colspan="2">Name:</td>
-<td colspan="4"></td></tr><tr>
+<td colspan="4">Faulty topology</td></tr><tr>
 <td colspan="2">Req. -ID:</td>
 <td colspan="4">RE02, RE06</td></tr><tr>
 <td colspan="2">Description:</td>
 <td colspan="4">
-<p><em>This test case verifies that a topology with missing elements can't be loaded</em></p></td></tr><tr>
+<p><em>This test case verifies that a faulty topology can't be loaded</em></p></td></tr><tr>
 <td colspan="5">Test steps</td></tr><tr>
 <td>Step</td>
 <td colspan="2">Action</td>
@@ -440,7 +440,7 @@ The following test object will be examined:
 <td>A window to choose a JSON file should be displayed</td>
 <td>There is no 'Load' button</td></tr><tr>
 <td>2</td>
-<td colspan="2">Load a faulty JSON</td>
+<td colspan="2">Load a faulty topology JSON</td>
 <td>The System should throw an error</td>
 <td>No faulty JSON can be loaded</td></tr>
 </tbody>
@@ -471,7 +471,7 @@ The following test object will be examined:
 <td colspan="2">ID:</td>
 <td colspan="4">&lt;TC-LIMITVALUEANALYSIS-CAPACITY-002&gt;</td></tr><tr>
 <td colspan="2">Name:</td>
-<td colspan="4">Many models on Topology Editor</td></tr><tr>
+<td colspan="4">Many models on topology editor</td></tr><tr>
 <td colspan="2">Req. -ID:</td>
 <td colspan="4">RE02, RE03, RE04</td></tr><tr>
 <td colspan="2">Description:</td>
@@ -579,19 +579,19 @@ The following test object will be examined:
 <td colspan="1">01</td>
 <td colspan="1">testjson.json</td>
 <td colspan="1">PASS</td>
-<td colspan="1"></td>
+<td colspan="1">PASS</td>
 </tr>
 <tr>
 <td colspan="1">02</td>
 <td colspan="1">58160.json</td>
 <td colspan="1">PASS</td>
-<td colspan="1"></td>
+<td colspan="1">PASS</td>
 </tr>
 <tr>
 <td colspan="1">03</td>
 <td colspan="1">testjson_f.json</td>
 <td colspan="1">FAIL</td>
-<td colspan="1"></td>
+<td colspan="1">FAIL</td>
 </tr>
 </tbody>
 </table>
@@ -608,7 +608,7 @@ The following test object will be examined:
 </tr>
 <tr>
 <td colspan="2">Testcase Result</td>
-<td colspan="2">FAIL</td>
+<td colspan="2">PASS</td>
 </tr>
 </tbody>
 </table>
