@@ -341,9 +341,9 @@ The following test object will be examined:
 <td>Two AAS modules should be in the topology editor</td>
 <td>The two AAS modules are in the topology editor</td></tr><tr>
 <td>5</td>
-<td colspan="2">Press the buttons 'O' on both modules</td>
+<td colspan="2">Press on one connection button of each model</td>
 <td>The modules should now be connected by a cable</td>
-<td></td></tr>
+<td>The modules are connected by a cable</td></tr>
 </tbody>
 </table>
 
