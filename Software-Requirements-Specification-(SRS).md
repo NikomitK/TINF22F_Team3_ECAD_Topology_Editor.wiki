@@ -10,7 +10,7 @@
 | 1.6.0   | 15.05.2024 | Aziz Carducci | Finished "Processing"              |
 
 ## Purpose
-The purpose of this Software Requirements Specification (SRS) is to provide a detailed description of the requirements for the development of a web-based ECAD Topology Editor, written in java-script with the Framework Angular, integrated with the existing AAS Viewer. The system aims to facilitate the assembly and manipulation of electrical wiring topologies derived from AAS models.
+The purpose of this Software Requirements Specification (SRS) is to provide a detailed description of the requirements for the development of a web-based ECAD Topology Editor, written in Typescript using the Framework Angular, integrated with the existing AAS Viewer. The system aims to facilitate the assembly and manipulation of electrical wiring topologies derived from AAS models.
 
 ## Scope
 This SRS outlines the key features and functionality of the proposed system, including the integration of Angular and SVG graphics creation, AAS server setup, and usability concepts. The system also includes documentation and will be hosted on Github.
@@ -21,7 +21,7 @@ This SRS outlines the key features and functionality of the proposed system, inc
 |-------------|---------------------------------------------|-----------------------------------------------------|------------------------|----------------------|----------------------|----------------------------------------|-----------------|
 | UC-001      | Assembling Electrical Wiring Topologies    | Enable users to design complex electrical topologies | User interacts with AAS viewer and Topology Editor | Topology Editor, AAS Viewer | Electrical topology is successfully designed | Created electrical topology is saved and can be edited further | Engineers, Designers |
 | UC-002      | Drag & Drop Mechanism                       | Simplify AAS modeling by enabling Drag & Drop         | User interacts with AAS viewer and Topology Editor | Topology Editor, AAS Viewer | Successful Drag & Drop operation | AAS model is modified with added elements | Engineers, Designers |
-| UC-003      | Connecting components with compatibility check​ | Allow users to combine nodes and edges into topologies and checks their compatibility| User interacts with Topology Editor | Topology Editor | Electrical topology is successfully created | Created electrical topology is saved and can be edited further | Engineers, Designers |
+| UC-003      | Connecting components with compatibility check​ | Allow users to combine nodes into topologies and checks their compatibility| User interacts with Topology Editor | Topology Editor | Electrical topology is successfully created | Created electrical topology is saved and can be edited further | Engineers, Designers |
 | UC-004      | Topology Loading and Saving                 | Enable users to load and save topologies             | User interacts with Topology Editor | Topology Editor | Successful loading and saving of topologies | Loaded and saved topologies maintain data integrity | Engineers, Designers |
 
 
