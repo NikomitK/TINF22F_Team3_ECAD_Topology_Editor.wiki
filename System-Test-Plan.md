@@ -427,10 +427,10 @@ combined with A = Automated and/or S = Smoke/Regression)\
 <td>Step</td>
 <td colspan="2">Action</td>
 <td>Expected result</td></tr><tr>
+<td>1</td>
+<td colspan="2">Click on the 'Load' button at the top right of the page</td>
+<td>A window to choose a JSON file should be displayed</td></tr><tr>
 <td>2</td>
-<td colspan="2">Click on the load button</td>
-<td>The file selection should appear</td></tr><tr>
-<td>3</td>
 <td colspan="2">Load a faulty JSON</td>
 <td>The System should throw an error</td></tr>
 </tbody>
