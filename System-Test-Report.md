@@ -111,7 +111,7 @@ The following test object will be examined:
 <td colspan="2">Description:</td>
 <td colspan="4">
 <p><em>This test case verifies the placement of the topology editor and if the items are displayed as they should</em></p></td></tr><tr>
-<td colspan="4">Test steps</td></tr><tr>
+<td colspan="5">Test steps</td></tr><tr>
 <td>Step</td>
 <td colspan="2">Action</td>
 <td>Expected result</td>
