@@ -414,7 +414,7 @@ combined with A = Automated and/or S = Smoke/Regression)\
 <td colspan="2">ID:</td>
 <td colspan="2">&lt;TC-LIMITVALUEANALYSIS-001&gt;</td></tr><tr>
 <td colspan="2">Name:</td>
-<td colspan="2"></td></tr><tr>
+<td colspan="2">Missing elements</td></tr><tr>
 <td colspan="2">Req. -ID:</td>
 <td colspan="2">RE02, RE06</td></tr><tr>
 <td colspan="2">Description:</td>
