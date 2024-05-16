@@ -495,9 +495,6 @@ combined with A = Automated and/or S = Smoke/Regression)\
 <td colspan="2">Add the faulty AAS model</td>
 <td>The AAS model should be in the directory</td></tr><tr>
 <td>3</td>
-<td colspan="2">Click on the 'load model' button</td>
-<td>The file selection should open</td></tr><tr>
-<td>3</td>
 <td colspan="2">Open the topology editor in a supported browser</td>
 <td>The topology editor should throw an error</td></tr>
 </tbody>
