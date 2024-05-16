@@ -3,7 +3,7 @@
 | ------- | ---------- | -------- | ------------------------------------- |
 | 0.1   |  27.10.2023 | Nikolas Bodenmüller| Created Document, added structure, added initial content                      |
 | 0.2   | 29.10.2023 | Nikolas Bodenmüller| Review of details          |
-| 1.0   | 07.11.2023 | Aziz Carducci | Final polish    |
+| 1.0   | 07.11.2023 | Nikolas Bodenmüller | Final polish    |
 | 1.1   | 02.05.2024 | Nikolas Bodenmüller | Change availability description |
 
 
