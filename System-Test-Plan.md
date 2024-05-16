@@ -489,13 +489,16 @@ combined with A = Automated and/or S = Smoke/Regression)\
 <td colspan="2">Action</td>
 <td>Expected result</td></tr><tr>
 <td>1</td>
-<td colspan="2">Click on the editor button</td>
-<td>The topology editor should open</td></tr><tr>
+<td colspan="2">In the project, go to the source '/SOURCE/aas-test-data-api/models'</td>
+<td>The directory should be opened</td></tr><tr>
 <td>2</td>
+<td colspan="2">Add the faulty AAS model</td>
+<td>The AAS model should be in the directory</td></tr><tr>
+<td>3</td>
 <td colspan="2">Click on the 'load model' button</td>
 <td>The file selection should open</td></tr><tr>
 <td>3</td>
-<td colspan="2">Load the wrong JSON file</td>
-<td>The topology should throw an error and doesn't show any topology</td></tr>
+<td colspan="2">Open the topology editor in a supported browser</td>
+<td>The topology editor should throw an error</td></tr>
 </tbody>
 </table>
