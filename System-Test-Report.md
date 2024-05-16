@@ -5,7 +5,26 @@
 | 3.0.0   | 16.05.2024 | Sven Sendke   | Added the testcases                        |
 | 4.0.0   | 16.05.2024 | Sven Sendke   | Test cases executed                        |
 
-# Table of contents
+# Table of Contents
+
+1. [Scope](#1-scope)
+2. [Test Objects](#2-test-objects)
+3. [Results of Test Cases](#3-results-of-test-cases)
+    - [3.1 Results Test Suite \<TS-SERVER>](#31-results-test-suite-ts-server)
+        - [3.1.1 Results Test Case \<TC-SERVER-SETUP-001>](#311-results-test-case-tc-server-setup-001)
+        - [3.1.2 Results Test Case \<TC-SERVER-CONNECTION-002>](#312-results-test-case-tc-server-connection-002)
+    - [3.2 Results Test Suite \<TS-TOPOLOGYEDITOR>](#32-results-test-suite-ts-topologyeditor)
+        - [3.2.1 Results Test Case \<TC-TOPOLOGYEDITOR-INTEGRATION-001>](#321-results-test-case-tc-topologyeditor-integration-001)
+        - [3.2.2 Results Test Case \<TC-TOPOLOGYEDITOR-JSON-002>](#322-results-test-case-tc-topologyeditor-json-002)
+        - [3.2.3 Results Test Case \<TC-TOPOLOGYEDITOR-UI-003>](#323-results-test-case-tc-topologyeditor-ui-003)
+    - [3.3 Results Test Suite \<TS-INTERFACE>](#33-results-test-suite-ts-interface)
+        - [3.3.1 Results Test Case \<TC-INTERFACE-FUNCTIONALITIES-001>](#331-results-test-case-tc-interface-functionalities-001)
+        - [3.3.2 Results Test Case \<TC-INTERFACE-CABLES-002>](#332-results-test-case-tc-interface-cables-002)
+    - [3.4 Results Test Suite \<TS-VALIDATION>](#34-results-test-suite-ts-validation)
+        - [3.4.1 Results Test Case \<TC-VALIDATION-JSON-001>](#341-results-test-case-tc-validation-json-001)
+        - [3.4.2 Results Test Case \<TC-VALIDATION-CAPACITY-002>](#342-results-test-case-tc-validation-capacity-002)
+        - [3.4.3 Results Test Case \<TC-VALIDATION-MODEL-003>](#343-results-test-case-tc-validation-model-003)
+4. [Conclusion](#4-conclusion)
 
 # 1. Scope
 The System Test Report (STR) records the results of tests derived from the System Test Plan (STP). It includes the test cases outlined in the STP and the corresponding results obtained from executing the test plan.
