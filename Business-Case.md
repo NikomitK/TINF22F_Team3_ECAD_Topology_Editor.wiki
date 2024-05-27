@@ -82,4 +82,13 @@ Calculating the wages on the work packages, we come to the following costs per w
 | Microsoft 365 Business Standard, six users for nine months | 661,50€ |
 | JetBrains license, three users for one year | 2.337€ |
 | Hosting server, nine months | 1.800€ |
-| **Total** | **4.798,50€** |
+| Total | 4.798,50€ |
+
+# Offer 
+| Expense | Amount |
+|---|---|
+| Expenses | 119.098,50€ |
+| + Profit (25%) | 29.799,63€ |
+| **Total** | **148.898,13€** |
+
+The calculated expenses and a profit margin of 25% result in our offer of 148.898,13€.
