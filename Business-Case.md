@@ -76,3 +76,10 @@ Calculating the wages on the work packages, we come to the following costs per w
 | Tests | 12.575€ |
 | Documentation | 21.450€ |
 | Total | 114.300€ |
+
+| Additional Costs | Costs |
+|---|---|
+| Microsoft 365 Business Standard, six users for nine months | 661,50€ |
+| JetBrains license, three users for one year | 2.337€ |
+| Hosting server, nine months | 1.800€ |
+| **Total** | **4.798,50€** |
