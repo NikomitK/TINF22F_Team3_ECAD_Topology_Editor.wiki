@@ -11,8 +11,8 @@ Live Demo at: https://nikomitk.github.io/TINF22F_Team3_ECAD_Topology_Editor/
 
 **Further documentation can be found in our project at:**
 
-**Meeting protocols: '/PROJECT/MEETING_PROTOCOLS'**\
 **Presentation: '/PROJECT/Presentations/'**\
+**Meeting protocols: '/PROJECT/MEETING_PROTOCOLS'**\
 **Project schedule: '/PROJECT/TIME_SCHEDULE/'**
 
 ## About
