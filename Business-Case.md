@@ -92,3 +92,10 @@ Calculating the wages on the work packages, we come to the following costs per w
 | **Total** | **148.898,13€** |
 
 The calculated expenses and a profit margin of 25% result in our offer of 148.898,13€.
+
+# Economic risks
+* **Financial risk**: During the last weeks one could observe an immense rise in costs in all different areas. We can expect that the prices will continue to rise, which is why we can expect significantly higher project costs than we would have had in the past. This rise in prices is already considered in the expense calculation and the resulting offer.
+* **Returning risk**: If our customers are not satisfied with the products or recognize errors while usage, which were not discovered in the development and testing process, we will have to readjust the product. Since the project will have ended by then, we would have to lay other projects aside to work again on this project. We try to avoid this risk by planning enough time for clean development and detailed testing.
+
+# Conclusion
+Since AAS is a vital part of industry 4.0, a tool to easily create AAS topologies with drag & drop holds immense potential for the future of the industrial sector. Therefore, it is a strategic decision to invest in the development of this website today, granting our client a competitive advantage in the market tomorrow. By prioritizing human-oriented websites, we can enhance efficiency and motivation in the workplace. The resulting advantages outweigh the costs and risks associated with the project, leading us to initiate the project in close consultation with our client.
