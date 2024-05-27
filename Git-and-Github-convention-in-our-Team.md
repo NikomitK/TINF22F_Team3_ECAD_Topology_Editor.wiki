@@ -2,6 +2,7 @@
 | ------- | ---------- | --------      | ---------------------------------- |
 | 1.0.0   | 15.03.2024 | Sven Sendke, Ralf Kunath | created document        |
 
+# Table of contents
 1. [Introduction](#1-introduction)
 2. [GIT-Commits](#2-git-commits)
 3. [Branches](#3-branches)
