@@ -21,5 +21,33 @@
 * Developer: Alexander Regemann (inf22068@lehre.dhbw-stuttgart.de)
 * Technical Documentation: Ralf Kunath (inf22094@lehre.dhbw-stuttgart.de)
 
+# Description and Goals
+In this project we will enhance the frontend visualization of an asset administration shell for digital twins, by adding a topology editor. Nowadays asset administration shells are the standard of industry to digitally visualize various products. The product will enable users to drag & drop assets on to an empty canvas and connect them with specific cables the compatibility of the connectors will automatically be verified. To achieve this, we will analyse the structure of the previous AAS Webclient project and reuse the components we need before we start with the design. A variety of tests and a detailed user documentation adds on to a great user experience. 
 
+# Return on Investment
+The project focuses on a user-friendly frontend visualization of an ECAD Topology Editor. Until now there are no websites available for this use case. The lack of editors of this type leads to users that are unable to easily create combinations of AAS-Components. Also inexperienced users who want to create topology can’t do so with the current tools available. Summarized, a user-friendly editor accelerates the work of users thus reduces the costs of work processes. In the long term the reduction of time and costs is the return on Investment in this project. Additionally, a well-organized and user-friendly tool enhances the motivation of a user to work with this tool. So, this can help to support the own employees on one hand, but also provides an advantage to other Webclients if one is planning to offer the editor to other users for money (subscription model) or to completely sell the editor.
+
+# Time scope
+The introduction to the project took place on 8th September 2023. On this day, the customers selected this team for this project. The final presentation and delivery of the project will be on 17th May 2024. Given this information our time frame corresponds to 36 weeks. However, between the 27th November 2023 and the 1th March 2024 the team members are already working on other projects. This slowdown of production is considered in the time scope.
+
+The remaining 22 weeks are divided into two parts:
+1.	Until the 27th November the team is focused on the analysis of the project tasks and the design of the webpage. This includes the design of usability concepts for essential use cases as well as a first prototype for a user-friendly frontend of an topology editor, which also contains the ability to drag & drop ASS-components. Additionally, the time will be used for documentation, communication, and organization within the team members. The results of the first half of this project will then be presented to the customer. 
+2.	The second half includes the finalization of the project as well as the tests of the application and the creation of the technical documentation. Also here, some time will be needed for the documentation and communication across the team. The ECAD topology editor will then be delivered to our customers together with a presentation. 
+
+# Working hours per work package
+The whole project is divided into different work packages, while every team member focuses on different tasks. Hereby every member has a maximum time budget of 180 hours for the whole project. The following table shows how the working time of every team member is planned to be distributed across the working packages.
+
+| Task | Ralf Kunath | Alexander Regemann | Simon Braun | Sven Sendke | Nikolas Bodenmüller | Aziz Carducci | Nico Anders |
+|---|---|---|---|---|---|---|---|
+| Documentation | 70 | 30 | 30 | 30 | 30 | 30 | 30 |
+| Customer Dialogue | 5 | 5 | 5 | 5 | 5 | 20 | 5 |
+| Meetings | 30 | 30 | 30 | 30 | 30 | 30 | 30 |
+| Analysis | 10 | 10 | 10 | 10 | 20 | 20 | 10 |
+| Design | 0 | 10 | 20 | 10 | 20 | 0 | 0 |
+| Coding | 25 | 80 | 70 | 10 | 45 | 25 | 5 |
+| Testing | 25 | 0 | 0 | 65 | 5 | 35 | 5 |
+| Git Hub | 5 | 5 | 5 | 5 | 15 | 5 | 20 | 
+| Organization | 0 | 0 | 0 | 0 | 0 | 0 | 60 |
+| Presentation | 10 | 10 | 10 | 15 | 10 | 15 | 15 |
+| Total | 180 | 180 | 180 | 180 | 180 | 180 | 180 |
 
