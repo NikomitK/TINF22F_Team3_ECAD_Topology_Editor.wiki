@@ -5,7 +5,7 @@
 | 1.1     | 26.10.2022  | Sven Sendke    | Fixed typo                                                                |
 | 2.0     | 07.11.2022  | Sven Sendke    | Formatted the document                                                    |
 
-
+# Informations
 **Project: ECAD-Topologie-Editor**
 
 **Customer:**
@@ -51,3 +51,18 @@ The whole project is divided into different work packages, while every team memb
 | Presentation | 10 | 10 | 10 | 15 | 10 | 15 | 15 |
 | Total | 180 | 180 | 180 | 180 | 180 | 180 | 180 |
 
+# Expenses
+Since all team members work from home and with their own devices, we do not have any fixed costs. However, we pay every team member an hourly bonus of 10€ to cover electricity, heating, and device-usage costs. Altogether the expenses of this project will be 114.300€.
+The wages for every team member are based on the companies point of few, which means, that all taxes etc. are already included.
+
+| Position |  Salary (project-sight, per hour) |
+|---|---|
+| System Architect (Nikolas Bodenmüller) | 100€ + 10€ bonus |
+| Project Leader (Nico Anders) | 95€ + 10€ bonus |
+| Product Manager (Aziz Carducci) | 90€ + 10€ bonus |
+| Test-Manager (Sven Sendke) | 90€ + 10€ bonus |
+| Developer (Alexander Regemann) | 70€ + 10€ bonus |
+| Developer (Simon Braun) | 70€ + 10€ bonus |
+| Technical Documentation (Ralf Kunath) | 50€ + 10€ bonus |
+
+Calculating the wages on the work packages, we come to the following costs per work package. The work package “Internal and external organisation” hereby summarizes of all the smaller work packages that ensures the project progress like project management or customer dialogue.
