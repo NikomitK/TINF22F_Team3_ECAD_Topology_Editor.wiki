@@ -1,4 +1,10 @@
-# Business Case
+| Version | Date        | Author        | Comment                                                                |
+| ------- | ----------- | -------------- | -------------------------------------------------------------------------- |
+| 0.1     | 09.10.2022  | Sven Sendke, Nikolas Bodenmüller | Created, added structure, time scope, return of investment, risks          |                                                          
+| 1.0     | 26.10.2022  | Sven Sendke, Nikolas Bodenmüller | Finalised the text and adjusted some informations                        |                                                             
+| 1.1     | 26.10.2022  | Sven Sendke    | Fixed typo                                                                |
+| 2.0     | 07.11.2022  | Sven Sendke    | Formatted the document                                                    |
+
 
 **Project: ECAD-Topologie-Editor**
 
