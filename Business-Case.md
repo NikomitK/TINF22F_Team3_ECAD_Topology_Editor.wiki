@@ -66,3 +66,13 @@ The wages for every team member are based on the companies point of few, which m
 | Technical Documentation (Ralf Kunath) | 50€ + 10€ bonus |
 
 Calculating the wages on the work packages, we come to the following costs per work package. The work package “Internal and external organisation” hereby summarizes of all the smaller work packages that ensures the project progress like project management or customer dialogue.
+
+| Work Package | Costs |
+|---|---|
+| Internal + external organisation | 43.750€ |
+| Analysis | 8.450€ |
+| Design | 5.600€ |
+| Coding | 22.475€ |
+| Tests | 12.575€ |
+| Documentation | 21.450€ |
+| Total | 114.300€ |
