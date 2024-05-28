@@ -32,7 +32,7 @@ Example for Max Mustermann:
 First, the developer creates a pull request on the development branch.
 The various pull requests from the development branch are merged and pushed into the main branch with the next major release.
 
-**Format Pull Request:**
+**Format Pull Request:**\
 ![image](https://github.com/NikomitK/TINF22F_Team3_ECAD_Topology_Editor/assets/102304412/d0f5c05b-26fb-444b-a9e8-50e245a4dcd5)
 
 # Reviewers
