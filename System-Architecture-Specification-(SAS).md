@@ -7,7 +7,7 @@
 | 1.1   | 02.05.2024 | Nikolas Bodenmüller | Change availability description |
 
 # Table of contents
-1. [Introduction](#1-introduction)
+1. [Introduction](#introduction)
 2. [System Overview](#2-system-overview)
 3. [Software Environment](#3-return-on-investment)
 4. [Quality Concept](#4-time-scope)
