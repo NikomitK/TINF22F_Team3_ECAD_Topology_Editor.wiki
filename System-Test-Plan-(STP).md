@@ -167,7 +167,7 @@ Test suites and test cases are named according to the following convention:
 
 ### 6.1.2 Test case
 **TC-TSNAME-TCNAME-SEQNR**:\
-– **TSNAME** = The name of the test suite\## 
+– **TSNAME** = The name of the test suite\
 – **TCNAME** = The name of the test case\
 – **SEQNR** = sequential numbering of test case (001)
 
