@@ -80,7 +80,7 @@ The following requirements must be verified through the testing process. The tab
 
 # 3. Overall strategy and approach
 ## 3.1 Testing strategy
-The test cases are based on the requirements specified in the SRS. More information about these can be found in Chapter 2: Features. Each requirement shall be covered by at least one test case. Where appropriate, equivalence classes will be used to improve the efficiency and coverage of the tests performed. The limits of possible inputs are also tested.
+The test cases are based on the requirements specified in the SRS. More information on these can be found in Chapter 2: [Features](#2-features). Each requirement is covered by at least one test case. Where appropriate, **equivalence class analysis** ([Äquivalenzklassenanalyse](https://de.wikipedia.org/wiki/Dynamisches_Software-Testverfahren#%C3%84quivalenzklassenbildung)) is used to improve the efficiency and coverage of the tests performed. The bounds of possible inputs are also tested with the boundary value analysis ([Grenzwertanalyse](https://de.wikipedia.org/wiki/Dynamisches_Software-Testverfahren#Grenzwertanalyse)).
 
 ## 3.2 System testing entrance criteria
 To begin system testing, the software must be signed off as testable by the development team.
