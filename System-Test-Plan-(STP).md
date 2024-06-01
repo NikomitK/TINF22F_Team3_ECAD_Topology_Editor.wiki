@@ -88,10 +88,10 @@ To begin system testing, the software must be signed off as testable by the deve
 # 3.3 Test Preparation
 Before initiating the testing process, the following steps must be completed:
 
-1) Environment Setup:
+1) **Environment Setup**:
 Ensure that the software application [TINF22F_Team3_ECAD_Topology_Editor](https://github.com/NikomitK/TINF22F_Team3_ECAD_Topology_Editor) is deployed in a suitable test environment that mimics the production environment as closely as possible.
 
-2) Test Data Preparation:
+2) **Test Data Preparation**:
 Populate the servers with the relevant JSON test data, including different asset types, manufacturers and sub-models to simulate realistic usage scenarios.
 Prepare specific test data sets to cover all identified test cases, including assets with different characteristics (names, manufacturers, year of creation).
 
