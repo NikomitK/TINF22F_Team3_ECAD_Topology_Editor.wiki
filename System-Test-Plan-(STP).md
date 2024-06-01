@@ -64,7 +64,7 @@ This STP will verify whether the mentioned software performs well on all the req
 The following test object will be examined:
 | Ref.-Id | Product Number              | Product Name          | Product Description                                |
 | ------- | --------------------------- | --------------------- | -------------------------------------------------- |
-| 1       | Build v0.9 (commit ea5197e) | ECAD Topology Editor  | Web-based Topology Editor for AAS Model Assembly   |
+| 1       | Build v0.9 (commit 70e32d7) | ECAD Topology Editor  | Web-based Topology Editor for AAS Model Assembly   |
 
 
 # 2. Features
