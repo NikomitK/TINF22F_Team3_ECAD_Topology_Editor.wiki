@@ -34,7 +34,7 @@ The System Test Report (STR) records the results of tests derived from the Syste
 The following test object will be examined:
 | Ref.-Id | Product Number              | Product Name          | Product Description                                |
 | ------- | --------------------------- | --------------------- | -------------------------------------------------- |
-| 1       | Build v0.9 (commit cc2da04) | ECAD Topology Editor  | Web-based Topology Editor for AAS Model Assembly   |
+| 1       | Build v0.9 (commit 70e32d7) | ECAD Topology Editor  | Web-based Topology Editor for AAS Model Assembly   |
 
 # 3. Results of test cases
 ## 3.1 Results Test suite \<TS-SERVER>
