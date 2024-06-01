@@ -162,7 +162,7 @@ We will use three selected JSON files, each containing an AAS model.
 Testcases and test suites will be named after the following convention:
 
 **TCT.FUNC.REQID.SQNR.TT**:\
-– **TCT** = Testcase Type (TS = Test Suite, TC = Testcase\
+– **TCT** = Testcase Type (TS = Test Suite, TC = Testcase)\
 – **FUNC** = Abbreviation for the related requirement functionality\
 – **REQID** = sequential numbering of testcase, related to requirement numbering (123)\
 – **SEQNR** = sequential numbering of testcase, not related to requirement numbering (001)\
