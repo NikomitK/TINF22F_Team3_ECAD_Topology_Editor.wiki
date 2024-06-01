@@ -159,13 +159,17 @@ We will use three selected JSON files, each containing an AAS model.
 
 # 6 Test specifications
 ## 6.1 Naming conventions
-Testcases and test suites will be named after the following convention:
+Test suites and test cases are named according to the following convention:
 
-**TCT.FUNC.REQID.SQNR.TT**:\
-– **TCT** = Testcase Type (TS = Test Suite, TC = Testcase)\
-– **FUNC** = Abbreviation for the related requirement functionality\
-– **REQID** = sequential numbering of testcase, related to requirement numbering (123)\
-– **SEQNR** = sequential numbering of testcase, not related to requirement numbering (001)\
+### 6.1.1 Test suite
+**TS-TSNAME**:\
+– **TSNAME** = The name of the test suite
+
+### 6.1.2 Test case
+**TC-TSNAME-TCNAME-SEQNR**:\
+– **TSNAME** = The name of the test suite\## 
+– **TCNAME** = The name of the test case\
+– **SEQNR** = sequential numbering of test case (001)
 
 ## 6.2 Test suite \<TS-SERVER>
 ### 6.2.1 Test case \<TC-SERVER-SETUP-001>
