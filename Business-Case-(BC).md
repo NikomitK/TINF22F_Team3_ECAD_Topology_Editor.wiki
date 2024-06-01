@@ -6,15 +6,16 @@
 | 2.0     | 07.11.2022  | Sven Sendke    | Formatted the document                                                    |
 
 # Table of contents
-1. [Informations](#1-informations)
-2. [Description and Goals](#2-description-and-goals)
-3. [Return on Investment](#3-return-on-investment)
-4. [Time Scope](#4-time-scope)
-5. [Working Hours per Work Package](#5-working-hours-per-work-package)
-6. [Expenses](#6-expenses)
-7. [Offer](#7-offer)
-8. [Economic Risks](#8-economic-risks)
-9. [Conclusion](#9-conclusion)
+
+1. [Informations](#informations)
+2. [Description and Goals](#description-and-goals)
+3. [Return on Investment](#return-on-investment)
+4. [Time Scope](#time-scope)
+5. [Working Hours per Work Package](#working-hours-per-work-package)
+6. [Expenses](#expenses)
+7. [Offer](#offer)
+8. [Economic Risks](#economic-risks)
+9. [Conclusion](#conclusion)
 
 # Informations
 **Project: ECAD-Topologie-Editor**
