@@ -3,11 +3,12 @@
 | 1.0.0   | 15.03.2024 | Sven Sendke, Ralf Kunath | created document        |
 
 # Table of contents
-1. [Introduction](#1-introduction)
-2. [GIT-Commits](#2-git-commits)
-3. [Branches](#3-branches)
-4. [Pull Request](#4-pull-request)
-5. [Reviewers](#5-reviewers)
+
+1. [Introduction](#introduction)
+2. [GIT-Commits](#git-commits)
+3. [Branches](#branches)
+4. [Pull Request](#pull-request)
+5. [Reviewers](#reviewers)
 
 # Introduction
 As several people are working on the project at the same time, it is important to create the commits according to certain standards and regulations. In this way, we want to avoid confusion and misunderstandings and achieve a standardised form.
