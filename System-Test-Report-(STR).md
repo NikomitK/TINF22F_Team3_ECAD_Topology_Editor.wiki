@@ -4,6 +4,7 @@
 | 2.0.0   | 01.05.2024 | Sven Sendke   | Added Scope, Definitions and Test objects  |
 | 3.0.0   | 16.05.2024 | Sven Sendke   | Added the testcases                        |
 | 4.0.0   | 16.05.2024 | Sven Sendke   | Test cases executed                        |
+| 5.0.0   | 01.06.2024 | Sven Sendke   | Fixed some errors                          |
 
 # Table of Contents
 
@@ -50,7 +51,7 @@ The following test object will be examined:
 <td colspan="4">REQ1</td></tr><tr>
 <td colspan="2">Description:</td>
 <td colspan="4">
-<p><em>This test case checks if the AAS Topology Editor can be started.</em></p></td></tr><tr>
+<p><em>This test case verifies if the AAS Topology Editor can be started.</em></p></td></tr><tr>
 <td colspan="5">Test steps</td></tr><tr>
 <td>Step</td>
 <td colspan="2">Action</td>
