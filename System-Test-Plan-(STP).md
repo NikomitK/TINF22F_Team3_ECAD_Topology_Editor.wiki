@@ -36,6 +36,8 @@
 5. [Test Data](#5-test-data)
 6. [Test Specifications](#6-test-specifications)
     - [6.1 Naming Conventions](#61-naming-conventions)
+        - [6.1.1 Test suite](#611-test-suite)
+        - [6.1.2 Test case](#612-test-case)
     - [6.2 Test Suite \<TS-SERVER>](#62-test-suite-ts-server)
         - [6.2.1 Test Case \<TC-SERVER-SETUP-001>](#621-test-case-tc-server-setup-001)
         - [6.2.2 Test Case \<TC-SERVER-CONNECTION-002>](#622-test-case-tc-server-connection-002)
@@ -48,6 +50,8 @@
         - [6.4.2 Test Case \<TC-INTERFACE-CABLES-002>](#642-test-case-tc-interface-cables-002)
     - [6.5 Test Suite \<TS-VALIDATION>](#65-test-suite-ts-validation)
         - [6.5.1 Test Case \<TC-VALIDATION-JSON-001>](#651-test-case-tc-validation-json-001)
+        - [6.5.2 Test Case \<TC-VALIDATION-CAPACITY-002>](#652-test-case-tc-validation-capacity-002)
+        - [6.5.3 Test Case \<TC-VALIDATION-MODEL-003>](#653-test-case-tc-validation-model-003)
 
 # 1. Introduction
 This document specifies the testing approach and procedures for the software application [TINF22F_Team3_ECAD_Topology_Editor](https://github.com/NikomitK/TINF22F_Team3_ECAD_Topology_Editor). Its purpose is to verify the functionality and reliability of the project before its completion.
