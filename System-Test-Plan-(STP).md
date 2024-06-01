@@ -13,6 +13,7 @@
 | 4.1.0   | 13.05.2024 | Sven Sendke   | Added 4 test cases                                     |
 | 4.2.0   | 14.05.2024 | Sven Sendke   | Added JSON test cases                                  |
 | 4.3.0   | 15.05.2024 | Sven Sendke   | Added the last 5 test cases                            |
+| 5.0.0   | 01.06.2024 | Sven Sendke   | Fixed some errors                                      |
 
 # Table of contents
 1. [Introduction](#1-introduction)
