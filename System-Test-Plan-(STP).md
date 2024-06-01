@@ -166,9 +166,6 @@ Testcases and test suites will be named after the following convention:
 – **FUNC** = Abbreviation for the related requirement functionality\
 – **REQID** = sequential numbering of testcase, related to requirement numbering (123)\
 – **SEQNR** = sequential numbering of testcase, not related to requirement numbering (001)\
-– **TT** = Test type (C = Conformance, F = Functional, L = Load/Stress,
-combined with A = Automated and/or S = Smoke/Regression)\
-– **Short Description** with less than 50 characters
 
 ## 6.2 Test suite \<TS-SERVER>
 ### 6.2.1 Test case \<TC-SERVER-SETUP-001>
