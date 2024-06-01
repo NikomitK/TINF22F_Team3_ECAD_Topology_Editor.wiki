@@ -44,9 +44,9 @@
         - [6.4.2 Test Case \<TC-INTERFACE-CONNECTIONS-002>](#642-test-case-tc-interface-connections-002)
 
 # 1. Introduction
-This document specifies the testing approach and procedures for the software application [TINF22F_Team3_ECAD_Topology_Editor](https://github.com/NikomitK/TINF22F_Team3_ECAD_Topology_Editor). Its purpose is to verify the functionality and reliability of the project before its finalisation.
+This document specifies the testing approach and procedures for the software application [TINF22F_Team3_ECAD_Topology_Editor](https://github.com/NikomitK/TINF22F_Team3_ECAD_Topology_Editor). Its purpose is to verify the functionality and reliability of the project before its completion.
 
-The tests described in this document are performed using manual testing methods. Based on this test plan, the System Test Report (STR) is produced, which contains all the results of the tests performed.
+The tests described in this document are performed using manual testing methods. Based on this test plan, the System Test Report (STR) is produced, containing all the results of the tests performed.
 
 This test plan provides an overview of the system test, including the features to be tested, the test strategy and approach, and the various test suites and test cases.
 
