@@ -109,17 +109,17 @@ This section specifies the criteria for suspending all or part of the test activ
 Testing will be suspended if an incident is found that does not allow the application to be tested further. If testing is suspended and changes are made to the front-end or back-end, they will be suspended until the test manager decides that the conditions for resuming testing have been met.
 
 ## 3.5.2 Resumption Requirements
-Testing can be resumed when the functionality that caused the suspension has been fixed and successfully retested. In this case, the entire system test plan will be re-executed to ensure that the fix has not caused any other problems.
+Testing can be resumed when the functionality that caused the suspension has been fixed and successfully retested. In this case, the entire system test plan is re-executed to ensure that the fix has not caused any other problems.
 
 # 4. Test Equipment
 The requirements for testing are
-* A Running Windows PC
+* A running Windows PC
 * A computer with a browser that supports HTML5 standards
 * A working internet connection
-* Angular installed on the environments
+* Angular CLI installed on the environment
 
 # 5. Test data
-We will use ten selected JSON files, where each file contains a model.
+We will use three selected JSON files, each containing an AAS model.
 
 <table role="table">
 <colgroup>
