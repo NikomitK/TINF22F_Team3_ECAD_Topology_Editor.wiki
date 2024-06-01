@@ -16,6 +16,7 @@
 | 5.0.0   | 01.06.2024 | Sven Sendke   | Fixed some errors                                      |
 
 # Table of contents
+# Table of contents
 1. [Introduction](#1-introduction)
     - [1.1 Scope](#11-scope)
     - [1.2 Definitions](#12-definitions)
@@ -37,12 +38,16 @@
     - [6.1 Naming Conventions](#61-naming-conventions)
     - [6.2 Test Suite \<TS-SERVER>](#62-test-suite-ts-server)
         - [6.2.1 Test Case \<TC-SERVER-SETUP-001>](#621-test-case-tc-server-setup-001)
+        - [6.2.2 Test Case \<TC-SERVER-CONNECTION-002>](#622-test-case-tc-server-connection-002)
     - [6.3 Test Suite \<TS-TOPOLOGYEDITOR>](#63-test-suite-ts-topologyeditor)
         - [6.3.1 Test Case \<TC-TOPOLOGYEDITOR-INTEGRATION-001>](#631-test-case-tc-topologyeditor-integration-001)
         - [6.3.2 Test Case \<TC-TOPOLOGYEDITOR-JSON-002>](#632-test-case-tc-topologyeditor-json-002)
+        - [6.3.3 Test Case \<TC-TOPOLOGYEDITOR-UI-003>](#633-test-case-tc-topologyeditor-ui-003)
     - [6.4 Test Suite \<TS-INTERFACE>](#64-test-suite-ts-interface)
         - [6.4.1 Test Case \<TC-INTERFACE-FUNCTIONALITIES-001>](#641-test-case-tc-interface-functionalities-001)
-        - [6.4.2 Test Case \<TC-INTERFACE-CONNECTIONS-002>](#642-test-case-tc-interface-connections-002)
+        - [6.4.2 Test Case \<TC-INTERFACE-CABLES-002>](#642-test-case-tc-interface-cables-002)
+    - [6.5 Test Suite \<TS-VALIDATION>](#65-test-suite-ts-validation)
+        - [6.5.1 Test Case \<TC-VALIDATION-JSON-001>](#651-test-case-tc-validation-json-001)
 
 # 1. Introduction
 This document specifies the testing approach and procedures for the software application [TINF22F_Team3_ECAD_Topology_Editor](https://github.com/NikomitK/TINF22F_Team3_ECAD_Topology_Editor). Its purpose is to verify the functionality and reliability of the project before its completion.
