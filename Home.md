@@ -5,7 +5,7 @@
 | 1.0.0   | 29.09.2023 | Sven Sendke| Initial release                     |
 | 1.0.1   | 29.09.2023 | Sven Sendke| Corrected the library used          |
 | 1.1.0   | 07.11.2023 | Aziz Carducci | Sorted and added Requirements    |
-| 2.0.0   | 15.05.2023 | Aziz Carducci, Sven Sendke | Updated to fit new Requirements|
+| 2.0.0   | 15.05.2024 | Aziz Carducci, Sven Sendke | Updated to fit new Requirements|
 
 Live Demo at: https://nikomitk.github.io/TINF22F_Team3_ECAD_Topology_Editor/
 
